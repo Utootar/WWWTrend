@@ -2,10 +2,11 @@
  "date": "2026-11-29",
  "collected_at": "2026-11-29T09:06:46+07:00",
  "models": [
+  "claude/routine",
   "gemini/gemini-flash-latest",
   "gemini/gemini-flash-lite-latest"
  ],
- "summary_failed": 75,
+ "summary_failed": 0,
  "prices": [
   {
    "symbol": "^GSPC",
@@ -501,7 +502,8 @@
      "entities": [
       "Faisal Alibrahim"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "ea9e26ff630f",
@@ -524,7 +526,8 @@
       "World Liberty Financial",
       "Binance"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "8a44bd956792",
@@ -541,7 +544,8 @@
       "charity"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "9919b7b45b6d",
@@ -564,7 +568,8 @@
       "Meta Platforms",
       "Muse"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "f2cda471bb40",
@@ -584,7 +589,8 @@
       "Education Department",
       "Nicholas Yund"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "a142ea2dc2a4",
@@ -606,7 +612,8 @@
      "entities": [
       "S&P 500"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "a83f2825b8c0",
@@ -615,7 +622,7 @@
      "source": "CNBC Top News",
      "published": 1795876491,
      "text": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
-     "summary_th": "สงครามอิหร่านอาจทำลายความคาดหวังเรื่องอุปทานน้ำมันส่วนเกินที่เพิ่มขึ้นในอีกไม่ چند เดือนข้างหน้า",
+     "summary_th": "บทความระบุว่าสงครามอิหร่านอาจทำให้ความคาดหวังเรื่องน้ำมันส่วนเกินในอีกไม่กี่เดือนข้างหน้าพังลง หลังราคาน้ำมันร่วงในเดือนพ.ย.",
      "importance": 2,
      "numbers": [],
      "tags": [
@@ -624,7 +631,10 @@
       "energy"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "สรุปมีคำภาษาอื่นปนจนอ่านไม่ได้",
+     "checked_by": "claude/review"
     },
     {
      "id": "1aaf0afd983c",
@@ -646,7 +656,8 @@
      "entities": [
       "Qualcomm"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "4313ae38c2bc",
@@ -664,7 +675,8 @@
       "labor"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "aedc4f338032",
@@ -681,7 +693,8 @@
       "investing"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "c9111fc0a90f",
@@ -690,8 +703,8 @@
      "source": "CNBC Top News",
      "published": 1795873606,
      "text": "Berkshire Hathaway's PacifiCorp and attorneys for thousands of plaintiffs are welcoming a decision by Oregon's Supreme Court to widen its review of a 2023 lower court trial in which a jury awarded more than one billion in damages over four wildfires in 2020.",
-     "summary_th": "ศาลสูงรัฐโอเรกอนทบทวนคำพิพากษาคดีไฟป่าปี 2020 ซึ่งศาลชั้นต้นตัดสินให้จ่ายค่าเสียหายกว่าหนึ่งพันล้านดอลลาร์แก่บริษัทในเครือ Berkshire Hathaway",
-     "importance": 3,
+     "summary_th": "ศาลสูงรัฐโอเรกอนจะทบทวนคดีที่ศาลชั้นต้นเมื่อปี 2023 ตัดสินให้ผู้เสียหายจากไฟป่าสี่ครั้งในปี 2020 ได้ค่าเสียหายมากกว่าหนึ่งพันล้านดอลลาร์ โดย PacifiCorp ในเครือ Berkshire Hathaway เป็นฝ่ายถูกฟ้อง",
+     "importance": 2,
      "numbers": [
       "2023",
       "2020"
@@ -705,7 +718,10 @@
       "PacifiCorp",
       "Berkshire Hathaway"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review",
+     "fixed_by": "claude/review",
+     "fix_reason": "ทิศทางคำพิพากษาผิด ศาลให้ผู้เสียหายได้ค่าเสียหาย ไม่ใช่บริษัทในเครือ Berkshire และปีที่ศาลตัดสินคือ 2023 ส่วนไฟป่าเกิดในปี 2020"
     },
     {
      "id": "fe1c47869bf3",
@@ -722,7 +738,8 @@
       "stock market"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "57fa648df9e3",
@@ -740,7 +757,8 @@
       "fitness tracker"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "c47e4560e739",
@@ -762,7 +780,8 @@
       "Novo Nordisk",
       "Kailera Therapeutics"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "80bfbe6f5c07",
@@ -771,7 +790,7 @@
      "source": "CNBC Top News",
      "published": 1795845601,
      "text": "Dangote Refinery’s IPO could value the company at about $47 billion, in what is expected to be Africa’s biggest stock market listing.",
-     "summary_th": "มหาเศรษฐีที่ร่ำรวยที่สุดในแอฟริกานำโรงกลั่นขนาดใหญ่เข้าจดทะเบียนในตลาดหลักทรัพย์ด้วยมูลค่าบริษัทราว 47,000 ล้านดอลลาร์",
+     "summary_th": "มหาเศรษฐีแอฟริกาจะนำโรงกลั่น Dangote เข้าตลาดหุ้นผ่าน IPO โดยมูลค่าบริษัทราว $47 billion คาดว่าจะเป็นการจดทะเบียนหุ้นที่ใหญ่ที่สุดในแอฟริกา",
      "importance": 3,
      "numbers": [
       "$47 billion"
@@ -784,7 +803,10 @@
      "entities": [
       "Dangote Refinery"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "แปลงตัวเลขจาก $47 billion เป็น 47,000 ล้าน ทั้งที่กติกาให้คงตัวเลขตามต้นทาง",
+     "checked_by": "claude/review"
     },
     {
      "id": "2a8c8afcee32",
@@ -806,7 +828,8 @@
      "entities": [
       "Micron"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "ad7d8998fdc8",
@@ -826,7 +849,8 @@
      "entities": [
       "Warren Buffett"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "d9ae5bb10a48",
@@ -835,7 +859,7 @@
      "source": "Foreign Policy Journal",
      "published": 1795911720,
      "text": "Credit Markets Brand Oracle (NYSE: ORCL) And SpaceX (NASDAQ: SPCX) As Junk Despite Investment-Grade Ratings Foreign Policy Journal",
-     "summary_th": "ตลาดสินเชื่อจัดอันดับ Oracle และ SpaceX เป็นตราสารหนี้ที่มีความเสี่ยงสูง (Junk) แม้จะได้รับอันดับน่าลงทุนก็ตาม",
+     "summary_th": "ตลาดตราสารหนี้มอง Oracle และ SpaceX เป็นตราสารความเสี่ยงสูง (junk) แม้บริษัทจะมีอันดับเครดิตระดับลงทุนได้",
      "importance": 2,
      "numbers": [],
      "tags": [
@@ -847,7 +871,10 @@
       "Oracle",
       "SpaceX"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "ใช้คำว่า จัดอันดับ ทำให้เข้าใจผิดว่าเป็นการให้เรตติ้ง ต้นทางบอกว่าตลาดมองเป็นตราสารความเสี่ยงสูง",
+     "checked_by": "claude/review"
     },
     {
      "id": "5e9b7c8892f5",
@@ -868,7 +895,8 @@
      "entities": [
       "Nasdaq"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "582c3cdd3840",
@@ -892,7 +920,8 @@
       "Five9",
       "SoundHound"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "baa89ece35b7",
@@ -900,7 +929,18 @@
      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNLWF5VVVlSlhsRnhFR0ZEQ0lUOE52N29TVDdsdTdlMHowX1FsOHBYYUhsTy1MbGUwdkpWaXdWYjFzVmZOZnpGbmctMDhLamJuVGctdmFLaC1zb3A5UVJGRXpSaE0zd1hwXzdDN1BhdTkzQUpETmNxQkwtMEtoRWdjeTBUNTNkYW1ud0NTSU5lS0hKM2xFcmVVX0RaMkV6TDJkNTBvdE9mZGZyRkxyT1daQkJtbnR1RmtoZmlrby1XV3NhdzBCdkZpWk8wTVZZcmhvOXhEU0R4RW5IODZRZTR5RHhBNFJjZldpVlpDc3dQUzVpdW9lc29IUVFxUDdfamI4?oc=5",
      "source": "The Motley Fool",
      "published": 1795908837,
-     "text": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks The Motley Fool"
+     "text": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks The Motley Fool",
+     "summary_th": "บทความระบุว่าตลาดหุ้นสหรัฐฯ ส่งสัญญาณเตือนครั้งที่ 6 ในรอบ 156 ปี และดูประวัติว่าหุ้นมักเป็นอย่างไรหลังจากนั้น",
+     "importance": 1,
+     "numbers": [
+      "156"
+     ],
+     "tags": [
+      "stock market",
+      "market warning"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "ecf8bc57f358",
@@ -908,7 +948,18 @@
      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWWZpYVFsaEJXQ2dKU2c5OWU5VmQ0aG5TTmxhUzZ1U1VwenlsOUNCQnhhcHJjdFRFRkFPRXZndUl4RjZpdjN5YU55bWVaaXZaWDVCc0tkd25ncVFDcnZtWEdabHJKT3JxcWZnUnl1ZFBuZ2ItOWRnd2pIeHB2emtoaXBwQ29rVlNpQ0tGNVhhTXJ4NjNsU01naUhSZDIzODAyQXlyNFZyZWh1Q3J1R2VfdFpiLW93NEhXMFJyMWZudWVCMF8xd05oeDZEQzNGMXdYSDExX1dFcEJNbG5DT2dldzdXSzhQd0lGbkZyS2JiTQ?oc=5",
      "source": "Foreign Policy Journal",
      "published": 1795907100,
-     "text": "December 14 Shareholder Vote Could Determine Whether Trump Media (NASDAQ: DJT) Breaks Out Or Breaks Down Further Foreign Policy Journal"
+     "text": "December 14 Shareholder Vote Could Determine Whether Trump Media (NASDAQ: DJT) Breaks Out Or Breaks Down Further Foreign Policy Journal",
+     "summary_th": "ผลการลงคะแนนของผู้ถือหุ้น Trump Media (DJT) ในวันที่ 14 ธันวาคม อาจกำหนดว่าราคาหุ้นจะทะลุขึ้นหรือลงต่อ",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "trump media",
+      "shareholder vote"
+     ],
+     "entities": [
+      "Trump Media"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "08352d5204dd",
@@ -916,7 +967,21 @@
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBINkpTdWRBM3BDQlJRdWJpdV9Zcms1LTQ0S1Q0R2VSTTlfeHljQjRRMW95Sl9tdnVNclZaZVgtcWFoUUNKcnQ1bFM4MlpzTGJnWklDcUJzWXRFZFlKblNlSDk1a2VHb1VMTDV3NTllMkdNdjJsMmc?oc=5",
      "source": "BigGo Finance",
      "published": 1795905300,
-     "text": "PepsiCo's 54-Year Dividend Streak Draws Attention as Nasdaq Stalls in 2026 BigGo Finance"
+     "text": "PepsiCo's 54-Year Dividend Streak Draws Attention as Nasdaq Stalls in 2026 BigGo Finance",
+     "summary_th": "PepsiCo จ่ายเงินปันผลต่อเนื่องมา 54 ปี ขณะที่ดัชนี Nasdaq ทรงตัวในปี 2026",
+     "importance": 1,
+     "numbers": [
+      "54"
+     ],
+     "tags": [
+      "dividend",
+      "nasdaq"
+     ],
+     "entities": [
+      "PepsiCo",
+      "Nasdaq"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "0aa7ea99d5ec",
@@ -924,7 +989,20 @@
      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRDI2OFdzbUUtdnVzOWRPQXg0MWJJSFBLMEVmRWl0anhCR1hEQ2c1aWVEbFlxUjhMMFZLaVhQd3ZuXzJXR3owcS1sTm01eks0SE5FcFUxN3dReEotbzdwSFczTTYxaGhSTFZFM0tfWEhSd09tckpnV2ZQQmhBOUcwQXJzOWdOTmtzSEtjb2liV2x4SFFTOFRvejBhT3lIRFo4OVdQaEFlQl9Dc2hZRmVYVXU1R0RfbHBGeG02MWhydTEtbG1XSFpvV00zVVJmYkRUR1VMVmk4Zw?oc=5",
      "source": "Foreign Policy Journal",
      "published": 1795904640,
-     "text": "Applied Digital (NASDAQ: APLD) Holds $41 Billion Backlog Yet Trades Near Half Its January Price Foreign Policy Journal"
+     "text": "Applied Digital (NASDAQ: APLD) Holds $41 Billion Backlog Yet Trades Near Half Its January Price Foreign Policy Journal",
+     "summary_th": "Applied Digital มียอดคงค้างงาน (backlog) 41 พันล้านดอลลาร์ แต่ราคาหุ้นลงมาราวครึ่งหนึ่งของราคาเมื่อเดือนมกราคม",
+     "importance": 1,
+     "numbers": [
+      "$41 Billion"
+     ],
+     "tags": [
+      "ai data center",
+      "backlog"
+     ],
+     "entities": [
+      "Applied Digital"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "efb84fd09a6a",
@@ -932,7 +1010,16 @@
      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQZHBHTlJvUjVjVnVGMUNfOTk1V3R5aUZobzF4MDlOMkcyY0JmMzkxVnI0MVhJVUcxVElxUkFNQjNBbnNmdWFqTzVaYlRmWFJDYl9ZOG9aX0VsNnY5cmNhTUZhOE1VSUVOQXZfOFcwY1c2WWdGakJGS3hDa2VITWR4RVFjVENaTjBET3lJR1hBUVVrQlY0OHY3anNqTWFIRWQwQk1vTUxIT3Q2VUtyUHZTWDZzWTB0MWFMZVQ2ZlU1eFdUQURYNGQ0NVR6Wkk0TVdYMXZCcGFlQ0FJYV93dDhIdHllazZZbzRDVnFPcUlTWGk2czZGZ09TaWFhbU0xamdoSzk5c0ZUR2hPYjV4TVhXQTFtMzZhYVhyX2Q3Z2xmRmN3S194cEg5SUJEdWI?oc=5",
      "source": "The Globe and Mail",
      "published": 1795903622,
-     "text": "Why Buy Growth Stocks During the Nasdaq Correction When This Dividend King Is Quietly Paying Investors More Every Year? The Globe and Mail"
+     "text": "Why Buy Growth Stocks During the Nasdaq Correction When This Dividend King Is Quietly Paying Investors More Every Year? The Globe and Mail",
+     "summary_th": "บทความแนะนำหุ้นปันผลที่จ่ายเงินมากขึ้นทุกปี ในช่วงที่ Nasdaq ปรับฐาน",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "dividend",
+      "nasdaq"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     }
    ]
   },
@@ -957,7 +1044,8 @@
      "entities": [
       "Myanmar"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "be422fc9dfba",
@@ -979,7 +1067,8 @@
       "Trump",
       "China"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "21263e86dac5",
@@ -1002,7 +1091,8 @@
       "WWE",
       "Paige"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "105ff4f482b4",
@@ -1022,7 +1112,8 @@
      "entities": [
       "Trump"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "ecb5df903f5b",
@@ -1041,7 +1132,8 @@
      "entities": [
       "Peru"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "301b7b1c5726",
@@ -1062,7 +1154,8 @@
       "gaming"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "6815b669d418",
@@ -1082,7 +1175,8 @@
       "Halk TV",
       "BBC"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "d31842a04eb0",
@@ -1100,7 +1194,8 @@
       "inflation"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "88636b06228d",
@@ -1121,7 +1216,8 @@
       "Reagan airport",
       "FAA"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "8c9ddb559cf1",
@@ -1142,7 +1238,8 @@
       "Oregon",
       "Trump"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "dd0b7a8a7e75",
@@ -1151,7 +1248,7 @@
      "source": "BBC World",
      "published": 1795828835,
      "text": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting.",
-     "summary_th": "Edochie นักแสดงระดับตำนานของไนจีเรียซึ่งเป็นที่รักทั่วยุโรปและแอฟริกา เคยสร้างชื่อในวงการกระจายเสียงมาก่อน",
+     "summary_th": "Edochie นักแสดงระดับตำนานของไนจีเรียที่เป็นที่รักทั่วแอฟริกาและนอกทวีป เคยสร้างชื่อในวงการกระจายเสียงก่อนเข้าสู่วงการภาพยนตร์",
      "importance": 0,
      "numbers": [],
      "tags": [
@@ -1163,7 +1260,10 @@
       "Nigeria",
       "Edochie"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "เพิ่มคำว่ายุโรปที่ต้นทางไม่มี (ต้นทางว่า across Africa and beyond)",
+     "checked_by": "claude/review"
     },
     {
      "id": "3e2e3e5bc4bd",
@@ -1184,7 +1284,8 @@
      "entities": [
       "Iran"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "013919c6873e",
@@ -1206,7 +1307,8 @@
      "entities": [
       "Kenneth Law"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "c44fc8769a02",
@@ -1226,7 +1328,8 @@
      "entities": [
       "Fed"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "3941eb83ee81",
@@ -1246,7 +1349,8 @@
      "entities": [
       "Vithabhai Narayangaonkar"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     }
    ]
   },
@@ -1260,7 +1364,20 @@
      "link": "https://oilprice.com/Energy/Energy-General/US-Builds-Just-10-of-Power-Lines-Needed-to-Meet-Demand.html",
      "source": "OilPrice.com",
      "published": 1795903200,
-     "text": "The U.S. power grids fail to keep up with surging electricity demand from AI and data centers, industry, and electrification. The grid bottleneck in power transmission is so extreme that it risks undermining America’s grid resilience and economy, and reducing competitiveness and energy affordability, researchers have warned. Soaring power demand contrasts with a deficit in power transmission capacity, energy policy researchers from Carnegie Mellon University and the University of California San Diego said in a Policy Forum paper published…"
+     "text": "The U.S. power grids fail to keep up with surging electricity demand from AI and data centers, industry, and electrification. The grid bottleneck in power transmission is so extreme that it risks undermining America’s grid resilience and economy, and reducing competitiveness and energy affordability, researchers have warned. Soaring power demand contrasts with a deficit in power transmission capacity, energy policy researchers from Carnegie Mellon University and the University of California San Diego said in a Policy Forum paper published…",
+     "summary_th": "ระบบสายส่งไฟฟ้าของสหรัฐฯ สร้างได้เพียงราว 10% ของที่ต้องการ ขณะความต้องการไฟฟ้าพุ่งจาก AI และศูนย์ข้อมูล",
+     "importance": 2,
+     "numbers": [
+      "10%"
+     ],
+     "tags": [
+      "power grid",
+      "ai data centers"
+     ],
+     "entities": [
+      "U.S."
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "218826123430",
@@ -1268,7 +1385,18 @@
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSzhzNlg4c0loQTBjRk1tb3hlRDhBOFlBNHhKVVNjY1BnQ1VUVEV4elJoRmM3RXlESWtDeUpJMkZGR3EtMWhfTEt4b2oxbkdQZTd6Q2JLVTNWSFlIQTVHRlllQno2NTRCUGdsTHg1eS1tWnFEeHgzU05nOEVsbE5zbkd0U29OMGdPMmVBOGVKc0M?oc=5",
      "source": "Laodong.vn",
      "published": 1795916310,
-     "text": "Gasoline and oil prices today, November 29: Strong fluctuations Laodong.vn"
+     "text": "Gasoline and oil prices today, November 29: Strong fluctuations Laodong.vn",
+     "summary_th": "ราคาน้ำมันเบนซินและน้ำมันในเวียดนามวันที่ 29 พ.ย. ผันผวนมาก",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "fuel prices",
+      "vietnam"
+     ],
+     "entities": [
+      "Vietnam"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "9f74a2ed1b2c",
@@ -1276,7 +1404,19 @@
      "link": "https://oilprice.com/Energy/Energy-General/US-Deep-Sea-Mining-Plans-Spark-an-Environmental-and-Legal-Battle.html",
      "source": "OilPrice.com",
      "published": 1795896000,
-     "text": "Since coming into office, President Trump has pushed to develop the world’s first deep-sea mining project, despite pressure from the international community to hold off on seabed mining until there is a better understanding of the environmental implications. This year, the Trump administration auctioned the country’s first deep-sea mining leases in federal waters, despite a court ruling that the environmental clearance violated federal law, leaving uncertainty about whether such projects can proceed. In April 2025, President Trump introduced…"
+     "text": "Since coming into office, President Trump has pushed to develop the world’s first deep-sea mining project, despite pressure from the international community to hold off on seabed mining until there is a better understanding of the environmental implications. This year, the Trump administration auctioned the country’s first deep-sea mining leases in federal waters, despite a court ruling that the environmental clearance violated federal law, leaving uncertainty about whether such projects can proceed. In April 2025, President Trump introduced…",
+     "summary_th": "รัฐบาลทรัมป์ประมูลสัมปทานขุดแร่ใต้ทะเลลึกในน่านน้ำกลางเป็นครั้งแรก ท่ามกลางแรงกดดันจากประชาคมโลกให้รอก่อนจนกว่าจะเข้าใจผลกระทบต่อสิ่งแวดล้อม",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "deep sea mining",
+      "environment"
+     ],
+     "entities": [
+      "U.S.",
+      "Trump administration"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "efa69a91dc63",
@@ -1284,7 +1424,22 @@
      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPLVNxSWRXN2JGcUpadmRXNG5GSWxzWWJsbEpsRnliYTgxZ3lwVHBaNEVKMmtkbldxejNrTExuV21Xa2lsR1lyQVo2dUM2T0swRWtqYTY0YW9qQmNEYkRyYy1LSnBDVmlpa2ZSY1VfNkpieTRkWklzWmc1S0RPdUptTG1PMGVnUEI2WS16N0drSlZZMW0xZWF5RnpSZTRPei1OcGJSWF9PVE9UdDR3SjE4V1FNTXh4YkRlN1B6T3g0ZkFTZE15Nk5CbWRfYmlZMXhnbHdQeFR0WGlSd2ppVGdrLU1oRUJlWXRoN2UyZU9NUjV5XzI0MG0yaWNoRVhtdlR5bmlCM012Y2JocHk5SVdwc3FiQlhRT2tNOTRreTJOSzVFRGxwUGNieXY4UXBwY2JzSFcw0gHoAUFVX3lxTE8zeGYzSnRsSmZLdWhMTmVUSmRlYWp4a0otNkNmMTFYYkFtbVZUaXlJYzNFbVhlVy1VR09BSEpqLXVxOXA3bWRseGc4Ui1LY3dJRDhwVURrNktQVGstbHJNUlQ1T3gxcW5wVVJ3X0hlWkZLUW4xb09WcEdZbC1QTURCWXBhWDI5VUwwNVM3bnl5RjVzWkhNQndTVU9HbUY0NHJ3LTNCWVdHNlF5dFFWaVUwVTkza2JadzNwZlVUYTBkQ0dFRVMzdDgzVllNSWdaZlUtWjFZa2pNTkl0QVNGLURGMmE1alBVQ1Q?oc=5",
      "source": "The Times of India",
      "published": 1795914060,
-     "text": "100 crude bomb blasts, 92 vehicles torched across Bangladesh in 19 days The Times of India"
+     "text": "100 crude bomb blasts, 92 vehicles torched across Bangladesh in 19 days The Times of India",
+     "summary_th": "ข่าวเหตุรุนแรงในบังกลาเทศ มีเหตุระเบิดแบบ crude bomb 100 ครั้งและเผารถ 92 คันในเวลา 19 วัน ไม่เกี่ยวกับตลาดพลังงาน",
+     "importance": 0,
+     "numbers": [
+      "100",
+      "92",
+      "19"
+     ],
+     "tags": [
+      "bangladesh",
+      "unrest"
+     ],
+     "entities": [
+      "Bangladesh"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "6ab142b23adc",
@@ -1292,7 +1447,19 @@
      "link": "https://oilprice.com/Energy/Energy-General/Energy-Fuels-Shelves-Rare-Earths-to-Run-a-Million-Pound-Uranium-Campaign.html",
      "source": "OilPrice.com",
      "published": 1795888800,
-     "text": "The United States just got one step closer to its long-term goal of becoming completely independent when it comes to nuclear fuel. The largest conventional uranium mill in the country is gearing up to launch a major uranium processing campaign next month, pushing to process a whopping one million pounds of natural uranium concentrate (U3O8) by early next year. The move comes in anticipation of high demand in the coming year, and comes as part of a broader push to ramp up domestic uranium supply in order to reduce the country’s reliance on…"
+     "text": "The United States just got one step closer to its long-term goal of becoming completely independent when it comes to nuclear fuel. The largest conventional uranium mill in the country is gearing up to launch a major uranium processing campaign next month, pushing to process a whopping one million pounds of natural uranium concentrate (U3O8) by early next year. The move comes in anticipation of high demand in the coming year, and comes as part of a broader push to ramp up domestic uranium supply in order to reduce the country’s reliance on…",
+     "summary_th": "โรงงานแปรรูปยูเรเนียมที่ใหญ่สุดในสหรัฐฯ จะเริ่มแคมเปญแปรรูปยูเรเนียมธรรมชาติ 1 ล้านปอนด์ (U3O8) ในเดือนหน้า ตั้งเป้าเสร็จภายในต้นปีหน้า",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "uranium",
+      "nuclear fuel"
+     ],
+     "entities": [
+      "Energy Fuels",
+      "U.S."
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "090474530ba8",
@@ -1300,7 +1467,18 @@
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCUnJhME5CTHR0SXUwaVE1bVphZ1h3RFh3X3VwNzl1RDExVmtjUmQwd2tEM3RtOXFhYmpFQTVscWFrMldabFpiR1NoZU5LUUc3ZDU1aEJfZ3RkbTl0SUkwVm5rcjVjMmJPUGN6Q0Z0eTBvdkhjVUE?oc=5",
      "source": "BigGo Finance",
      "published": 1795913700,
-     "text": "Global Oil Prices Cool Off; Vietnam Retail Fuel Prices Forecast to Fall Further Next Cycle BigGo Finance"
+     "text": "Global Oil Prices Cool Off; Vietnam Retail Fuel Prices Forecast to Fall Further Next Cycle BigGo Finance",
+     "summary_th": "ราคาน้ำมันโลกปรับลง และมีการคาดการณ์ว่าราคาน้ำมันขายปลีกในเวียดนามรอบถัดไปจะลดลงอีก",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "oil prices",
+      "vietnam"
+     ],
+     "entities": [
+      "Vietnam"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "fed8ac9ac484",
@@ -1308,7 +1486,18 @@
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT0pWaXY3RDNMZEQtemlDM2VzSmxkZjVMYU9kR2ZVQVVtdGkxNmdNZDZHaEtSUmZqTW5oSG5yYnE2MDdnMG82OWJjeUg3SHNwSEZjbGZWYXVDU1c1OVlYRGxfb1Y1eW43UjBfVl91RlZITXM4dE0wNVVMTUhTM2NyNXl6V3MzMHB0ZzBaNXEwUXlmOHV2ajVNVW9qbDZhVzgyeGpR?oc=5",
      "source": "Vietnam.vn",
      "published": 1795913082,
-     "text": "Fuel prices today, November 29th: With fluctuating global oil prices, will gasoline prices increase next week? Vietnam.vn"
+     "text": "Fuel prices today, November 29th: With fluctuating global oil prices, will gasoline prices increase next week? Vietnam.vn",
+     "summary_th": "ราคาน้ำมันเวียดนามวันที่ 29 พ.ย. ขึ้นลงตามราคาน้ำมันโลก บทความถามว่าสัปดาห์หน้าเบนซินจะขึ้นหรือไม่",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "fuel prices",
+      "vietnam"
+     ],
+     "entities": [
+      "Vietnam"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "b5d0b9b78354",
@@ -1316,7 +1505,20 @@
      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNV181TnRhM3RGSU5qNjcybHMwa1lfZzFtRHhSVDNTTWNrR3FXMGUtUHdsVFgzcnEtdE8wX0YwdGJWazN3SjZNa3J0U3dwTGNjckRwM2RRaW9vZVRBNFBOZnZpdTZuVmRoZDB6QllLRXFUcEtjbUFfRHhxbHk0UkRCLTExTWpNYkwtakZXV2N4X1lTUnRGX0h2TGhnWVM3TkdyQWl4R2FtMHJwOGd6YmY5RFBiRHphdThEYnZSQ2ZjVU9PNjhPdXZSSjF6bmxJX2N5b3BfS0lHa3RUdHRjcVlrVUlsOGZZcE5JdjhWeWMtSQ?oc=5",
      "source": "NewsBreak: Local News & Alerts",
      "published": 1795910448,
-     "text": "Brent Crude Falls 20% From High in a Month, Have Oil Prices Peaked? 2027 Trend Analysis and Forecast NewsBreak: Local News & Alerts"
+     "text": "Brent Crude Falls 20% From High in a Month, Have Oil Prices Peaked? 2027 Trend Analysis and Forecast NewsBreak: Local News & Alerts",
+     "summary_th": "น้ำมันดิบ Brent ลดลง 20% จากจุดสูงสุดในหนึ่งเดือน บทความตั้งคำถามว่าราคาน้ำมันขึ้นถึงจุดสูงสุดแล้วหรือไม่",
+     "importance": 2,
+     "numbers": [
+      "20%"
+     ],
+     "tags": [
+      "brent",
+      "oil prices"
+     ],
+     "entities": [
+      "Brent crude"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "6c82df3310b1",
@@ -1324,7 +1526,21 @@
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbDNQeW0yamI5TlZpdXB6cDJUTl9nbHI4aFBFUFNadUxLTlZLQzRIYnhhSnM0NTRJN1dJZDZ4ZVJQcUtfbDVvcmIyUTI1NVkwNHFldFE2WU1yR0RJOU81SkRmNV8wMS1ZWnoyTjI3dS15U1lZUzRKaUNTTWVGaDdtd04xckVSRk9aM29PbVJXZ0RZWmkxa3oyX3VHOVdEUWdVUzMwaUJQNA?oc=5",
      "source": "Latin Times",
      "published": 1795906742,
-     "text": "Venezuela's Oil Comeback: 734K Barrels a Day Reclaim Second Spot in U.S. Market Latin Times"
+     "text": "Venezuela's Oil Comeback: 734K Barrels a Day Reclaim Second Spot in U.S. Market Latin Times",
+     "summary_th": "น้ำมันจากเวเนซุเอลา 734K บาร์เรลต่อวัน กลับมาเป็นอันดับ 2 ในตลาดสหรัฐฯ",
+     "importance": 2,
+     "numbers": [
+      "734K"
+     ],
+     "tags": [
+      "venezuela oil",
+      "us imports"
+     ],
+     "entities": [
+      "Venezuela",
+      "U.S."
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "b56b1256033c",
@@ -1332,7 +1548,19 @@
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYXJtdXVuUWVLSzhFWklHcXdKZERSOF94a3hZRm1odVhSMF9iNUNqLUJmNnpqV2xOcF9CQUhobnZMa2w1STNxaEpNV0JKSERhYjNRaXVFUzRIU3hzdWluT0k2Tld2NVRJVDJxd01hcEhuc2xPLUlfa3BoOFFuTDQzM2FMYWtWb0pxWmxGR0RUNGZSdVJYcWNXMDRRR0ZYY0Nic2c?oc=5",
      "source": "Beinsure",
      "published": 1795899571,
-     "text": "US denies Iran’s naval claims as Strait of Hormuz tensions lift oil prices Beinsure"
+     "text": "US denies Iran’s naval claims as Strait of Hormuz tensions lift oil prices Beinsure",
+     "summary_th": "สหรัฐฯ ปฏิเสธข้ออ้างทางทะเลของอิหร่าน ท่ามกลางความตึงเครียดในช่องแคบฮอร์มุซที่ดันราคาน้ำมันขึ้น",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "strait of hormuz",
+      "iran"
+     ],
+     "entities": [
+      "Iran",
+      "U.S."
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "8c727f0465ac",
@@ -1340,7 +1568,21 @@
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb0p5OExVWkZJOG9sZUhXbTRjUi0zQllXUkNFTGFVY19Ib05aWXlhaG5wVl9TSmUtNldQaVNNdmtCWXdZMXR6N0dQNlg3c1VQWjRJS3EzQnhIUjQ4eGtZZWhId251SHBrMWFpLVh0aG1OYTRwN1pGSjRQcnRVSnBiZ3pQa01Kc2FjUF9YWGNCcVFCV3RvZnB5R2NJZ2lyOE9tTVpvSnVCUzJwbU4yYmtuSGZ5LUNuSzZvWS1KaFN3SFQ?oc=5",
      "source": "VT Markets",
      "published": 1795898922,
-     "text": "Brent crude tops $96 as Middle East risks rise ahead of OPEC+ quota decision VT Markets"
+     "text": "Brent crude tops $96 as Middle East risks rise ahead of OPEC+ quota decision VT Markets",
+     "summary_th": "น้ำมันเบรนท์แตะเกิน 96 ดอลลาร์ ท่ามกลางความเสี่ยงในตะวันออกกลาง ก่อนที่ OPEC+ จะตัดสินโควตาการผลิต",
+     "importance": 2,
+     "numbers": [
+      "$96"
+     ],
+     "tags": [
+      "opec+",
+      "brent"
+     ],
+     "entities": [
+      "OPEC+",
+      "Brent crude"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "7a7fa4a3e597",
@@ -1348,7 +1590,18 @@
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdjFGY0RVcFhqZzBLN3kyOG40S21kbEFVS2ZEaUZDVEI3R3JMNlRZX2MtZGlyRUVSOTc1LUhmenI1bWJnS05LeEgxSmNpT2xHMk8wb1FkcWRqRUYwRl9PQ0dIY29NY25TWlNsS3JfM0RaZVF3czVWd0hrSVRZbEE2cA?oc=5",
      "source": "Aktualita.co",
      "published": 1795896307,
-     "text": "Pertamina Fuel Prices Ahead of December 2026: 5 Factors Determining Pertamax and Dexlite Hikes Aktualita.co"
+     "text": "Pertamina Fuel Prices Ahead of December 2026: 5 Factors Determining Pertamax and Dexlite Hikes Aktualita.co",
+     "summary_th": "บทความอธิบายห้าปัจจัยที่จะกำหนดการปรับราคา Pertamax และ Dexlite ของ Pertamina สำหรับเดือนธันวาคม 2026",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "fuel prices",
+      "indonesia"
+     ],
+     "entities": [
+      "Pertamina"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "8f0c5bd4eb19",
@@ -1356,7 +1609,20 @@
      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUlVOUlJJQ2RsM21kU3RVdDltZFpnZVlJSjhZSWlPNlhSdFJvbXNROUVDY1FSZlhxTExxbHhldmRjVDVTNEQ1Znl1QzJCMFpHWlo3RXVkMWo1ZExJYnRaT0pzdXBlMlR0RmpIRUZGdnJIaDlwREJtVEJiaENTSHBvQWEwU0VnbWdmb3cycUh3SUdmZTNrVV9NX1BGQk1nT2hrZ19JeDFnTmdfdS1pUS1JbDA4cS1CYmEtWW5LQWlsQ21SZGZqZ284eXhBbzBuRGNqTk1xNzFoR1hnR1ZfZEZR?oc=5",
      "source": "Energy News Beat",
      "published": 1795893823,
-     "text": "Brent Rose After Strikes on Saudi Oil Sites, but U.S. Pump Prices Kept Falling. Here Is What the Inventories Say Energy News Beat"
+     "text": "Brent Rose After Strikes on Saudi Oil Sites, but U.S. Pump Prices Kept Falling. Here Is What the Inventories Say Energy News Beat",
+     "summary_th": "น้ำมันเบรนท์ขึ้นหลังมีการโจมตีแหล่งน้ำมันในซาอุดีอาระเบีย แต่ราคาน้ำมันหน้าปั๊มในสหรัฐฯ ยังลดลง",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "brent",
+      "saudi arabia"
+     ],
+     "entities": [
+      "Saudi Arabia",
+      "Brent crude",
+      "U.S."
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "fe71de897b47",
@@ -1364,7 +1630,18 @@
      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYkFOMkpTMm8zekZxa3pNM0J6ZVRKUzFRMUVFQzBOSG56S3dvVDl6c0xidXRqZHZyRERKVVU1LWpacVJ6RHp2TlM5THVPbkZFUFVLakV1bzlSY0hkeHFfWTk3UnpNd29aTUl2bU04NXkwTWU5M2Q0Q0VKSDhqNDdzOUxQY2UybnN0OGlrdXFTSnpPUUtJUGplb0h3bldoR2NjZkNBYkYtS05BR2l0TV8wQjhzVGVINGl5cTlGZ1Q5MmtacnhHT1VqZUxPTjRsdHdhN0FKUmR3QQ?oc=5",
      "source": "MSN",
      "published": 1795893525,
-     "text": "Crude prices retreat on possible increase in OPEC crude output MSN"
+     "text": "Crude prices retreat on possible increase in OPEC crude output MSN",
+     "summary_th": "ราคาน้ำมันดิบปรับลง หลังมีความเป็นไปได้ว่า OPEC จะเพิ่มกำลังการผลิต",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "opec",
+      "crude oil"
+     ],
+     "entities": [
+      "OPEC"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "50776e84bd94",
@@ -1372,7 +1649,20 @@
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYktadnEwQksyWFRnakdVMGl1Y1lMZXI0Q19lS0dzVU1kRkxuUWpFVEtpLXJycmxuQW5BclUzMGNlQlZBazY5a1d5QzlMTnBNVUdQWU9NMm9ybEVmTzBZRGkxRUlYMTltUjF2UG9McXRDQXkyWEJweFM0bHhMZEl1ak5GR3N1eFhHTkhiMGVtOC1IQTE3UWFHc0V6VGFYRW11UHJFNi11X1ZMVWMycHBn?oc=5",
      "source": "Latin Times",
      "published": 1795890410,
-     "text": "Washington Blocked Venezuela's OPEC Dues in Covert Campaign to Weaken Cartel: Report Latin Times"
+     "text": "Washington Blocked Venezuela's OPEC Dues in Covert Campaign to Weaken Cartel: Report Latin Times",
+     "summary_th": "ตามรายงาน สหรัฐฯ ปิดกั้นการชำระค่าสมาชิก OPEC ของเวเนซุเอลา เป็นส่วนหนึ่งของความพยายามทำให้กลุ่มอ่อนแอลง",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "opec",
+      "venezuela"
+     ],
+     "entities": [
+      "OPEC",
+      "Venezuela",
+      "U.S."
+     ],
+     "model": "claude/routine"
     }
    ]
   },
@@ -1386,7 +1676,21 @@
      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMTYwZ0FMLVpvX2VFNmZ0QmlwRC1ZYlVmbFg4OUFBdktLN1VGUUxWTjRNY3hBV0JNbS1rUVFHbFYzcHgwcllpSWlKRDcyUlNVMG1iNTRhMW12dXRYRXRkbDBpWU5vQVJ3eURPa2dEQXNBTHBFZE9sQ3ZoZklVbUNCbmptZklDT1ROeHlCRmxMSXIyc29RZ1FKNFpwVUhWdzF2eGxjM2FCMDhrRFljdkdQTG1vZXYwQmZzdlduRzF2T0Q1WWk4eHFodXUzeURlTjdWckd4UA?oc=5",
      "source": "theopenpress.in",
      "published": 1795917354,
-     "text": "Gold Price Today, November 29, 2026: 24K Gold at ₹1.26 Lakh, 22K at ₹1.15 Lakh; Check Latest Rates in India theopenpress.in"
+     "text": "Gold Price Today, November 29, 2026: 24K Gold at ₹1.26 Lakh, 22K at ₹1.15 Lakh; Check Latest Rates in India theopenpress.in",
+     "summary_th": "ราคาทองคำในอินเดียวันที่ 29 พ.ย.: ทอง 24K อยู่ที่ 1.26 แสนรูปี และทอง 22K อยู่ที่ 1.15 แสนรูปี",
+     "importance": 1,
+     "numbers": [
+      "1.26 Lakh",
+      "1.15 Lakh"
+     ],
+     "tags": [
+      "gold price",
+      "india"
+     ],
+     "entities": [
+      "India"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "2dbd959b3631",
@@ -1394,7 +1698,21 @@
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNT192YWI4a3R0bWtoOUlqVjItc0wxSDVKS2Y2RUVxNXZjd2J0SXh0dWRFWmxkNlgtYzBGb2ZBT2lKNU02RHhDU3lIcDNCSFdheTBXU1lsMHZTX3NYazZlMktMVUE0NGUwbXVmUEo1MXV6clJ3Rjk4US0zTXo2QkRjemNBTklsaHYtanc?oc=5",
      "source": "theopenpress.in",
      "published": 1795914018,
-     "text": "China’s Gold Buying Spree Crosses $209 Billion: Is Beijing Preparing for a World Beyond the US Dollar? theopenpress.in"
+     "text": "China’s Gold Buying Spree Crosses $209 Billion: Is Beijing Preparing for a World Beyond the US Dollar? theopenpress.in",
+     "summary_th": "การซื้อทองคำของจีนรวมมูลค่าแตะ 209 พันล้านดอลลาร์ บทความตั้งคำถามว่าปักกิ่งกำลังเตรียมโลกที่ไม่ใช้ดอลลาร์หรือไม่",
+     "importance": 2,
+     "numbers": [
+      "$209 Billion"
+     ],
+     "tags": [
+      "gold",
+      "china",
+      "dollar"
+     ],
+     "entities": [
+      "China"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "2a4a513cdfc2",
@@ -1402,7 +1720,19 @@
      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdXhqNWJDV3Y4NG5WNF84ZUh4MzM5R1lBRTFRYUZJVUZKSzdPemxtdFVqSXhZX3E3bzNyUmhLdkNmZU9Ob2xNUW5sWktwdU8wZ2hTdWRZWUVnTXRRdkJSMGo3WW9rcU1qN1lZMjktRHFDU3hzNnc1Y3hncEZqLW5zS2Zwa0pSdjJVSjhqMWg5MUl5X09ZOEdDYTBZYndteUg4Y1g2czhOZE9IVXc0anh1ZDlhS0pYZl9VTHJUd0ktR0l3d1hHZnpLN0V5S25XTHYwb2NOTV9SSHJXWVhiWDR5dzZxcy1haWI1eFpiMFVia3ZKeDjSAfgBQVVfeXFMTlhLS19PakZYMl9UYnM4YmRFVzNpTXpzckxvSFBHR1dtZTN2S0Rub2hkQ2JqVzJEd0xYMUxYdFZBQzZYWGh2a1lMQkhjX2ZtT1pjaWFQZTZjSFRuYk0yOHE2YmVJS0FjU3FXdkh0MDZfaEV3VFpOTnNJbU5PcW5mTGlQcVI4eDlCVFRkZTU4a0FzYVBqZ1ZNT2pEamkxc09TLWJ6S016OUJaX0NLUHNwRkZNNFFjUHFuSUtCN3ZITHBkVWFadk9WRTdwSzZzOFVSdkdpUUUxWHVDYXgtcDJsdk9aNGVLNUFET3QzaDFmRFZzYkp5bzBfdEM?oc=5",
      "source": "DNA India",
      "published": 1795916091,
-     "text": "Gold, Silver prices today, November 29, 2026: Check city-wise rates in Delhi, Mumbai, Chennai, Kolkata and more DNA India"
+     "text": "Gold, Silver prices today, November 29, 2026: Check city-wise rates in Delhi, Mumbai, Chennai, Kolkata and more DNA India",
+     "summary_th": "ราคาทองและเงินในอินเดียวันที่ 29 พ.ย. แยกตามเมืองใหญ่ เช่น เดลี มุมไบ เจนไน และโกลกาตา",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "gold price",
+      "silver",
+      "india"
+     ],
+     "entities": [
+      "India"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "27df87fd4511",
@@ -1410,7 +1740,23 @@
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdUpKMndzcFFfZjN0X2ZMNEFsczVmYUV5MUFJZWZUenFmNmxzS2lkeFNsanBKVzhWM29jVm1KdUxoMnpVLXVtQVFnOUNTWFhLMk45MjRyaXpEbHpqSGpyNUdzSGZheUtPaUtxWW1YZHM1ZlkwTDdyeXc1em1Ka0RlNQ?oc=5",
      "source": "theopenpress.in",
      "published": 1795898202,
-     "text": "RBI Gold Reserves Share Nears 14% After Global Price Correction; India Still Holds 880.52 Tonnes theopenpress.in"
+     "text": "RBI Gold Reserves Share Nears 14% After Global Price Correction; India Still Holds 880.52 Tonnes theopenpress.in",
+     "summary_th": "ส่วนแบ่งทองคำในทุนสำรองของ RBI ใกล้ 14% หลังราคาทองปรับตัวลง อินเดียยังถือทองคำ 880.52 ตัน",
+     "importance": 2,
+     "numbers": [
+      "14%",
+      "880.52"
+     ],
+     "tags": [
+      "gold",
+      "reserves",
+      "india"
+     ],
+     "entities": [
+      "RBI",
+      "India"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "96d60ee06c22",
@@ -1418,7 +1764,17 @@
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORFZXUS1UbG5MeXUtdFMyaGIzckNYVzFRU21oSWczcENZM0dSbU5ubk1EVEt0b1Y0b3MydGhRZWRkejZjcXZaY1o3X3hfekFRUDlFYjUwZmJZcngwN2Z6WU5NVm50VVVpTnBvSTFBeWI3Z2FhYmZZU2tmWnFmQk9jR25yWXVWYU5wd0hCdHc0OFh5cWxxV3A2MHJhUUQ4VEZ2N1E?oc=5",
      "source": "Vietnam.vn",
      "published": 1795915364,
-     "text": "Having just regained the $3,600 mark, will gold prices continue to rise or reverse and fall next week? Vietnam.vn"
+     "text": "Having just regained the $3,600 mark, will gold prices continue to rise or reverse and fall next week? Vietnam.vn",
+     "summary_th": "ราคาทองคำกลับขึ้นมาเหนือระดับ 3,600 ดอลลาร์ บทความตั้งคำถามว่าสัปดาห์หน้าจะขึ้นต่อหรือกลับลง",
+     "importance": 1,
+     "numbers": [
+      "$3,600"
+     ],
+     "tags": [
+      "gold price"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "f6cc3b692178",
@@ -1426,7 +1782,17 @@
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE11VXlMMGdhcGJ6RVdfZDRnYXJKSVRJOXJOZFY4emwybWhSdy1ISE8xTy14RkxDT0hnZTdHQUN4emVIbjk3dmdHeDZPQ3B0akNneUdrUHhqZVJ4NnktZ2pLMjRYSXVuMXZGVjFEMldnN0VQZGhHejhrbV9n?oc=5",
      "source": "Bol News",
      "published": 1795894938,
-     "text": "Gold Prices Surge Rs11500/Tola; Intl. Bullion Market Up Bol News"
+     "text": "Gold Prices Surge Rs11500/Tola; Intl. Bullion Market Up Bol News",
+     "summary_th": "ราคาทองคำพุ่งขึ้น 11,500 รูปีต่อโทลา และตลาดทองคำระหว่างประเทศปรับตัวขึ้น",
+     "importance": 1,
+     "numbers": [
+      "Rs11500"
+     ],
+     "tags": [
+      "gold price"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "36954ff0dbc5",
@@ -1434,7 +1800,15 @@
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRHhOZEExX2lpUE43OFU1aVppV2F1V3hnWGVKR0dIamZqMUVNc1p4cjhJbEtocWNUVXc3X3Rza0hKSmhVZkFUNmtTNjdkelYwQ2NsUzVRMEUzdWFCMzZRUi1VVWZyX1NpVmZ5eEZuY3ZvbzZKWGFlQjJhUDZFaW04YVVKdERFd1hDNHl6QmlzcURRcnRzdjBtWHV0eFpVSjJJUXRPdXZPMHlkbWV3aVBIOXR5YWktLWgwT3pkdzE1VUE?oc=5",
      "source": "Laodong.vn",
      "published": 1795914861,
-     "text": "Reasons why many experts predict more positively about gold prices after a week of sharp drops Laodong.vn"
+     "text": "Reasons why many experts predict more positively about gold prices after a week of sharp drops Laodong.vn",
+     "summary_th": "ผู้เชี่ยวชาญหลายคนมองราคาทองคำในทางบวกมากขึ้น หลังราคาร่วงแรงมาหนึ่งสัปดาห์",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "gold price"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "06106d6c03f1",
@@ -1442,7 +1816,22 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PQ3hlZzFMajItUC1FOWNBWHZJSXYxZUtTdU91VVRoMTlteVMtc2o3MVZjZHZMY2d5ZmNsZkNNb2kyalVieU1LQzV5TWozZjVrVUIyRTF4ZFhwd0xOX0F5X1ljWkNtUW5QQUpnRzg4UjdUUktHX3pISmtLbWxKVTQ?oc=5",
      "source": "theopenpress.in",
      "published": 1795877913,
-     "text": "Gold Silver Price Today, November 28, 2026: 24K Gold at ₹1.25 Lakh, Silver Nears ₹1.54 Lakh per Kg theopenpress.in"
+     "text": "Gold Silver Price Today, November 28, 2026: 24K Gold at ₹1.25 Lakh, Silver Nears ₹1.54 Lakh per Kg theopenpress.in",
+     "summary_th": "ราคาทองและเงินในอินเดียวันที่ 28 พ.ย.: ทอง 24K อยู่ที่ 1.25 แสนรูปี และเงินใกล้ 1.54 แสนรูปีต่อกิโลกรัม",
+     "importance": 1,
+     "numbers": [
+      "1.25 Lakh",
+      "1.54 Lakh"
+     ],
+     "tags": [
+      "gold price",
+      "silver",
+      "india"
+     ],
+     "entities": [
+      "India"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "ada0b757b095",
@@ -1450,7 +1839,18 @@
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNY0t0dVFoTERpdTJJR1k3SXBnNGMtWmpJdU1uamQ4em1JQzZCdWpSUGN2ODBfVFVGalRKNEp0V0J3MTVXbjJObTdIc1hPcUlCWTBEdnppTG1UVVhpZXZZbEhsdEpzUnFmOVpreUtZNWR2eWdjaUh3RVVMZEhzU0pjUlhB0gGAAUFVX3lxTFBJWVV1VUNDOUxPWFRYQURfWnc2bXgwRDRIbHQwX201eExYUEJsSE1hYmdvTFNRM255WHFaTzg0elg0MVZmcGdHYmRtTm5OWkxDY0N2M2JaWTFCT1NNSWd6bU56Sk44dFRJM3V4c2ZRYjB1Q1RUYWdzMUhuQ29QV3Jf?oc=5",
      "source": "প্রবাসীর দিগন্ত",
      "published": 1795914587,
-     "text": "Gold Price in Bangladesh, Live Chart Today, 29 November 2026 প্রবাসীর দিগন্ত"
+     "text": "Gold Price in Bangladesh, Live Chart Today, 29 November 2026 প্রবাসীর দিগন্ত",
+     "summary_th": "ข่าวราคาทองคำในบังกลาเทศวันที่ 29 พ.ย. เป็นหน้ากราฟราคาสด หัวข่าวไม่มีตัวเลขเพิ่มเติม",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "gold price",
+      "bangladesh"
+     ],
+     "entities": [
+      "Bangladesh"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "a04251b0fda0",
@@ -1458,7 +1858,15 @@
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQXFJRjBXT0pSZk5CZDhfclpoeWUzcFVuUVFwTV9oZVl2eTFxZEIxczFnNl9oLUp6SWZMMzlVY0R3T3VKZHVaTkNlbjdxXzN5YkI0TUFfYzdWRzllLVpaRXg5ZHd3NkJQeVB3amQzMDFydWNvOVVoelhMdExzNUtpSW5saE5wYWc?oc=5",
      "source": "Haberler.com",
      "published": 1795870202,
-     "text": "Fake police officers in Izmir scared an elderly couple with FETÖ! They were caught with the gold. Haberler.com"
+     "text": "Fake police officers in Izmir scared an elderly couple with FETÖ! They were caught with the gold. Haberler.com",
+     "summary_th": "ในเมืองอิซเมียร์ (ตุรกี) มีคนปลอมตัวเป็นตำรวจข่มขู่คู่สามีภรรยาสูงอายุ และถูกจับได้พร้อมทองคำ",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "crime"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "b019e5d1189c",
@@ -1466,7 +1874,20 @@
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNGFENjJCd2ttTlk4QlBMR3RsMC1wZmlRMXFEZkh6Vm9HOTBCa3FQZ2V5VWt0Mzk2SVYtS2hHaDZOWU4yOWpUbVFXdGE3b2xEanoyeEpoMFZOcHFMbUliVVJXOHB0SEJaeUR1M3gzZURiX0FPWk9ZdEdGNDhqUGpiVk5WTENXUHVPLXc?oc=5",
      "source": "theopenpress.in",
      "published": 1795913364,
-     "text": "Gold Rate Today 29 November 2026: 24K Gold at ₹13,056.92 Per Gram in India; Check 22K and 18K Prices theopenpress.in"
+     "text": "Gold Rate Today 29 November 2026: 24K Gold at ₹13,056.92 Per Gram in India; Check 22K and 18K Prices theopenpress.in",
+     "summary_th": "ราคาทองคำในอินเดียวันที่ 29 พ.ย.: ทอง 24K อยู่ที่ 13,056.92 รูปีต่อกรัม",
+     "importance": 1,
+     "numbers": [
+      "13,056.92"
+     ],
+     "tags": [
+      "gold price",
+      "india"
+     ],
+     "entities": [
+      "India"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "3ebfc5d98efa",
@@ -1474,7 +1895,20 @@
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZl9hTG5MR1BsVGJ6TzNwaDYzVmdfZm9TUURFeW9yb0wyeDBnRmFIOERDZm5mQWl0bEl0azJVM196Qmlrc3NvdFEwcHowdjhzQW05MklkT0pER3I0LW5lZEYxUDFCWDVIODByNW1Ncjl5ZkZQa3lXNGFiNnFXcWpqMkx1aUZ5emwzMEUxM2RKUlRmUW5wUTBaUU5ndnhFT21u?oc=5",
      "source": "https://ascendants.in/",
      "published": 1795868315,
-     "text": "Gold Rebound Faces Fresh Threat as HSBC Warns $3,400 Support Could Break https://ascendants.in/"
+     "text": "Gold Rebound Faces Fresh Threat as HSBC Warns $3,400 Support Could Break https://ascendants.in/",
+     "summary_th": "HSBC เตือนว่าแนวรับทองคำที่ 3,400 ดอลลาร์อาจถูกทะลุ ขณะที่ราคาทองกำลังฟื้นตัว",
+     "importance": 1,
+     "numbers": [
+      "$3,400"
+     ],
+     "tags": [
+      "gold",
+      "technical analysis"
+     ],
+     "entities": [
+      "HSBC"
+     ],
+     "model": "claude/routine"
     }
    ]
   },
@@ -1488,7 +1922,22 @@
      "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
      "source": "TechCrunch",
      "published": 1795904881,
-     "text": "Sounds like SpaceX CEO Elon Musk was not happy when he found out."
+     "text": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+     "summary_th": "รายงานว่าอิหร่านใช้ Starlink ในปฏิบัติการทางทหารต่อสหรัฐฯ และซีอีโอ SpaceX ไม่พอใจเมื่อรู้เรื่องนี้",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "starlink",
+      "iran"
+     ],
+     "entities": [
+      "Iran",
+      "Starlink",
+      "SpaceX",
+      "Elon Musk",
+      "U.S."
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "908feb6a31f2",
@@ -1496,7 +1945,22 @@
      "link": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
      "source": "The Verge",
      "published": 1795900500,
-     "text": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string is down to $179.99 ($100 off) at Amazon, Walmart, and Govee, […]"
+     "text": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string is down to $179.99 ($100 off) at Amazon, Walmart, and Govee, […]",
+     "summary_th": "ไฟประดับกลางแจ้ง Govee รุ่น 50 ฟุตลดเหลือ 125.99 ดอลลาร์ และรุ่น 100 ฟุตเหลือ 179.99 ดอลลาร์ในช่วง Black Friday (ข่าวโปรโมชัน)",
+     "importance": 0,
+     "numbers": [
+      "$125.99",
+      "$179.99"
+     ],
+     "tags": [
+      "deals",
+      "smart home"
+     ],
+     "entities": [
+      "Govee",
+      "Amazon"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "f222dfc6f0d8",
@@ -1504,7 +1968,19 @@
      "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
      "source": "Hacker News",
      "published": 1795881354,
-     "text": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 647 # Comments: 261"
+     "text": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 647 # Comments: 261",
+     "summary_th": "กระทู้ Hacker News ชื่อว่า การลดความสามารถของโมเดลแบบเงียบๆ คือการก่อวินาศกรรม มีคะแนน 647 และความคิดเห็น 261",
+     "importance": 1,
+     "numbers": [
+      "647",
+      "261"
+     ],
+     "tags": [
+      "ai models",
+      "hacker news"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "b800e782f553",
@@ -1512,7 +1988,21 @@
      "link": "https://www.techmeme.com/261128/p10",
      "source": "Techmeme",
      "published": 1795900801,
-     "text": "Washington Post : Sources: Iran used Starlink to help wage attacks on US forces early in the war; SpaceX later imposed new restrictions and paused its Indirect Reselling Program — In the early days of the Iran war, Musk was furious to learn of violations of his satellite internet service both by Tehran and the Pentagon."
+     "text": "Washington Post : Sources: Iran used Starlink to help wage attacks on US forces early in the war; SpaceX later imposed new restrictions and paused its Indirect Reselling Program — In the early days of the Iran war, Musk was furious to learn of violations of his satellite internet service both by Tehran and the Pentagon.",
+     "summary_th": "รายงานของ Washington Post ระบุว่าอิหร่านใช้ Starlink ช่วยโจมตีกองกำลังสหรัฐฯ ช่วงต้นสงคราม และ SpaceX ภายหลังจำกัดการใช้งานและหยุดโครงการขายต่อ",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "starlink",
+      "iran war"
+     ],
+     "entities": [
+      "SpaceX",
+      "Iran",
+      "Starlink",
+      "Pentagon"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "259243c742ec",
@@ -1520,7 +2010,18 @@
      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
      "source": "BleepingComputer",
      "published": 1795887959,
-     "text": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]"
+     "text": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+     "summary_th": "College Board ยืนยันการถูกเจาะข้อมูล หลังนักเรียนพบรหัสผ่านถูกเปลี่ยนในช่วงวันขอบคุณพระเจ้า ผู้โจมตีเข้าถึงระบบลงทะเบียนและระบบขอทุนการศึกษา",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "data breach",
+      "cybersecurity"
+     ],
+     "entities": [
+      "College Board"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "9fef8d390809",
@@ -1528,7 +2029,20 @@
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbkVET0trZ3BkZ0dRRkJvaGgydFlXMW1wQ2J0aXdNUFpKRE9CTXlCX09NWUNtOHZURnJsQlZ5bF9YMTBwV1dlekM1S2JxLUZIWUowdXRtOFI3bXp1aFJJclRPZTJSaFZKUGo4ZmtBMGU4VWVvX2dUVWdZZVJRbDBOcGl3?oc=5",
      "source": "British Heritage Travel",
      "published": 1795909616,
-     "text": "In 2014, George and Amal Clooney paid a reported £10 million for Aberlash House, a Grade II house on an island in the Thames at Sonning Eye, and in 2015 South Oxfordshire planners approved CCTV after the parish council dropped its privacy complaint British Heritage Travel"
+     "text": "In 2014, George and Amal Clooney paid a reported £10 million for Aberlash House, a Grade II house on an island in the Thames at Sonning Eye, and in 2015 South Oxfordshire planners approved CCTV after the parish council dropped its privacy complaint British Heritage Travel",
+     "summary_th": "บทความเล่าประวัติบ้านของ George และ Amal Clooney บนเกาะในแม่น้ำเทมส์ ซื้อในปี 2014 ราคาราว 10 ล้านปอนด์ (ข่าวอสังหาฯ ไม่ใช่ข่าวเศรษฐกิจ)",
+     "importance": 0,
+     "numbers": [
+      "10 million"
+     ],
+     "tags": [
+      "property"
+     ],
+     "entities": [
+      "George Clooney",
+      "Amal Clooney"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "82207b12919d",
@@ -1536,7 +2050,19 @@
      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
      "source": "TechCrunch",
      "published": 1795898700,
-     "text": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+     "text": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+     "summary_th": "Anthropic ตอบโต้ข้อกล่าวหาว่า Claude ถูกฝึกให้ก่อวินาศกรรมงาน",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "anthropic",
+      "claude"
+     ],
+     "entities": [
+      "Anthropic",
+      "Claude"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "7152baf8dca7",
@@ -1544,7 +2070,15 @@
      "link": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
      "source": "The Verge",
      "published": 1795896900,
-     "text": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, and Amazon’s various Prime […]"
+     "text": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, and Amazon’s various Prime […]",
+     "summary_th": "บทความแนะนำเล็บปลอมที่ซื้อช่วงลดราคา Black Friday และ Cyber Monday (ข่าวแนะนำสินค้า)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "deals"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "a13dd8999e03",
@@ -1552,7 +2086,20 @@
      "link": "https://www.techmeme.com/261128/p9",
      "source": "Techmeme",
      "published": 1795894201,
-     "text": "The Information : Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash — Two days before Thanksgiving, Google unveiled new controls on how AI assistants access Gmail and other Google-run productivity applications."
+     "text": "The Information : Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash — Two days before Thanksgiving, Google unveiled new controls on how AI assistants access Gmail and other Google-run productivity applications.",
+     "summary_th": "Google จะกำหนดให้เอเจนต์ AI ต้องใช้เซิร์ฟเวอร์ MCP แทน REST API เพื่อเข้าถึงแอป Workspace ตั้งแต่เดือนกุมภาพันธ์ ทำให้นักพัฒนาไม่พอใจ",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "mcp",
+      "google workspace",
+      "ai agents"
+     ],
+     "entities": [
+      "Google",
+      "Gmail"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "13777f0239ec",
@@ -1560,7 +2107,19 @@
      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOYTJaeWVQcHpWcXU1aFhLUURETXlpaW9BN2ZEcTRSN3I3RHRkSW1SVzI1WkZGa254b190OF9VYU5xbW5NTFQ1YmkxQ3NHT0VzQUtjOElUTXJzZ1BJbFhSbzAtMGhpVnM3MkxySDBCMEFZdVpBdkpOX2hsRVhJYmpvdk5LZFhVQTR0OEtMVnhxT0hGN2dySXVuMUNnTXpGb2g4cFFVaEVBbDdHbUptUjRfZnBJcW1wX29xUlZWb2tMSlMxRVdfT0J6MEtsbTBrVHhta2dpaTA5aklSZllhTHVYT28wS050YzV0OFpBa2c4TC1hRldlYXpHalN6VUM1Z0dwSlFLSzJRM0QyOEJPeUNMNmd0cmZHR2R1eW4xOTVwekpMWHVjVzJ3NkJVWGhpS2lXTnlQMXV0MjBpeUw5RjFKeg?oc=5",
      "source": "Ahmedabad Mirror",
      "published": 1795905548,
-     "text": "₹96 Lakh Apple Product Burglary Case: Interstate Theft Gang Busted in Ahmedabad, Five Accused arrest through CCTV Footage, Googled the Warehouse to Commit the Crime Finds Police Ahmedabad Mirror"
+     "text": "₹96 Lakh Apple Product Burglary Case: Interstate Theft Gang Busted in Ahmedabad, Five Accused arrest through CCTV Footage, Googled the Warehouse to Commit the Crime Finds Police Ahmedabad Mirror",
+     "summary_th": "ตำรวจอาห์มดาบาดจับแก๊งโจรข้ามรัฐ 5 คน คดีขโมยสินค้า Apple มูลค่า 96 แสนรูปี (ข่าวอาชญากรรม)",
+     "importance": 0,
+     "numbers": [
+      "₹96 Lakh"
+     ],
+     "tags": [
+      "theft"
+     ],
+     "entities": [
+      "Apple"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "5abb7c783700",
@@ -1568,7 +2127,20 @@
      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
      "source": "TechCrunch",
      "published": 1795888007,
-     "text": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+     "text": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+     "summary_th": "OpenAI ยื่นฟ้องแย้ง Apple โดยกล่าวหาว่า Apple กดดันผู้ขายอย่างผิดกฎหมาย หลัง Apple ฟ้อง OpenAI เมื่อฤดูร้อนนี้",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "openai",
+      "apple",
+      "lawsuit"
+     ],
+     "entities": [
+      "OpenAI",
+      "Apple"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "95f064fb056d",
@@ -1576,7 +2148,17 @@
      "link": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
      "source": "The Verge",
      "published": 1795896297,
-     "text": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's post, showing off an extended cast of characters, has drawn even […]"
+     "text": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's post, showing off an extended cast of characters, has drawn even […]",
+     "summary_th": "ตัวอย่างใหม่ของ Shrek 5 ทำให้แฟนๆ ไม่พอใจการปรับโฉมตัวละครคลาสสิก (ข่าวบันเทิง)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "movies"
+     ],
+     "entities": [
+      "Shrek 5"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "9a6e741277ae",
@@ -1584,7 +2166,22 @@
      "link": "https://www.techmeme.com/261128/p8",
      "source": "Techmeme",
      "published": 1795886700,
-     "text": "Robin Respaut / Reuters : Trump-backed World Liberty's WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it — The cryptocurrency token of Trump family-backed World Liberty Financial lost around 50% of its value overnight, highlighting volatility in politically linked crypto assets."
+     "text": "Robin Respaut / Reuters : Trump-backed World Liberty's WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it — The cryptocurrency token of Trump family-backed World Liberty Financial lost around 50% of its value overnight, highlighting volatility in politically linked crypto assets.",
+     "summary_th": "โทเคน WLFI ของ World Liberty Financial ที่ผูกกับตระกูลทรัมป์ ร่วงประมาณ 50% ในข้ามคืน บริษัทบอกว่า Binance ปิดสัญญาฟิวเจอร์สถาวรที่ผูกกับโทเคนนี้โดยอัตโนมัติ",
+     "importance": 2,
+     "numbers": [
+      "~50%"
+     ],
+     "tags": [
+      "crypto",
+      "volatility"
+     ],
+     "entities": [
+      "World Liberty Financial",
+      "Binance",
+      "Trump"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "4deee2d2bba7",
@@ -1592,7 +2189,16 @@
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZzBhcVEwaVBzWVBoNGsxcURPZ2NUZUNPeklJQ2pHMmNaQ1B1cDFRc2lzazE0eVJWYkg4OUlQLTVFVVRTUzY0UE5mZnUtWXhGM2dzSU9nbXdMdTE5TFBKbm5fSE5IbWNzVVlDOHBWcmk4amcxb01UMHhkNjI3aHJBNGtwbHVRQnNDYkozUi1TYWdjb1BOTURGemtib3lZZWN6Qkl1dEJoQXhHM1k?oc=5",
      "source": "Koreaboo",
      "published": 1795899156,
-     "text": "Married Korean Actor Accused of Sexually Assaulting Student, Insists Kiss Caught On CCTV Was \"Romantic\" Koreaboo"
+     "text": "Married Korean Actor Accused of Sexually Assaulting Student, Insists Kiss Caught On CCTV Was \"Romantic\" Koreaboo",
+     "summary_th": "นักแสดงเกาหลีที่แต่งงานแล้วถูกกล่าวหาว่าล่วงละเมิดนักศึกษา และยืนยันว่าจูบจากกล้อง CCTV เป็นเรื่องโรแมนติก (ข่าวบันเทิง)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "korea",
+      "celebrity"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "1ebc535f29cb",
@@ -1600,7 +2206,17 @@
      "link": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
      "source": "The Verge",
      "published": 1795893300,
-     "text": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models. You have a few options to choose from, but our favorite, the Birdbuddy Nook, is on sale directly from […]"
+     "text": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models. You have a few options to choose from, but our favorite, the Birdbuddy Nook, is on sale directly from […]",
+     "summary_th": "เครื่องให้อาหารนกอัจฉริยะ Birdbuddy ลดราคาช่วง Black Friday (ข่าวโปรโมชัน)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "deals"
+     ],
+     "entities": [
+      "Birdbuddy"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "07b5d86bc79a",
@@ -1608,7 +2224,18 @@
      "link": "https://www.techmeme.com/261128/p4",
      "source": "Techmeme",
      "published": 1795851601,
-     "text": "Erich Schwartzel / Wall Street Journal : A profile of Jensen Huang, whom longtime friends and associates say has an unrelenting ability to make the most of any situation, as he returns as Nvidia's CEO — As a longtime friend of the Nvidia CEO puts it, “Jensen will always pull a rabbit out of a hat”"
+     "text": "Erich Schwartzel / Wall Street Journal : A profile of Jensen Huang, whom longtime friends and associates say has an unrelenting ability to make the most of any situation, as he returns as Nvidia's CEO — As a longtime friend of the Nvidia CEO puts it, “Jensen will always pull a rabbit out of a hat”",
+     "summary_th": "บทความ WSJ เล่าโปรไฟล์ Jensen Huang ที่กลับมาเป็นซีอีโอของ Nvidia โดยเพื่อนร่วมงานบอกว่าเขาหาทางทำให้ทุกสถานการณ์เป็นประโยชน์ได้",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "nvidia"
+     ],
+     "entities": [
+      "Jensen Huang",
+      "Nvidia"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "7455b60dd1ae",
@@ -1616,7 +2243,15 @@
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTzFVUWU5SERyRDZyVkFTbDI3OTdtNUhUQ0R4T0VzQzUtWlZmZ09OSUd1ZHR1NU1FcHZNYktoZGVYNjFxT1dKRG5tcTF0WE1LOWI5SWVtNGR2YnNiN0lpWUxEUHozR1J6eGlocHpla2Fyd3JwemRnUHVmMXdZM3dfQjRUYVlCYXV0Q3p0YUJGdllnTzNsbFY0ckVVLU04YzRIV0pvbnJmRkFSb2ZxU3FYZXdVcm1meUxCQ1lRSA?oc=5",
      "source": "The Bengaluru Live",
      "published": 1795895757,
-     "text": "East Bengaluru Police Sweep Spas and Massage Centres, Check CCTV Cameras and Client Records The Bengaluru Live"
+     "text": "East Bengaluru Police Sweep Spas and Massage Centres, Check CCTV Cameras and Client Records The Bengaluru Live",
+     "summary_th": "ตำรวจอีสต์เบงกาลูรูตรวจสอบสปาและศูนย์นวด ทั้ง CCTV และบันทึกลูกค้า (ข่าวท้องถิ่น)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "police"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "73f44d865de3",
@@ -1624,7 +2259,19 @@
      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
      "source": "The Verge",
      "published": 1795892098,
-     "text": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]"
+     "text": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+     "summary_th": "Android Authority พบโค้ดในเบต้า One UI 9.5 ของ Samsung ที่ชี้ถึงฟีเจอร์ Recompose ซึ่งอาจให้ปรับมุมภาพหลังถ่ายแล้ว",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "samsung",
+      "smartphone"
+     ],
+     "entities": [
+      "Samsung",
+      "Android Authority"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "0e470855d052",
@@ -1632,7 +2279,22 @@
      "link": "https://www.techmeme.com/261128/p3",
      "source": "Techmeme",
      "published": 1795848301,
-     "text": "John Reynolds / Tech.eu : Sweden-based Trustly, which lets merchants accept payments via bank transfers, raised $60M from Nordic Capital and others, taking its total funding to $450M+ — Trustly has raised the funds from existing investors. — Swedish fintech Trustly today confirmed it had completed a $60m funding round …"
+     "text": "John Reynolds / Tech.eu : Sweden-based Trustly, which lets merchants accept payments via bank transfers, raised $60M from Nordic Capital and others, taking its total funding to $450M+ — Trustly has raised the funds from existing investors. — Swedish fintech Trustly today confirmed it had completed a $60m funding round …",
+     "summary_th": "Trustly ฟินเทคจากสวีเดนระดมทุนเพิ่ม 60 ล้านดอลลาร์จาก Nordic Capital และนักลงทุนอื่น ทำให้ยอดระดมทุนรวมเกิน 450 ล้านดอลลาร์",
+     "importance": 1,
+     "numbers": [
+      "$60m",
+      "$450M+"
+     ],
+     "tags": [
+      "fintech",
+      "funding"
+     ],
+     "entities": [
+      "Trustly",
+      "Nordic Capital"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "510e8da92509",
@@ -1640,7 +2302,15 @@
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZTk4VXZIN0Q1ZmU5ZU9QWVZlN3hIel9ieWFHRUpieno0YlJPcWZydlU5QmFKR1VPVnZxODRwMExGbGI0TDNSRDVWX0hjRGhoVmFkWXNaUW9OTzNTTkNzLW1Rbl9YOUNuT2h3QTR6azRybTBGN3AzRjQ1dGZJMFQzVGtsUHlqRVRyMnEzTXVxLXBOU0dLZ0U5emdwSjE3cGM?oc=5",
      "source": "Rediff.com",
      "published": 1795885816,
-     "text": "CCTV Footage Reveals Brutal Dhaba Shootout In Rohtak Rediff.com"
+     "text": "CCTV Footage Reveals Brutal Dhaba Shootout In Rohtak Rediff.com",
+     "summary_th": "ภาพ CCTV เผยเหตุยิงกันที่ร้านอาหารริมทางในเมืองโรห์แทก (ข่าวอาชญากรรม)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "crime"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "c82336863a2d",
@@ -1648,7 +2318,20 @@
      "link": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
      "source": "The Verge",
      "published": 1795889700,
-     "text": "Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off), which is the lowest price we’ve seen for the clever charging gadget. The discount extends to all four colors, too, though the blue hue is currently only available directly from […]"
+     "text": "Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off), which is the lowest price we’ve seen for the clever charging gadget. The discount extends to all four colors, too, though the blue hue is currently only available directly from […]",
+     "summary_th": "แบตเตอรี่สำรอง Nimble 10,000mAh ลดเหลือ 59.96 ดอลลาร์ในช่วงโปรโมชัน (ข่าวโปรโมชัน)",
+     "importance": 0,
+     "numbers": [
+      "$59.96"
+     ],
+     "tags": [
+      "deals",
+      "power bank"
+     ],
+     "entities": [
+      "Nimble"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "b28f6b9e4246",
@@ -1656,7 +2339,23 @@
      "link": "https://www.techmeme.com/261128/p2",
      "source": "Techmeme",
      "published": 1795847104,
-     "text": "Eleanor Pringle / Fortune : COO Jen Wong says 80%+ of Reddit's monetization comes from logged-in users whose time on the site rises from 5 min/day in year one to 40 min/day by year five — Reddit boasts engagement metrics that would be the envy of many other online platforms: Over 80% of its monetization comes from loyal …"
+     "text": "Eleanor Pringle / Fortune : COO Jen Wong says 80%+ of Reddit's monetization comes from logged-in users whose time on the site rises from 5 min/day in year one to 40 min/day by year five — Reddit boasts engagement metrics that would be the envy of many other online platforms: Over 80% of its monetization comes from loyal …",
+     "summary_th": "COO ของ Reddit บอกว่ามากกว่า 80% ของรายได้มาจากผู้ใช้ที่ล็อกอิน และเวลาที่ใช้ต่อวันเพิ่มจาก 5 นาที (ปีแรก) เป็น 40 นาที (ปีที่ห้า)",
+     "importance": 2,
+     "numbers": [
+      "80%+",
+      "5 min/day",
+      "40 min/day"
+     ],
+     "tags": [
+      "reddit",
+      "monetization"
+     ],
+     "entities": [
+      "Reddit",
+      "Jen Wong"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "e636782ea5d6",
@@ -1664,7 +2363,17 @@
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTXp2UHdjWWNrbXA4Y2NkRTRPRlNvTlVmUzdoc1ZPLTA0ZmlnWmhDN0J5bHUwTFpPUTdFdE1RMVpoQThnUFFpd2hiWVFla0RQTy01QzJ2YlltTXBtdVBaRURMN3BnRTlwNGJmUXFSM3R0MGwxX1ppNVlEUFFmZmEtX0JqU1A3MElpeWVGRnVsM1Azd0Frb1lEa245aVd6dWp4LUFEdzRhdEpkb1k2ODBmRDNXQkdmU0M0aUlvNFk0RTFHWUd2azJB0gHMAUFVX3lxTE1KV05hWlRWeGVBS2lYci1ybWdUOFVfUzJSbEYtYl9jNHlYQ0xJVXJVX1lnSEdNLUt5UU9zZGNHeEE5aGtyTk1sQ000NGZzZFBTUTB4amtxLUNDLS1VcWdYMkdzUGtXM0ZfdHNHOWZoTmg0VzBub0Qzb2w1SFp3a0twZk84aTJBb2RMN3hPZ25abkhXbmlVdzRyZG93QXF0TFVwLUxmZUhLNEpwME94Z3k0QzlFSkdoUWhlb1g2dGVLVHVLVi1rMGtPN2l4ZA?oc=5",
      "source": "Bhaskar English",
      "published": 1795876547,
-     "text": "Minor driver dies after car thrown 30 feet into air: Vehicle crashes into generator; mother is a sarpanch Bhaskar English"
+     "text": "Minor driver dies after car thrown 30 feet into air: Vehicle crashes into generator; mother is a sarpanch Bhaskar English",
+     "summary_th": "ผู้ขับขี่วัยรุ่นเสียชีวิต หลังรถถูกเหวี่ยงขึ้นอากาศ 30 ฟุตและชนเครื่องปั่นไฟ (ข่าวอุบัติเหตุ)",
+     "importance": 0,
+     "numbers": [
+      "30 feet"
+     ],
+     "tags": [
+      "accident"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "80c984f58bc2",
@@ -1672,7 +2381,20 @@
      "link": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
      "source": "The Verge",
      "published": 1795886100,
-     "text": "Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are gone, and flagship phones now start at a grand or more. Not to mention that you can easily spend double that on a phone that folds in half. But let’s turn back the clock for a moment […]"
+     "text": "Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are gone, and flagship phones now start at a grand or more. Not to mention that you can easily spend double that on a phone that folds in half. But let’s turn back the clock for a moment […]",
+     "summary_th": "บทความบอกว่าซื้อ Pixel 11 Pro ได้ในราคาเท่ากับที่สมาร์ตโฟนรุ่นท็อปเคยมีราคา ท่ามกลางราคาโทรศัพท์ที่สูงขึ้นจากวิกฤตแรม",
+     "importance": 1,
+     "numbers": [
+      "$1,000"
+     ],
+     "tags": [
+      "smartphone",
+      "ram prices"
+     ],
+     "entities": [
+      "Pixel 11 Pro"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "072a362b2cd8",
@@ -1680,7 +2402,22 @@
      "link": "https://www.techmeme.com/261128/p1",
      "source": "Techmeme",
      "published": 1795845002,
-     "text": "Embo : Embo, which is developing world models for robotics trained on massive amounts of internet video, emerges from stealth with a $110M seed led by a16z — Embo is building the next generation of frontier AI models, with a deep understanding of physical reality and fine-grained motor skills."
+     "text": "Embo : Embo, which is developing world models for robotics trained on massive amounts of internet video, emerges from stealth with a $110M seed led by a16z — Embo is building the next generation of frontier AI models, with a deep understanding of physical reality and fine-grained motor skills.",
+     "summary_th": "Embo สตาร์ทอัพโมเดลโลกสำหรับหุ่นยนต์ เปิดตัวพร้อมเงินทุนรอบ seed 110 ล้านดอลลาร์นำโดย a16z",
+     "importance": 2,
+     "numbers": [
+      "$110M"
+     ],
+     "tags": [
+      "robotics",
+      "ai",
+      "funding"
+     ],
+     "entities": [
+      "Embo",
+      "a16z"
+     ],
+     "model": "claude/routine"
     }
    ]
   },
@@ -1694,7 +2431,19 @@
      "link": "https://medicalxpress.com/news/2026-11-common-cold-trigger-asthma-flare.html",
      "source": "Medical Xpress",
      "published": 1795891201,
-     "text": "A common cold can quickly trigger an asthma episode, with respiratory viruses such as rhinovirus being among the most common culprits. During these viral flare-ups, levels of G-CSF (granulocyte colony-stimulating factor) rise in the body. This growth factor protein regulates the production, release and survival of neutrophils, a type of white blood cell that helps fight infections. A recent study investigated how the single protein G-CSF acts as a master driver of severe lung inflammation during viral asthma flare-ups and whether blocking it could lead to a powerful new treatment."
+     "text": "A common cold can quickly trigger an asthma episode, with respiratory viruses such as rhinovirus being among the most common culprits. During these viral flare-ups, levels of G-CSF (granulocyte colony-stimulating factor) rise in the body. This growth factor protein regulates the production, release and survival of neutrophils, a type of white blood cell that helps fight infections. A recent study investigated how the single protein G-CSF acts as a master driver of severe lung inflammation during viral asthma flare-ups and whether blocking it could lead to a powerful new treatment.",
+     "summary_th": "งานวิจัยพบว่าไข้หวัดธรรมดาอาจกระตุ้นหอบหืด โดยโปรตีน G-CSF ระดับสูงขึ้นระหว่างไวรัสกำเริบ และอาจก่อการอักเสบได้สองแบบ",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "asthma",
+      "respiratory virus",
+      "research"
+     ],
+     "entities": [
+      "rhinovirus"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "3ac85faf841b",
@@ -1702,7 +2451,19 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wbmdvajF5LUpkM3puR05xUzBoUU5UazMtMm81ZUZ1LWpkS2JWZ1RLVEw0WlY5UGdLVWktbVlrMzFJdGhrMXlyQmVMc2J5ZjQ4M2VQYlJoQjJqdw?oc=5",
      "source": "https://economy.ac/",
      "published": 1795916920,
-     "text": "From Obesity Drugs to Cancer Treatments, Chinese Biotech Expands Its Role in AI-Driven Drug Discovery https://economy.ac/"
+     "text": "From Obesity Drugs to Cancer Treatments, Chinese Biotech Expands Its Role in AI-Driven Drug Discovery https://economy.ac/",
+     "summary_th": "บทความกล่าวถึงบริษัทไบโอเทคจีนที่ขยายบทบาทในการค้นพบยาด้วย AI ตั้งแต่ยาลดน้ำหนักถึงการรักษามะเร็ง",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "biotech",
+      "ai drug discovery",
+      "china"
+     ],
+     "entities": [
+      "China"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "78c1b71fd428",
@@ -1710,7 +2471,19 @@
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSjloREZMOHRtUGIxSFpTYWU3Zmx5c05sTUJoNGZSdnJqaFZZQ3A3SlBlcVRDVmJBSm1qd0htYzBuMmdrYTE0WkstOWplUFF6STBGNDBQOVFUS0FKSk8tNHZsOFJ4dXJhanRQNXZCUDNtd0ZMdExFQ2FKblQzVzJHLTF6TTdCSko0b1lwYThKc3YxZ2wyRW9DSTh3OHFHNEZU?oc=5",
      "source": "Seoul Economic Daily",
      "published": 1795913115,
-     "text": "From LG to Samsung: Korea's Biotech Talent Pipeline Shifts Seoul Economic Daily"
+     "text": "From LG to Samsung: Korea's Biotech Talent Pipeline Shifts Seoul Economic Daily",
+     "summary_th": "บุคลากรด้านไบโอเทคของเกาหลีย้ายจาก LG ไปยัง Samsung",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "biotech",
+      "korea"
+     ],
+     "entities": [
+      "LG",
+      "Samsung"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "b76d5c70c420",
@@ -1718,7 +2491,19 @@
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSjJyS2V3bnRsTkxWc210dHFoY2VQeURCemh4d0dRWXV2ekdnX1Z0MGVoTEdpallLdzNIWDI0T1lzeTlTR08wRG5iclBxdEhqbDd5Wm9HcVNhT3ZsZzFJX1dJYVo5U2NmcnFYYWN5VWo4MDVlQVVWcVk2WlQ3SFFrUFprc25Da0hBWGJ4WHloRDkwOEc4bDIyLUxkUjNVaThtUXJoNWRZNEpwTHpvUmxqeUoxVEFoTTdBSlZrbWFITWlTTnhpVmxMadIByAFBVV95cUxNSmhlSUJDUS12UWRTVENobXJWcE8wRkpPTkZ0RE0yN1YyUmFOUTNxYjZXS1VPV2Nnczl5VlU2SWItRmpHdjlvTmRPak0tWE1mZV9UeHF6bzU2djJ3NVB6Y0N1LThqQ0x0VFVZR1FsRF9ock8wd0NDTkZxak44SXI0R2Z2dzVjLWN3aTdpM0hITmhIRjhoc3pWUFd2dUVyYzB3MVhTRlN2ZnBHQ3FpeWM1VlBZZkd0cDhYSUE0Z1ZZSTdmcndYWHU3Mw?oc=5",
      "source": "South China Morning Post",
      "published": 1795910406,
-     "text": "Gene-edited war dogs were a false alarm. Is Japan ready for real biotech risks? South China Morning Post"
+     "text": "Gene-edited war dogs were a false alarm. Is Japan ready for real biotech risks? South China Morning Post",
+     "summary_th": "รายงานเรื่องสุนัขทหารที่ตัดต่อพันธุกรรมเป็นข่าวเตือนที่ไม่เป็นจริง และตั้งคำถามว่าญี่ปุ่นพร้อมรับความเสี่ยงไบโอเทคจริงหรือไม่",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "biotech",
+      "japan",
+      "gene editing"
+     ],
+     "entities": [
+      "Japan"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "729ea1cad6d5",
@@ -1726,7 +2511,20 @@
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQW1ZMTFnbjNSRk5iR0EtUDQ1RS00RThUUVU1b3kxZFpWYmtaTFk5V0FEZ0c2RjNoTF8wYnNrNXVTZ2xBQUhCY1pldm1lcWROSm41VFRVMlpiSjl1bHBGcTlOWTVyaldmM09HRExRUkVwMDYwUjZsQjRoLUQydjVOendLVDFGeE9MQnJEY1g1ck91R1g1S015S3U3aHlPYno5UzlwbDRwbGFJUnJYN0NJWk83akw2T0tLZkNFTjM0X1ZuNkp6Y0Zn?oc=5",
      "source": "TIKR.com",
      "published": 1795909668,
-     "text": "Moderna Soars 17% in a Week as Money Rotates Into Biotech. Now Comes the Kidney Cancer Test TIKR.com"
+     "text": "Moderna Soars 17% in a Week as Money Rotates Into Biotech. Now Comes the Kidney Cancer Test TIKR.com",
+     "summary_th": "หุ้น Moderna พุ่งขึ้น 17% ในหนึ่งสัปดาห์ เมื่อเงินไหลเข้าหุ้นไบโอเทค",
+     "importance": 1,
+     "numbers": [
+      "17%"
+     ],
+     "tags": [
+      "moderna",
+      "biotech"
+     ],
+     "entities": [
+      "Moderna"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "b1481a009c5b",
@@ -1734,7 +2532,18 @@
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZGpVNUJwclZ3Z3ZwUlYzMUh6Q040WTQ4el9jdDFfbUNINVAyWkFVYWs5Z2h3NVE3Tk11c3ppUFp6bzBiNTlSNUlzR1NVNThCenRmU3NMWV8waF9mektqZXYwaEdkSjR6Tk9BSnlPRF9SX0o4YmY1N1ZPSHNEdGRqQ9IBlAFBVV95cUxPTFNOMHd3TEV4UDYyYmNFcmplYlRNRERmZ05CdXpLSVFrRHdXLWt6VVVVQlgwQWoydFZPSkxpMkJodVhlSV9qcEZJYVhBV1FMdzNWTlBlMnJPcDB4RGktdW5jd0ptRVpPZTFmNGlCaFQxNkFRc3ZPUGpZUmFaUGZfclBqMWo4VE1Hc29JQXIyQkJyNWJr?oc=5",
      "source": "Chosunbiz",
      "published": 1795908600,
-     "text": "Korean biotech firms tighten security amid AI glasses spying concerns Chosunbiz"
+     "text": "Korean biotech firms tighten security amid AI glasses spying concerns Chosunbiz",
+     "summary_th": "บริษัทไบโอเทคเกาหลีเข้มงวดด้านความปลอดภัยมากขึ้น เนื่องจากกังวลเรื่องแว่น AI สอดแนม",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "biotech security",
+      "ai glasses"
+     ],
+     "entities": [
+      "Korea"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "264a97c46c83",
@@ -1742,7 +2551,21 @@
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vSjZJMWJNS0tBc0wxQnFWbEhiUkpGc2VNajJxbW5udzdlWDJhQk5NczdCRTh4TklEeTY5NUI4Nm1lVldRNTNtcl9rTk9EQnNEV0hYdDUwdHplb3VBZEw0bU51Q1RSZUM3dVA2U0NVeEpzMjhFRnc?oc=5",
      "source": "BigGo Finance",
      "published": 1795903500,
-     "text": "Big Pharma's Biotech Shopping Spree Tops $444 Billion as Patent Cliff Looms BigGo Finance"
+     "text": "Big Pharma's Biotech Shopping Spree Tops $444 Billion as Patent Cliff Looms BigGo Finance",
+     "summary_th": "การซื้อกิจการไบโอเทคของบิ๊กฟาร์มาแตะ 444 พันล้านดอลลาร์ ท่ามกลางการหมดสิทธิบัตรยาที่กำลังจะมาถึง",
+     "importance": 2,
+     "numbers": [
+      "$444 Billion"
+     ],
+     "tags": [
+      "pharma",
+      "m&a",
+      "patent cliff"
+     ],
+     "entities": [
+      "Big Pharma"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "ac3efb7fb5b6",
@@ -1750,7 +2573,19 @@
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2t2QmRpOThWZENCZmllN2JZaVRrUFAxRHdHeWcyT255ZVk0RmZfTWtuOU5yc0dERWJQZHBoY1pFYm5ZX2xma2h1eWk4QlRwelZRRkUtYUtfR0t1LUJvZExxMUgweFRWTkpkWi1vd3pZbDFWSTkwSWdyOEZiUnQ3MHV4anRKUkl0bm5QRzVXcG4zSEdKRWNuemw5MVV0LUNNaWVoS2ZCb2N0dklNYmNHcFVja2E5YlVh?oc=5",
      "source": "أفريكا نيوز",
      "published": 1795902776,
-     "text": "Uganda: Phase I clinical trial launched for mRNA vaccine against Ebola أفريكا نيوز"
+     "text": "Uganda: Phase I clinical trial launched for mRNA vaccine against Ebola أفريكا نيوز",
+     "summary_th": "ยูกันดาเริ่มการทดลองทางคลินิกระยะที่ 1 ของวัคซีน mRNA ต่อโรคอีโบลา",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "ebola",
+      "vaccine",
+      "mrna"
+     ],
+     "entities": [
+      "Uganda"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "ee78e8197b8a",
@@ -1758,7 +2593,18 @@
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOam9xTGZtNDljSERhUkdNQUJ6d3N3bC1DaHZGdFFjZkg2cGpfa1RaRFZlOUVTakwzTW5FbktGczRxVlVvNnJ4Y2pQOFNuZUM2eFEzb01FRkhWZjBxU2dUZUJfd2M3c2ZRZFZuODNhTEdFam90Z1JGN3pFVE1BTkRTRlQxWWl3MDJ4aWJUTVJBdUp3RUxNTXk1dXNTbEI0WWxUX092VHhqdklCWXBGWDN3QUc3MnBrZVBYZ3M0QW5qQQ?oc=5",
      "source": "scanx.trade",
      "published": 1795902717,
-     "text": "Windlas Biotech seeks approval for director appointments and founder role scanx.trade"
+     "text": "Windlas Biotech seeks approval for director appointments and founder role scanx.trade",
+     "summary_th": "Windlas Biotech ขอการอนุมัติให้แต่งตั้งกรรมการและบทบาทผู้ก่อตั้ง",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "corporate governance",
+      "india"
+     ],
+     "entities": [
+      "Windlas Biotech"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "f8d3e5c97218",
@@ -1766,7 +2612,20 @@
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS3A4bEhPcm9ja1NwSWdrbEF4UVpBTlRjd1RoRmt2UXJ4Zjkyb1pJSWpITjJ4REIyTk9rZ0w3amp2UFF0cUZ6Y1hFZDlkUEhlbXRFNS0xZV81Z19UV19YbWV1bjZyZHllZ0dpWU1ZdTV1LWRaZWp5WEdmemZsRVRPVNIBlAFBVV95cUxNaUVOOW54ckJUWHdsdlFRcGxmZjdSWWtyQ0xaanlGZElaQ1dDVW0zNHdVSHBYZkZ2WVNkbUhtVVRIeDFPZ3hLVnhnZkJTWHdGdlhQS2dHQ3Q4dndWMU5MVllIaTd6RFByd2drdFBvYklqd1JtTi1STGkybzRLWThyc3pKcW5mMzNyLUxIZllsdTZTYWhW?oc=5",
      "source": "Chosunbiz",
      "published": 1795899600,
-     "text": "Big pharma's biotech dealmaking reaches $444 billion amid patent cliff Chosunbiz"
+     "text": "Big pharma's biotech dealmaking reaches $444 billion amid patent cliff Chosunbiz",
+     "summary_th": "การทำดีลไบโอเทคของบิ๊กฟาร์มาแตะ 444 พันล้านดอลลาร์ ท่ามกลางการหมดสิทธิบัตรยา",
+     "importance": 2,
+     "numbers": [
+      "$444 Billion"
+     ],
+     "tags": [
+      "pharma",
+      "m&a"
+     ],
+     "entities": [
+      "Big Pharma"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "d1dab5c2a904",
@@ -1774,7 +2633,21 @@
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTkdLbVNnamJOMzZFaFdQVzhwc1g2OEZRdEd0bldabnY1NjlUY09UOS1mVE5xLS16ZTBBbGVyQzZTY1VBN2dBMGJYRWotTFZxc3ZwZHZqWlhpdDlROTE3UXNmNl8wYjEtdURtR2pheDYxUUx1M0dnYmM3a19qeTVDM2Z0d3hKbHlKN1RERmRtbkpQSndyZ2FTblJLTlV0cG0y?oc=5",
      "source": "MyChesCo",
      "published": 1795894745,
-     "text": "NRx Enters $400 Million Ketamine Market After FDA Approval MyChesCo"
+     "text": "NRx Enters $400 Million Ketamine Market After FDA Approval MyChesCo",
+     "summary_th": "NRx เข้าสู่ตลาดคีตามีนมูลค่า 400 ล้านดอลลาร์ หลังได้รับการอนุมัติจาก FDA",
+     "importance": 2,
+     "numbers": [
+      "$400 Million"
+     ],
+     "tags": [
+      "fda",
+      "ketamine"
+     ],
+     "entities": [
+      "NRx",
+      "FDA"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "fd30b6f0227f",
@@ -1782,7 +2655,18 @@
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR0RaUlo5Rzg3dWpTNEwxT2pCT093bHR3VnQzWFpTMVF1Rjh4dFVIeEhZeEZLYS1KLW45UEpSclJVbVUyN2dGYnViTUpHcU0ta2FyRHZ6RlotdE5LakFwbE4tMlFZSFZHYWMtbDdxd3VTbFIzWHdTUllSdXhrR3JjVnVFdFpQMk5hRDNLcU05NXlJSWF6RUMya1EwYko?oc=5",
      "source": "Yahoo Finance",
      "published": 1795889357,
-     "text": "Our Pick Of The Best Australian Biotech Stocks In November 2026 Yahoo Finance"
+     "text": "Our Pick Of The Best Australian Biotech Stocks In November 2026 Yahoo Finance",
+     "summary_th": "บทความคัดเลือกหุ้นไบโอเทคที่น่าสนใจของออสเตรเลียในเดือนพ.ย. 2026 (ข่าวแนะนำหุ้นแบบลิสต์)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "biotech stocks",
+      "australia"
+     ],
+     "entities": [
+      "Australia"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "177b4aaac090",
@@ -1790,7 +2674,17 @@
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdlllVUdvZmxkNFpNdWJuNU4xWFdnem0tdlVQM3RKNnI0S0VGMDBkOEF1bTUwd2RGZXliRzZmby1GSWVHWVZ1elg2MFI4SmdxaVYtOGhOTHBZanFyZmtIYWRZX0lKZ19GVU5aVjBkLUo3dWJzSjF4SjFOVWN5QXRHVVg0R3FNSmxaT1hLTnFGRWZNNTQ?oc=5",
      "source": "Simply Wall St",
      "published": 1795857221,
-     "text": "Purple Biotech (TASE:PPBT-L) - Stock Analysis Simply Wall St"
+     "text": "Purple Biotech (TASE:PPBT-L) - Stock Analysis Simply Wall St",
+     "summary_th": "บทความวิเคราะห์หุ้น Purple Biotech ในตลาดอิสราเอล (TASE) จาก Simply Wall St",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "biotech stocks"
+     ],
+     "entities": [
+      "Purple Biotech"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "2fde6811d538",
@@ -1798,7 +2692,19 @@
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdUJfQlZiOVFVOVB4OFB0Wk10MlY3SElNVzJ0djh0UkpYeU5kX21aWnFFb18waUFidmVncjdjQWRxSjZWRG8zcjluTUp1eGZONzdQOFItWk02ZVU0UzFnM1plX3I3VWxhRUd5NDZ1R3pxZWdkMmhPamFHcmJoT29tWVVQd21ZdnQ3bUR4ZzhfVzNpYzJERDhUSGV3MEI1YkhfaDVuaG5ZNTc?oc=5",
      "source": "Macomb Daily",
      "published": 1795847624,
-     "text": "Column: Treasury’s new biotech restrictions could hurt U.S. security Macomb Daily"
+     "text": "Column: Treasury’s new biotech restrictions could hurt U.S. security Macomb Daily",
+     "summary_th": "คอลัมน์ความเห็นระบุว่าข้อจำกัดด้านไบโอเทคใหม่ของกระทรวงการคลังสหรัฐฯ อาจทำร้ายความมั่นคงของสหรัฐฯ",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "biotech",
+      "treasury",
+      "security"
+     ],
+     "entities": [
+      "Treasury"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "efe2415a45d0",
@@ -1806,7 +2712,18 @@
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdGxsZV9yTEVaSWxVV1dQVzZNWjRTelNWRnZiUlJhcS1rTjd5amtHWUlmUUNzd2t3MkN1ZWR1VW9SUWpycWJ0ZEhLb0tPc1JLOG9kbHJYWVhEclRCVHlESHBSYXUxVm5RbWVnV0FjcEo1czRDQ2dPRWZ6V040LVlEUlVRcjI1Zw?oc=5",
      "source": "FourWeekMBA",
      "published": 1795847093,
-     "text": "8 Biotech ‘Rumors’ Checked: 4 True, 4 Partly, All Public FourWeekMBA"
+     "text": "8 Biotech ‘Rumors’ Checked: 4 True, 4 Partly, All Public FourWeekMBA",
+     "summary_th": "บทความตรวจสอบข่าวลือ 8 เรื่องในวงการไบโอเทค สรุปว่า 4 จริง 4 จริงบางส่วน (ข่าวแนะนำแบบลิสต์)",
+     "importance": 0,
+     "numbers": [
+      "8",
+      "4"
+     ],
+     "tags": [
+      "biotech"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "4238796928aa",
@@ -1814,7 +2731,18 @@
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZlNIYUlLZWFyLWh3QmI1LXY5YjNXV1gzNzhaRkJMRGNNNFdoMUZZRThXbDVPMy1RVVZ4NG5DR01mMU1GNXphZXdBcUdON2YyX1dUTUx4cjhKYTBESmNUUmJuZWNqX1hpVENPSllENTJsWF9rcjVvU3JNMnJpS2tQM3U0VjVXSnVvLXByYl9FOEQ4LVMtNkVOaGpjYVlmd3JoUFdscURxQ1lfTEJGb3FMNEN4NGxYVXM?oc=5",
      "source": "EU Perspectives",
      "published": 1795844151,
-     "text": "Europe needs more than Biotech Act to catch up with global rivals, lawmaker argues EU Perspectives"
+     "text": "Europe needs more than Biotech Act to catch up with global rivals, lawmaker argues EU Perspectives",
+     "summary_th": "สมาชิกรัฐสภายุโรปโต้ว่ายุโรปต้องมีมากกว่า Biotech Act เพื่อตามทันคู่แข่งทั่วโลก",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "eu",
+      "biotech act"
+     ],
+     "entities": [
+      "EU"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "31dd747c505d",
@@ -1822,7 +2750,20 @@
      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOTkRmeHBrZmhEQ3RGd0N3QXVTWnpNMEc5NEpLMHhDRmM4RlgxUjdySjFhQV9nYUF2dUY5UUVuNGw3eXhyYW1XOUlJV09kSDdRTlJDdUh0Z2hycnMzRUwzX0hwUkpLUGNUNWtEUDNRbEVDdnRGVUliWTZRVGJJZUxXMEo3VEhoRHFrLXp3bTktMklKMEl0cDdGelNURE4yOFBrSG5DQ1VVU09vQndWdVZnQ2Y1QkE1YnBhTjVCS1I5dXQzOXVQR09DOHZ5ODNDaFo5Yy1EbHNnclh5ODFPYVNmdlBUVEVDR01MNWxkNWtNMWVZM3RDVkxvQ0pzdXV3UnRPZ01iV2toY05oZGFaN0xwTEI4amdMOVBsS3NQVzJ3NFNrQzJr?oc=5",
      "source": "Informat.ro",
      "published": 1795843822,
-     "text": "Romania’s Senate calls for the European Biotech Act to be extended to agriculture and the food industry and challenges the proportionality of the Commission’s proposal Informat.ro"
+     "text": "Romania’s Senate calls for the European Biotech Act to be extended to agriculture and the food industry and challenges the proportionality of the Commission’s proposal Informat.ro",
+     "summary_th": "วุฒิสภาโรมาเนียเรียกร้องให้ขยาย European Biotech Act ไปยังเกษตรกรรมและอุตสาหกรรมอาหาร และท้าทายความได้สัดส่วนของข้อเสนอคณะกรรมาธิการ",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "eu",
+      "biotech act",
+      "romania"
+     ],
+     "entities": [
+      "Romania",
+      "European Commission"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "d0050bb78db2",
@@ -1830,7 +2771,21 @@
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU0luci1IRXVJZjh6OHZ3aDBHbXhuQkRFZGRnVjc4Zno1MDdqSHdCQzFRc1V2QzllZFFzUGt4UlhPT2xEenotdlZzYS1NX1VzYUFpUUlCRjNQNk94M1J6cVphQ3VHVnJrZkMzRjlqM3B3cVEzeThzVG1iTjJoV2hMRkViTWtDYWZWQ3dpczZsQmdRaWY4TnVWOWtKVGR6SW8?oc=5",
      "source": "KuCoin",
      "published": 1795840930,
-     "text": "ARK Invest Adds SpaceX and Biotech Stocks, Sells Shopify and Illumina KuCoin"
+     "text": "ARK Invest Adds SpaceX and Biotech Stocks, Sells Shopify and Illumina KuCoin",
+     "summary_th": "ARK Invest เพิ่มหุ้น SpaceX และหุ้นไบโอเทค และขายหุ้น Shopify กับ Illumina",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "ark invest",
+      "spacex"
+     ],
+     "entities": [
+      "ARK Invest",
+      "SpaceX",
+      "Shopify",
+      "Illumina"
+     ],
+     "model": "claude/routine"
     }
    ]
   }
