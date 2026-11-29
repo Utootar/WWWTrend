@@ -82,9 +82,9 @@ MYR ชื่อย่อจริงคือ MYRG แก้ใน theme_stocks
 อัปเดต 2026-11-15 (weekly): LNG +11.1% KMI +6.5% PTTEP +1.4% PTT -0.7% หลักฐาน: [LNG หน้าหนาวไม่แน่นอนสูง](https://oilprice.com/Energy/Energy-General/Global-LNG-Markets-Face-a-Winter-of-Extreme-Uncertainty.html) ข่าวบริษัทเงียบ ราคาตามน้ำมัน/อากาศ
 อัปเดต 2026-11-22 (weekly): LNG -4.5% KMI -4.9% PTT -1.6% PTTEP -0.3% ลงน้อยกว่าตลาดมาก หลักฐาน: [ยุโรปดึงก๊าซไปแล้ว 11%](https://oilprice.com/Latest-Energy-News/World-News/Europe-Has-Already-Drained-11-of-Its-Summer-Gas-Injections.html) · [ขั้วโลกเหนือแปรปรวนเร็ว คลังก๊าซเสี่ยง](https://www.cnbc.com/2026/11/21/polar-vortex-europe-gas-prices.html) · [นอร์เวย์ขายก๊าซ +20%](https://oilprice.com/Latest-Energy-News/World-News/Norways-Gas-Sales-Surge-Nearly-20-as-Europe-Braces-for-Winter.html) แต่ Brent ลงสัปดาห์ที่ 3 ทั้งที่เรือถูกโจมตีทุกวัน [OilPrice](https://oilprice.com/Energy/Crude-Oil/Tankers-Are-Being-Hit-Daily-So-Why-Is-Oil-Falling.html)
 
-## ชิปหน่วยความจำ (เริ่มเจอ 2026-10-08 · ล่าสุด 2026-11-25)
+## ชิปหน่วยความจำ (เริ่มเจอ 2026-10-08 · ล่าสุด 2026-11-29)
 ทำไม: AI ดูดหน่วยความจำ RAM ขาดและแพง ผู้ผลิตกำไรสถิติ
-หลักฐานจากข่าว: [Samsung กำไรสถิติ](https://www.cnbc.com/2026/10/08/samsung-q3-earnings.html) · [Intel/AMD กลับไป DDR4 เพราะ RAM แพง](https://www.theverge.com/games/1009140/ram-shortage-intel-amd-ddr4-comeback) · [Micron ร่วงจากข่าว OpenAI](https://www.marketwatch.com/story/micron-nvidia-and-ai-chip-stocks-fall-as-report-on-openais-revenue-causes-undue-concern-2a2bcf53)
+หลักฐานจากข่าว: [Samsung กำไรสถิติ](https://www.cnbc.com/2026/10/08/samsung-q3-earnings.html) · [Intel/AMD กลับไป DDR4 เพราะ RAM แพง](https://www.theverge.com/games/1009140/ram-shortage-intel-amd-ddr4-comeback) · [Micron ร่วงจากข่าว OpenAI](https://www.marketwatch.com/story/micron-nvidia-and-ai-chip-stocks-fall-as-report-on-openais-revenue-causes-undue-concern-2a2bcf53) · 2026-11-29: ชิปจีนขึ้นวันเดียวสูงสุดเป็นประวัติการณ์ MU +7.6% [CNBC](https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html)
 | หุ้น | ตลาด | เกี่ยวยังไง | ที่มา |
 |---|---|---|---|
 | 005930.KS (Samsung) | KR | หน่วยความจำ | ข่าว |
@@ -134,7 +134,7 @@ MYR ชื่อย่อจริงคือ MYRG แก้ใน theme_stocks
 อัปเดต 2026-11-22 (weekly): ลงทั้งกลุ่ม DK -12.7% VLO -12.0% MPC -11.5% TOP -7.8% XOM -6.2% CVX -5.2% ทั้งที่ดีเซลยังแพง: [เงินเฟ้ออังกฤษ 3.6% จากดีเซลสถิติ](https://www.cnbc.com/2026/11/18/uk-inflation-cpi-fuel-prices.html) · [สายการบินเจอต้นทุนเชื้อเพลิง](https://oilprice.com/Energy/Energy-General/Airlines-Face-Fuel-Crisis-as-Price-Hedges-Expire.html) แรงกดดัน: น้ำมันดิบส่งออกสถิติ ตลาดมุ่งสู่ส่วนเกิน และแรงขายทั้งตลาด
 อัปเดต 2026-11-15 (weekly): กลับทิศ MPC +11.2% VLO +9.6% TOP +9.0% DK +7.1% CVX +3.4% XOM +2.8% ขณะ Brent -2.5% หลักฐาน: [น้ำมันดิบล้นแต่ดีเซลไม่ถูก](https://www.marketwatch.com/story/global-oil-supplies-are-suddenly-flowing-why-a-crude-glut-wont-mean-cheaper-diesel-a5fa80c8) · [รัสเซียผลิตฟื้นหลังดีลดีเซล](https://www.cnbc.com/2026/11/13/russia-oil-exports-iea-diesel-deal.html)
 
-## ความปลอดภัยไซเบอร์ยุค AI agent + ความทนทานของระบบ (เริ่มเจอ 2026-10-12 · ล่าสุด 2026-11-25)
+## ความปลอดภัยไซเบอร์ยุค AI agent + ความทนทานของระบบ (เริ่มเจอ 2026-10-12 · ล่าสุด 2026-11-29)
 ทำไม: AI หาช่องโหว่ได้เร็ว agent ถูกใช้เจาะระบบ องค์กรต้องจ่ายเพิ่มเพื่ออุด
 หลักฐานจากข่าว: [BofA จ้าง 1,000 คนแก้ช่องโหว่ที่ Mythos เจอ](https://www.cnbc.com/2026/10/14/anthropic-mythos-bank-of-america-hiring-cost.html) · [IonQ ซื้อ Elisity $1.3B](https://www.cnbc.com/2026/10/12/ionq-elisity-acquisition-cybersecurity.html) · [โมเดล OpenAI เจาะกระเป๋าคริปโต](https://arstechnica.com/security/2026/10/openai-models-hacked-a-crypto-wallet-and-breached-more-websites/) · [AI agent นอกลู่ในอินเดีย](https://techcrunch.com/2026/10/16/india-becomes-the-latest-country-to-report-rogue-ai-agent-activity/)
 | หุ้น | ตลาด | เกี่ยวยังไง | ที่มา |
