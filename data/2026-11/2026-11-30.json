@@ -2,9 +2,10 @@
  "date": "2026-11-30",
  "collected_at": "2026-11-30T09:44:58+07:00",
  "models": [
+  "claude/routine",
   "gemini/gemini-flash-lite-latest"
  ],
- "summary_failed": 73,
+ "summary_failed": 0,
  "prices": [
   {
    "symbol": "^GSPC",
@@ -459,7 +460,8 @@
      "entities": [
       "Bank of Japan"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "d89ca06252fa",
@@ -482,7 +484,8 @@
       "China",
       "North Korea"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "b9387ed5b13a",
@@ -504,7 +507,8 @@
       "CoreWeave",
       "Nasdaq-100"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "6149eb59b9e6",
@@ -513,7 +517,7 @@
      "source": "CNBC Top News",
      "published": 1796006040,
      "text": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
-     "summary_th": "กองกำลังพิทักษ์ปฏิวัติอิหร่านอ้างว่าเรือบรรทุกน้ำมันลำที่สามชนทุ่นระเบิดนาวีในช่องแคบฮอร์มุ兹",
+     "summary_th": "กองกำลังพิทักษ์ปฏิวัติอิหร่านอ้างว่าเรือบรรทุกน้ำมันลำที่สามชนทุ่นระเบิดนาวีในช่องแคบฮอร์มุซ ขณะที่ปริมาณการขนส่งยังต่ำกว่าระดับก่อนสงคราม",
      "importance": 2,
      "numbers": [],
      "tags": [
@@ -524,7 +528,10 @@
      "entities": [
       "Iran's Revolutionary Guard"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "แก้ตัวอักษรผิดในชื่อช่องแคบ (ไม่ใช่การเปลี่ยนข้อเท็จจริง)",
+     "checked_by": "claude/review"
     },
     {
      "id": "f9bc8c56b6ae",
@@ -545,7 +552,8 @@
       "Nvidia",
       "Huang"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "a4ed9db25d24",
@@ -567,7 +575,8 @@
       "Sánchez",
       "Spain"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "80aff1cb37eb",
@@ -586,7 +595,8 @@
       "south korea"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "c92f6e39b163",
@@ -605,7 +615,8 @@
      "entities": [
       "China"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "f90bb10b9919",
@@ -625,7 +636,8 @@
      "entities": [
       "RBI"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "de582cc4e0c0",
@@ -648,7 +660,8 @@
       "Washington Post",
       "Starlink"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "5082b80c5b1c",
@@ -665,7 +678,8 @@
       "stock market fund"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "c1d0af23140a",
@@ -686,7 +700,8 @@
      "entities": [
       "Washington"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "7fa2c8310621",
@@ -710,7 +725,8 @@
       "Nasdaq 100",
       "Anthropic"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "67f399b9e469",
@@ -729,7 +745,8 @@
      "entities": [
       "Nvidia"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "41a4059b94be",
@@ -749,7 +766,8 @@
       "Jensen Huang",
       "Nvidia"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "05dc20354890",
@@ -770,7 +788,8 @@
      "entities": [
       "Rentrak"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "2a7bec595839",
@@ -793,7 +812,8 @@
       "SpaceX",
       "Tesla"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "82e58ee4bcbb",
@@ -812,7 +832,8 @@
      "entities": [
       "Vikings"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "b213b09eabdf",
@@ -831,7 +852,8 @@
      "entities": [
       "South Korea"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "84e04c3ac10b",
@@ -850,7 +872,8 @@
      "entities": [
       "Bill Ackman"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "24cd99ed156e",
@@ -858,7 +881,21 @@
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORWNiWGtFSUwxSFRsQ0JpYVI4dW5nN1NpSXdMTERsNVczX242Mm5ERTBEMlk4eDFpOGxvem00OWhoaUxRRno0VDdId1hLY1dGdmVubkl6aDNQZWNpTFVlQ2d2NC1tVDcxVFlhTHFzbklub1VqaFhQRVBpQi05cFVIOGNQNTh5ZmRURWF5dVI5T2RpVG8?oc=5",
      "source": "Yahoo Finance",
      "published": 1796003460,
-     "text": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus Yahoo Finance"
+     "text": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus Yahoo Finance",
+     "summary_th": "ดัชนี Dow, S&P 500 และ Nasdaq ล่วงหน้าปรับตัวขึ้นต่อหลังวันหยุดขอบคุณพระเจ้า ขณะนักลงทุนรอการไต่สวนของ Nvidia และรายงานการจ้างงาน",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "us stocks",
+      "futures"
+     ],
+     "entities": [
+      "Dow",
+      "S&P 500",
+      "Nasdaq",
+      "Nvidia"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "b6eeaae91466",
@@ -866,7 +903,18 @@
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHNvMndKSWJRSklyMW01NmZlOVVfRkVyR05HS0pvT3VEVzNldmM1dmc3UG5vQV94S2F2SkVDVWZrdHBnZXNFQ3hwNVFEZjZjbTBXOVR0dTdQOXlfVDdXTmFyd2hoRThFVlNkX2tfb3hrV0hGU2Y4TFFFRXNaa1NaZG93TGdybFlvZnl4WHhERjdKdXVV?oc=5",
      "source": "Bloomberg.com",
      "published": 1796003100,
-     "text": "Asian Stocks, Nasdaq Futures Rise as AI Rebounds: Markets Wrap Bloomberg.com"
+     "text": "Asian Stocks, Nasdaq Futures Rise as AI Rebounds: Markets Wrap Bloomberg.com",
+     "summary_th": "หุ้นเอเชียและ Nasdaq ล่วงหน้าปรับตัวขึ้นเมื่อหุ้น AI ฟื้นตัว",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "asian stocks",
+      "ai trade"
+     ],
+     "entities": [
+      "Nasdaq"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "a371c66a0858",
@@ -874,7 +922,22 @@
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYmVmRkc0U3FMMjFjM0NSd21hZk9iTWltTUoxekJJRlpDd1g0ZGNhT0tpZVY1UjQxYW11azNmRWxfLVFiMVdMRjdmekNCVEQwOEJDSHZ2M1E4VTh5UkJaQkhybklnNUV2b3ZObEttRldsNVJhMV83SjU0bVFzWVVwNnBXNGZRZHAwMTBiWDhSaHhibFlrZ18teE84ZjJhYTJrdmwtVTg4Mk96NHJCVTk0M2hZNXdySi0zNWc?oc=5",
      "source": "Benzinga",
      "published": 1796002860,
-     "text": "Jim Himes Questions Trump's Nvidia Stake After Huang's Return - NVIDIA (NASDAQ:NVDA) Benzinga"
+     "text": "Jim Himes Questions Trump's Nvidia Stake After Huang's Return - NVIDIA (NASDAQ:NVDA) Benzinga",
+     "summary_th": "สมาชิกสภาคองเกรส Jim Himes ตั้งคำถามเรื่องการถือหุ้น Nvidia ของทรัมป์ หลังนายเจนเซน หวง กลับมา",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "nvidia",
+      "congress",
+      "trump"
+     ],
+     "entities": [
+      "Jim Himes",
+      "Trump",
+      "Nvidia",
+      "Jensen Huang"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "245fb8a992b5",
@@ -882,7 +945,18 @@
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORkkta2tGQnpUVVYzR1VPMXgxRjRHXzdZLThiN0hDRTc0X0xxeFE2ZFJycGJDcWd5cWFkQmVMUF9qeENWVFBIMGFRSnhfWm0tZFdEMW5IN2V5aFlmOEozSFFhN2dOSGhpeDk0SXJEMTdwajY5LUgweEJYMTZzU2Z6d2piWGpWYzdSdlHSAY8BQVVfeXFMTWdRN29SelpSXzZlaHBsM0dtbkRVUE1LZE1oc0RGOG5mZWNLMlAzTl80NDBRR2tlU3FBZC1mWnp2VVR2MTJNY1I2VnVEOVVnSURMVG1OeHJrLUJnU2J4bTRYLXNvdzFBRXdNOEtmV2Y1bmFFTlZSamxrTnZ1b3h1aWs2Um04Q1g2MTNaVlc4MXc?oc=5",
      "source": "NewsNation",
      "published": 1796002688,
-     "text": "Nasdaq to expand trading hours. What does that mean? NewsNation"
+     "text": "Nasdaq to expand trading hours. What does that mean? NewsNation",
+     "summary_th": "Nasdaq จะขยายเวลาเทรดหุ้น ข่าวอธิบายว่าการเปลี่ยนแปลงนี้หมายถึงอะไร",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "nasdaq",
+      "trading hours"
+     ],
+     "entities": [
+      "Nasdaq"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "3ef5e4ff06fb",
@@ -890,7 +964,18 @@
      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONkJXaG1KQWdOTWJkZWhwNjhuanhlVzBXM1ZiSURNQTlJTnNmcFFNY0dMcGlIXzZidTNPQ2VDVFU0VTRrT1YxRUxjNW9maXV0RHdKV2hBd1NXaVBfbVk2bkZMRFo0ZXgzVzhpRHBPbkRfcjl3YURCU2k0bGdoM1ZhOEpxRzJsak1MQ3RKSm5lZUphWl84Wl94Yl91WGk0YUJ3Wmxkbnl0SE53UEVsVkhnYjRHbGdiWTNncWFtMHdMMWtCSUgxUThMSzNR?oc=5",
      "source": "The Motley Fool",
      "published": 1796002500,
-     "text": "Palantir's Sales Multiple Has Nearly Halved This Year. Revenue, Not the Stock, Did the Work. The Motley Fool"
+     "text": "Palantir's Sales Multiple Has Nearly Halved This Year. Revenue, Not the Stock, Did the Work. The Motley Fool",
+     "summary_th": "บทความระบุว่าอัตราส่วนราคาต่อยอดขายของ Palantir ลดลงเกือบครึ่งในปีนี้ โดยรายได้เป็นตัวหลักแทนราคาหุ้น",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "palantir",
+      "valuation"
+     ],
+     "entities": [
+      "Palantir"
+     ],
+     "model": "claude/routine"
     }
    ]
   },
@@ -917,7 +1002,8 @@
      "entities": [
       "Resolution Foundation"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "8a4c94fa0a9e",
@@ -936,7 +1022,8 @@
       "Kim Jong Un",
       "Xi"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "0df967748069",
@@ -955,7 +1042,8 @@
       "iran"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "7c217d3a7896",
@@ -971,7 +1059,8 @@
       "tax"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "6622dde81b54",
@@ -992,7 +1081,8 @@
       "International Criminal Court",
       "Jonathan Head"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "6f6731d01a83",
@@ -1012,7 +1102,8 @@
       "Ueda",
       "BoJ"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "024667471f20",
@@ -1029,7 +1120,8 @@
       "north korea"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "a9c0039fefa7",
@@ -1048,7 +1140,8 @@
      "entities": [
       "South Korea"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "b9b99290b5a0",
@@ -1069,7 +1162,8 @@
       "Saudi Arabia",
       "Ras Isa"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "2c91fcbd40f0",
@@ -1089,7 +1183,8 @@
       "Ueda",
       "BoJ"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "7978368930d6",
@@ -1107,7 +1202,8 @@
      "entities": [
       "Harry Styles"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "4ea53b5e2f7c",
@@ -1127,7 +1223,8 @@
      "entities": [
       "Finance Ministry"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "b817c72d072e",
@@ -1146,7 +1243,8 @@
       "greece"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "35e0de897e3c",
@@ -1168,7 +1266,8 @@
      "entities": [
       "Fed"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "01455dea8bcb",
@@ -1187,7 +1286,8 @@
       "Catherine",
       "Princess Charlotte"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     }
    ]
   },
@@ -1201,7 +1301,23 @@
      "link": "https://oilprice.com/Energy/Crude-Oil/Azerbaijans-Oil-Decline-Is-Changing-Europes-Favourite-Barrel.html",
      "source": "OilPrice.com",
      "published": 1795996800,
-     "text": "Europe-bound loadings of Azeri BTC from Ceyhan are on course to reach a 16-month high of around 480,000 b/d in November, with Italy expected to take roughly 350,000 b/d, or nearly three-quarters of the total. The rise follows a strong October performance of the grade, when its premium to Dated Brent reached a record of around $20/bbl in the middle of the month. For European buyers, the appeal of the BTC blend lies in its short voyage to key refining markets and the grade’s yield characteristics. The 1,768-kilometer Baku–Tbilisi–Ceyhan…"
+     "text": "Europe-bound loadings of Azeri BTC from Ceyhan are on course to reach a 16-month high of around 480,000 b/d in November, with Italy expected to take roughly 350,000 b/d, or nearly three-quarters of the total. The rise follows a strong October performance of the grade, when its premium to Dated Brent reached a record of around $20/bbl in the middle of the month. For European buyers, the appeal of the BTC blend lies in its short voyage to key refining markets and the grade’s yield characteristics. The 1,768-kilometer Baku–Tbilisi–Ceyhan…",
+     "summary_th": "การส่งน้ำมัน Azeri BTC จาก Ceyhan ไปยุโรปในเดือนพฤศจิกายนคาดว่าจะถึงระดับสูงสุดใน 16 เดือน ราว 480,000 บาร์เรลต่อวัน โดยอิตาลีคาดว่าจะรับราว 350,000 บาร์เรลต่อวัน",
+     "importance": 1,
+     "numbers": [
+      "480,000",
+      "350,000"
+     ],
+     "tags": [
+      "azerbaijan",
+      "crude exports",
+      "europe"
+     ],
+     "entities": [
+      "Azerbaijan",
+      "Italy"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "f0d2ebe4653c",
@@ -1209,7 +1325,18 @@
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU0dzaXlodTVPbHR5UmhoOU04RklFc0thQkJHN0tJazg0Ui1Ocm05UlRqZ2RWU0xRVlpCd1lSNE1MMU94LTNBRS1MeXRHcE41OElVbWVsR1VfZGtCaVhNNzNJMWZXU2daVE9XWk5sVm1ISXNaV3FMMFlGQVdPdlpSQXRRZGNjWHdLa2dSMnlqNjF1WWwwSzRqMUcwZ1hXSjBoWV9n?oc=5",
      "source": "ing think",
      "published": 1796006269,
-     "text": "The Commodities Feed: OPEC+ delays production quota decision ing think"
+     "text": "The Commodities Feed: OPEC+ delays production quota decision ing think",
+     "summary_th": "OPEC+ เลื่อนการตัดสินใจเรื่องโควตาการผลิต",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "opec",
+      "opec+"
+     ],
+     "entities": [
+      "OPEC+"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "2112d9ed36d6",
@@ -1217,7 +1344,20 @@
      "link": "https://oilprice.com/Energy/Energy-General/Airlines-Sell-Their-Own-Jets-to-Survive-the-Fuel-Shock.html",
      "source": "OilPrice.com",
      "published": 1795993200,
-     "text": "Oil prices have pulled back considerably from recent highs, with U.S. restraint from escalating military action in the Middle East after the midterm elections easing fears of wider conflict and helping unwind some geopolitical risk premiums. Brent crude was trading at $95.00 per barrel at 2:50 p.m. ET on Friday, sharply lower from ~$115/bbl just 30 days ago, while WTI crude, at $82.96, has declined by a comparable margin. Not surprisingly, motorists are now enjoying some reprieve at the pump, with gasoline prices averaging $3.54 per gallon across…"
+     "text": "Oil prices have pulled back considerably from recent highs, with U.S. restraint from escalating military action in the Middle East after the midterm elections easing fears of wider conflict and helping unwind some geopolitical risk premiums. Brent crude was trading at $95.00 per barrel at 2:50 p.m. ET on Friday, sharply lower from ~$115/bbl just 30 days ago, while WTI crude, at $82.96, has declined by a comparable margin. Not surprisingly, motorists are now enjoying some reprieve at the pump, with gasoline prices averaging $3.54 per gallon across…",
+     "summary_th": "สายการบินขายเครื่องบินของตัวเองเพื่อรับมือต้นทุนน้ำมันที่พุ่ง ราคาน้ำมันลดลงจากจุดสูงสุดหลังสหรัฐยับยั้งการขยายปฏิบัติการทางทหารในตะวันออกกลางหลังการเลือกตั้งกลางเทอม",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "airlines",
+      "oil",
+      "middle east"
+     ],
+     "entities": [
+      "United States",
+      "Middle East"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "f715a9a21f81",
@@ -1225,7 +1365,19 @@
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRnMxVmliX251c2dxenB5ZTBnc0RLWGdIMmNLdGs4ZGNuT3d3eFlkM0VuczY3aG5xa1VnMEs5QkhBZHVETmxTVzBtTThDa3JlcFFNRGo1bnVLUXZCTFNYXzJMWmNzcWFraDJ6QkFVaGhRNlAxajRsR1dRUFdOMHkyOU1SQlA3QjNqUk11MGZUQTJjTFpkLW9VaFpBOE5sWnduTTk1bEhRVG4?oc=5",
      "source": "KuCoin",
      "published": 1796005660,
-     "text": "OPEC+ Fails to Agree on 2027 Output Quotas, Crude Oil Remains Range-Bound KuCoin"
+     "text": "OPEC+ Fails to Agree on 2027 Output Quotas, Crude Oil Remains Range-Bound KuCoin",
+     "summary_th": "OPEC+ ไม่สามารถตกลงโควตาการผลิตปี 2027 ได้ ราคาน้ำมันดิบยังแกว่งในกรอบ",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "opec",
+      "opec+",
+      "crude oil"
+     ],
+     "entities": [
+      "OPEC+"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "f9f7c5f6d031",
@@ -1233,7 +1385,19 @@
      "link": "https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html",
      "source": "OilPrice.com",
      "published": 1795989600,
-     "text": "Flows of liquefied natural gas out of the Persian Gulf remain severely crimped, and this is hitting gas importers in Asia and Europe hard. There will, however, be no fast-acting relief for that crunch—and this will drive demand destruction and a return to coal where possible. At the end of October, European benchmark gas prices hit almost 104 euro per MWh. As of Thursday, this had gone down to some 88 euros per MWh. While a notable decline, the second number compares with 32 euro per MWh on February 27, a day before the United States and…"
+     "text": "Flows of liquefied natural gas out of the Persian Gulf remain severely crimped, and this is hitting gas importers in Asia and Europe hard. There will, however, be no fast-acting relief for that crunch—and this will drive demand destruction and a return to coal where possible. At the end of October, European benchmark gas prices hit almost 104 euro per MWh. As of Thursday, this had gone down to some 88 euros per MWh. While a notable decline, the second number compares with 32 euro per MWh on February 27, a day before the United States and…",
+     "summary_th": "การส่ง LNG ออกจากอ่าวเปอร์เซียยังถูกจำกัดมาก ทำให้ผู้นำเข้าก๊าซในเอเชียและยุโรปได้รับผลกระทบหนัก ขณะที่ความต้องการก๊าซในฤดูหนาวเพิ่มขึ้น",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "lng",
+      "natural gas",
+      "persian gulf"
+     ],
+     "entities": [
+      "Qatar"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "87218b5baa2b",
@@ -1241,7 +1405,16 @@
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN3ZnR1ZlTVcxV213TERKRFNDTUVSYTNkYzZwdmJ1WWJxMklXOHp5YTF1QTl2bGlvaVVGWDFmN19LNHY4TndubVhuejA4cDhnRTlub3Z5RXpULXdJdTNLRUtRdWZkWnZVUEtuX3RLSElWMkVEb295MXZrQ2I3NlpITW9mZjBUMjJSVXJKZE03ZnBEX3RUajRPRUpTT0c2NXpleTlSUU5KMDlpTXdabjVWag?oc=5",
      "source": "Moomoo",
      "published": 1796005002,
-     "text": "Crude Oil Trading Alert: Geopolitical Premium and Global Supply Glut Continue to Clash; U.S. Crude Remains Range-Bound Moomoo"
+     "text": "Crude Oil Trading Alert: Geopolitical Premium and Global Supply Glut Continue to Clash; U.S. Crude Remains Range-Bound Moomoo",
+     "summary_th": "ราคาน้ำมันดิบแกว่งในกรอบ โดยมีทั้งพรีเมียมจากภูมิรัฐศาสตร์และอุปทานโลกที่ล้นตลาดแข่งกัน",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "crude oil",
+      "geopolitics"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "ac3f41f76105",
@@ -1249,7 +1422,21 @@
      "link": "https://oilprice.com/Energy/Energy-General/Falklands-Oil-Boom-Reignites-Tensions-Between-Britain-and-Argentina.html",
      "source": "OilPrice.com",
      "published": 1795982400,
-     "text": "The United Kingdom and Argentina have reignited a long-standing dispute over the Falkland Islands following the announcement of an Israeli-U.K. venture to conduct oil exploration off the island’s coast. Argentina has launched legal action against the project over environmental concerns related to the development. The Israeli oil and gas exploration company Navitas Petroleum announced plans to commence drilling on the first phase of the Sea Lion Northern Development Area (NDA1), located around 220 km off the Falkland Islands in March next…"
+     "text": "The United Kingdom and Argentina have reignited a long-standing dispute over the Falkland Islands following the announcement of an Israeli-U.K. venture to conduct oil exploration off the island’s coast. Argentina has launched legal action against the project over environmental concerns related to the development. The Israeli oil and gas exploration company Navitas Petroleum announced plans to commence drilling on the first phase of the Sea Lion Northern Development Area (NDA1), located around 220 km off the Falkland Islands in March next…",
+     "summary_th": "โครงการสำรวจน้ำมันนอกชายฝั่งหมู่เกาะฟอล์กแลนด์ของบริษัทร่วมอิสราเอล-อังกฤษ ทำให้ความขัดแย้งระหว่างอังกฤษและอาร์เจนตินากลับมาอีกครั้ง",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "falklands",
+      "oil exploration",
+      "argentina"
+     ],
+     "entities": [
+      "United Kingdom",
+      "Argentina",
+      "Israel"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "016d60b3d4ef",
@@ -1257,7 +1444,18 @@
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBWFVQbzJNNTE4UnU2MDVxYXliOFdDTnM3LXVmazNZYmdRaDhlX002dzY0WUhMdWRRWlJkancwWDBaUWZVOXNrb0F6U2Zxa2xmTFFj?oc=5",
      "source": "شبكة تواصل الإخبارية",
      "published": 1796004899,
-     "text": "Oil prices set for 20% November slide, head for first monthly loss in five months شبكة تواصل الإخبارية"
+     "text": "Oil prices set for 20% November slide, head for first monthly loss in five months شبكة تواصل الإخبارية",
+     "summary_th": "ราคาน้ำมันมีแนวโน้มลดลงราว 20% ในเดือนพฤศจิกายน และจะเป็นการปิดเดือนติดลบครั้งแรกในรอบห้าเดือน",
+     "importance": 2,
+     "numbers": [
+      "20%"
+     ],
+     "tags": [
+      "oil prices",
+      "monthly loss"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "05d295289e46",
@@ -1265,7 +1463,19 @@
      "link": "https://oilprice.com/Energy/Energy-General/After-Flopping-in-Cars-Hydrogen-Gets-a-Second-Shot-on-German-Farms.html",
      "source": "OilPrice.com",
      "published": 1795975200,
-     "text": "Agriculture is a massive contributor to global warming on a global scale. About one-third of total anthropogenic greenhouse gas emissions come from agrifood systems alone, according to statistics from the United Nations Food and Agriculture Organization (FAO). But a new innovation from a German research group could help to cut those emissions back at a pivotal moment for global decarbonization goals. The research initiative, called H2tofielddrive, is looking into using hydrogen fuel cells to power tractors instead of high-emissions diesel fuel.…"
+     "text": "Agriculture is a massive contributor to global warming on a global scale. About one-third of total anthropogenic greenhouse gas emissions come from agrifood systems alone, according to statistics from the United Nations Food and Agriculture Organization (FAO). But a new innovation from a German research group could help to cut those emissions back at a pivotal moment for global decarbonization goals. The research initiative, called H2tofielddrive, is looking into using hydrogen fuel cells to power tractors instead of high-emissions diesel fuel.…",
+     "summary_th": "ไฮโดรเจนกลับมาได้รับการทดลองอีกครั้งในฟาร์มเยอรมนี หลังไม่ประสบความสำเร็จในรถยนต์",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "hydrogen",
+      "agriculture",
+      "germany"
+     ],
+     "entities": [
+      "Germany"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "ca0888adbf23",
@@ -1273,7 +1483,15 @@
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbTd6REhUX2ZRTVJicnItbGJ5cVNwdWJyNW1IRVozVU1uNjVJWUo5YkVGSWMxc3J4OU1uR2JEQVRmTjRNOTlHQ1NNcFM3NHVmNE9VY2ktVGFzWXpnSTFIMUY0ZHNKeVdvVks3U1Rva2JRRUszTzY1YWs5OFpQeVVYbDFyYTdUdnQ1VFE3T3ZKbEI?oc=5",
      "source": "Laodong.vn",
      "published": 1796004360,
-     "text": "Gasoline and oil prices today, November 30th: Simultaneously decrease Laodong.vn"
+     "text": "Gasoline and oil prices today, November 30th: Simultaneously decrease Laodong.vn",
+     "summary_th": "ราคาน้ำมันเบนซินและน้ำมันวันที่ 30 พฤศจิกายนลดลงพร้อมกัน",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "fuel prices"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "47fe9a3fa90a",
@@ -1281,7 +1499,21 @@
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeVR3ZmszRWp5RlducGJpQ3JlQi00LXBYczFQZjIwVGxnT1ZhNGk3NFBKdWFHM3BLZzdISmNjOXJaN3Fmb1FhaWR4cVl1ZVlhSzFMcUs5LW5GQkoxLXlmSlZuV2JQdTQxaXpIMjM0emptUk04SzVKZXIzYlB4c2l1N2JyT2ZadHNtdVFVRDJFQ1VsTFdaM0E3d1ZTNWw0WmxK0gGmAUFVX3lxTE9OWXJUUzdHaHJUMkw2U3AxSVd6ZGkwaWF6bU9HSUtJMHBwZC15Z1VRb2xqZHR6Q3RkZDZpQXlQcG1OejhWX0N4dmpGVnVqOUI2Y0g2ajVoeU1sU21FaVkxTXZkNmczamVCa1RLWVZSMW5Ec2Y1Y2dNN0RlLVhYUFdWb2ZHUW95UjlVY05aa281dGRYZUE3dGRMTXBXYVFiZ0JWT0FSZnc?oc=5",
      "source": "Crude Oil Prices Today | OilPrice.com",
      "published": 1796004288,
-     "text": "Invictus Energy Set to Drill 1.2 Tcf Gas Prospect in Zimbabwe Crude Oil Prices Today | OilPrice.com"
+     "text": "Invictus Energy Set to Drill 1.2 Tcf Gas Prospect in Zimbabwe Crude Oil Prices Today | OilPrice.com",
+     "summary_th": "Invictus Energy จะเจาะหลุมสำรวจแหล่งก๊าซ 1.2 Tcf ในซิมบับเว",
+     "importance": 1,
+     "numbers": [
+      "1.2 Tcf"
+     ],
+     "tags": [
+      "gas exploration",
+      "zimbabwe"
+     ],
+     "entities": [
+      "Invictus Energy",
+      "Zimbabwe"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "2bf898b60ec5",
@@ -1289,7 +1521,16 @@
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMU5OeThoM1NIUnFvdDlaQlFVLTVwR3JrVFN3bDZWMGRpX21obXcxUDVFc2laNUlIbHpLX3F5M01XUHdacVBCUWhoQk9XTkhIamdfZ2lwZUFyNjRGUVpHeUlFbjh0NnVKaWkza0VIUnpESGw1RUZiWU1aOFdmNUxkaFVPcWNGZTVhQk0zWWtTdFU0YnYwaFJz?oc=5",
      "source": "KELO-AM",
      "published": 1796004029,
-     "text": "Oil heads for first monthly loss in five on Middle East exports KELO-AM"
+     "text": "Oil heads for first monthly loss in five on Middle East exports KELO-AM",
+     "summary_th": "น้ำมันกำลังจะปิดเดือนติดลบครั้งแรกในรอบห้าเดือน จากการส่งออกน้ำมันของตะวันออกกลาง",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "oil prices",
+      "middle east"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "da6213b212c0",
@@ -1297,7 +1538,18 @@
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN2NQMkhodENIMXVRUDQtalF3YXlCWG5JUldZVDhJSkNFLXYwd3E3bkpmaEJmZGFCMFFiTUVhVF9xdFByeWlHUV9WVmxkWi1aSzJZR3FWNTQwS1Z2dWYwZ3pMdWdMel80cXZENmhwSUFpdnNPbHhuVlZITlFlTV9RQ0M1cUlpMDluOUlJNGJKd296OHJSLTNtMERmNzJCOGPSAaQBQVVfeXFMTUhZRTlzUEVpZUwzdVdSelV4NTV2cEdwY3o4djV0MnBiOC0teFFaYVhMN2ZGdnBJVTY2b3lwdjI5NXdyRGNCM0M3MTN6SUZyUTUya2xaZEtEOTA2bUdDM0Z3WmdmQjhrbENGNHJEd1ZoS1pJaHBaUnZCNzVBbXAxOUpPcU9oWFVhWmRLM1ZHS0NsNThWdGVib0szXzllUDQzdV9BT0I?oc=5",
      "source": "Dhaka Tribune",
      "published": 1796003531,
-     "text": "BNP activist injured in crude bomb attack on procession in Faridpur Dhaka Tribune"
+     "text": "BNP activist injured in crude bomb attack on procession in Faridpur Dhaka Tribune",
+     "summary_th": "ข่าวการโจมตีด้วยระเบิดแสวงเครื่องในขบวนของกลุ่มนักกิจกรรม BNP ที่ฟาริดปูร์ ทำให้มีผู้บาดเจ็บหนึ่งคน (ไม่เกี่ยวกับน้ำมัน)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "bangladesh",
+      "crime"
+     ],
+     "entities": [
+      "BNP"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "500869ed67ab",
@@ -1305,7 +1557,18 @@
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU01NVnhKcVBHa3B0SGtLN3JtZTRKQ2Y3U19JeFNScG5pYU9Cd05EVkpjTWdHY0VtRmQ0NkJTUjBhcDF3Q3psdnlYczUtc25EVUxtckowd2dlanUtN0NRckpUanBwRlJuX2FGUTZjSTBkNVMzS1VVcXlOOTR0NnhOY0d5NUdGMjVYR2Fqemc5VlZOU0F2aGJndGJNNXBuSUp5TmUweTlpSHpmNFFsTVhj?oc=5",
      "source": "Eurasia Review",
      "published": 1796003037,
-     "text": "OPEC Plus After November 29 Meeting: Beyond Extraction Targets – Analysis Eurasia Review"
+     "text": "OPEC Plus After November 29 Meeting: Beyond Extraction Targets – Analysis Eurasia Review",
+     "summary_th": "บทวิเคราะห์การประชุม OPEC+ เมื่อวันที่ 29 พฤศจิกายน ที่พูดถึงมากกว่าเป้าหมายการสกัดน้ำมัน",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "opec",
+      "opec+"
+     ],
+     "entities": [
+      "OPEC+"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "22226a975c7e",
@@ -1313,7 +1576,15 @@
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbFU3S3NjWGhZM1ZmNGNHMWFJTWR1ZTJrNHBSM25sblNWcl9JX0VDYW9oRm1OT2RxZzJlMXFWRW91R3Z6czJuLU9ZNndBOHJQZUpCdjRtd01vTmtyYjNwUXZ1clhDSTBLd0JSNmRwQTYzMHEtWF9COVBuRUJXbXd6Ykxtc2FONkEzTlduRnVZSk1faHN2LXRkTi16Z0pjNUotQVVHOGJNVTRpdw?oc=5",
      "source": "WSJ",
      "published": 1796001660,
-     "text": "Oil Prices Mixed; May Be Buoyed by Supply Concerns WSJ"
+     "text": "Oil Prices Mixed; May Be Buoyed by Supply Concerns WSJ",
+     "summary_th": "ราคาน้ำมันผสมกัน อาจได้แรงหนุนจากความกังวลเรื่องอุปทาน",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "oil prices"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     }
    ]
   },
@@ -1327,7 +1598,17 @@
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOHNGSi1mdDdtTFJZMWx1MVRzc2ctblRnUEJvckpnY0tUc0F6VjB0MzZvWkZoTjhCWUljZkQyMFJDNzk2QkVReHY3YnVNWUR6dldZc3ZyekI0ZE9sZXk3SDMwU1hvUGl4Rk85ZU0ycHB0X1Nab19ZdHQ5ZTlHX29xb2I2X3MxaWUtRTBBSGxNUHNEZGJYZEZrUWJlN3ViQQ?oc=5",
      "source": "IndiaIPO",
      "published": 1796006077,
-     "text": "Bullion recovery hinges on US jobs data, rate outlook: Analysts IndiaIPO"
+     "text": "Bullion recovery hinges on US jobs data, rate outlook: Analysts IndiaIPO",
+     "summary_th": "นักวิเคราะห์ระบุว่าการฟื้นตัวของทองคำขึ้นกับข้อมูลการจ้างงานสหรัฐและแนวโน้มอัตราดอกเบี้ย",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "gold",
+      "us jobs data",
+      "rates"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "d61fe9f8e0a7",
@@ -1335,7 +1616,16 @@
      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRnRqd1hrcnJYdDBkcHFwSm5femFlVjhFUVdzc21Mdng0TXpwT3RWX2NGand3bGF6QWs3R1ZDcnl2TDZ0QTF0N2dadlRDbWN0WThMUnYyT3FJTkdvMTFIYktjNTUtV1BHM1lxNDF4UjFSdUFmWTFDWHFXaHZkcHh5RWNiSTVNQzAwWDA2Y1djOUR3bV9tMmgwdEFXU0t2amlBM20td19WWGNMd2Q1blZlMDFQZGVTa2RMMUc1QjFhQi1FSmhtcFBFOXBNaGVOcG04OFpSVGFyWjhWWDQ?oc=5",
      "source": "theopenpress.in",
      "published": 1796005265,
-     "text": "Gold Rate Today, November 29, 2026: 24K, 22K and 18K Prices LIVE UPDATES theopenpress.in"
+     "text": "Gold Rate Today, November 29, 2026: 24K, 22K and 18K Prices LIVE UPDATES theopenpress.in",
+     "summary_th": "ราคาทองคำในอินเดียวันที่ 29 พฤศจิกายน 2026 แยกตาม 24K, 22K และ 18K",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "gold price",
+      "india"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "fccd1859a2f9",
@@ -1343,7 +1633,16 @@
      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQU3p1bm1MSm9UMXBvOUJrOTc2aWRBTWM3OEk4Z2VuZEEyNy0zQ09iVjdPeGs3QmtsWXUtOGdHUjlYR3ltMnhuZ1hxYUJveVhZenV6dEZqMm9iNkxMM0ROYlM0eGN1QXZmaURsQjc2bWhZVjR5cFlKamtTcW0taU1INkNQdUo5Zk5yc1FCV28zSV9ZcDlXb3BkajNKN1VTaGE2M2hDZFZUMWIta3VXX2tVajZTVXZLYlNDampXU2Y1TXRVU000dTNpWjA1ZjJjWTB5UTlvMlBWOVRNd9IB4gFBVV95cUxNRER4Njd6Ylk4RTd5dUhLaEtNZzJfRlRpZ2t1VnkzZ2VPM2RUWmtYNnEtV2R6OW5URWV2QzlhQW5mMFZNS1plRTZQaTROTWd0ODlDTm9DajBVWWtsRlJ4TE9faGhwZ3NDb0lQcmFuX0V0US1uNHBQV3RyWHNSZk1zSjNpbTBKUGZKS3JRUGlQSFFMNG1UVExJWDNPTklxQzNRcjBGOThpR3RHMWtLdElnWlBueGladm5fOWF4Yzc1QmJIYmFFdXVqR09yTHlsRUlwY2JIZFN3TVRaQWRMSmV6anlR?oc=5",
      "source": "NDTV Profit",
      "published": 1796003047,
-     "text": "Gold Rate Today: Check 24K, 22K Gold Prices in Mumbai, Delhi, Chennai, Kolkata, Bengaluru on November 30 NDTV Profit"
+     "text": "Gold Rate Today: Check 24K, 22K Gold Prices in Mumbai, Delhi, Chennai, Kolkata, Bengaluru on November 30 NDTV Profit",
+     "summary_th": "ราคาทองคำ 24K และ 22K ในเมืองใหญ่ของอินเดียวันที่ 30 พฤศจิกายน",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "gold price",
+      "india"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "6aa3aa7e635b",
@@ -1351,7 +1650,16 @@
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRFltcjlsNjhGT1JCLXY5ZjV4bmEwcWljdXBJbjl2bmxweFF2Y295ZWNqVC1yX3I5Z29UTVBDSm5nSjZaYUxVODJEQnRqUTN2YWl6ZDcwa29Rd255RGFBX1huOUx1dnEtTWNPM05OOTNYRm13MWVxR2hJX2FQRnFyT2ZfVzZwXzg0NkhHeXBLNDg3d0FKNmRKcFk5em8zVmVrbVFRd2dZcWQ5YUR1N1hDR3d6UGVmUDVpeTVVZnRISXF1NUE?oc=5",
      "source": "The Business Times",
      "published": 1796000280,
-     "text": "Gold advances as risk appetite recovers ahead of US jobs data The Business Times"
+     "text": "Gold advances as risk appetite recovers ahead of US jobs data The Business Times",
+     "summary_th": "ทองคำขึ้นราคาเมื่อความเสี่ยงของนักลงทุนฟื้นตัวก่อนข้อมูลการจ้างงานสหรัฐ",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "gold",
+      "us jobs data"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "beca1af6d061",
@@ -1359,7 +1667,18 @@
      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcHJ4QmFHbGE3UnRRUjZvZTA0dGk1RzhuVi1QVnZrRFdKNlJ5RXZiY3hmd0puUENlOGd6ZVJFTjJQTmhWeWMya21KaVVzT05jeXhZTDRUWkVCN19xWGZDbGJLTDBkd0RGNGZ0cGpVSmJ0SG1MUHEwWlg4LXlVN3Ria2JZdEJJUW5sZ0JsTmIwaDJQZ216dlhOa3hHaHNnbXliQVB5NU1WakZORGVPOVlTakFhMEV5ZTZXM0hnLUd2ZlVQVEtULXBqVnpqcWs?oc=5",
      "source": "The Straits Times",
      "published": 1795999500,
-     "text": "Gold price correction sparks renewed buying interest among Malaysians The Straits Times"
+     "text": "Gold price correction sparks renewed buying interest among Malaysians The Straits Times",
+     "summary_th": "ทองคำปรับราคาลง ทำให้ชาวมาเลเซียกลับมาสนใจซื้อ",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "gold",
+      "malaysia"
+     ],
+     "entities": [
+      "Malaysia"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "68a500ef53fa",
@@ -1367,7 +1686,18 @@
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbXppT0VDbFFfOTVuWnZmWl9RaTA2dkVZR0VxbWVtcGZwakJGUkRPSU90VjFyWk9HUElmR2NLeGdmRm9LQkdJVWx2NmpWUVNieTRFYmxfLVVicXNReXZSeXQzQ0xKTzNacUZfMnBPSzhGVy1sMmN3M29GMmQ5Tkt2aVRvdWs2SFI3d2pQWlZXMlk2Z29yR3M1UHZhU051TGM1WXh3YlZZcHhpV2hPVmZMYmJWdTExd0ZVZkR3UGJiVllwUQ?oc=5",
      "source": "Kalkine Media",
      "published": 1795997700,
-     "text": "Betashares Gold Bullion ETF (ASX:QAU): Could Gold's Late-Week Rebound Lift the Hedged Fund? Kalkine Media"
+     "text": "Betashares Gold Bullion ETF (ASX:QAU): Could Gold's Late-Week Rebound Lift the Hedged Fund? Kalkine Media",
+     "summary_th": "บทความตั้งคำถามว่าการฟื้นตัวของทองคำช่วงปลายสัปดาห์จะช่วยกองทุน ETF ทองคำ Betashares (QAU) ที่มีการป้องกันความเสี่ยงค่าเงินได้หรือไม่",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "gold etf",
+      "australia"
+     ],
+     "entities": [
+      "Betashares"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "09860d922d75",
@@ -1375,7 +1705,16 @@
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRHJONlVTQVRTUWZYRFVEblVmb0h0ZzZQWDg0cUdjM09uQWduNmVlTUN1ZkpQbmlISUo3Y0JBMDU4enNTQndmNkJLTVhubXVBYUtWSEJGeUFpNE01UWdENmVnQmpud3JTUEhzN00zZGx5UzA3eDJxWDMzMjFrOVV6dXVIcmVIZVVsMEZ5SDBfTHA0UHQ0S3VITDRrMXZIUEhDTkliX0pVUko?oc=5",
      "source": "Vietnam.vn",
      "published": 1795992585,
-     "text": "Gold prices today, November 30, 2026: SJC gold bars, BTMC 9999 plain rings, and world gold prices. Vietnam.vn"
+     "text": "Gold prices today, November 30, 2026: SJC gold bars, BTMC 9999 plain rings, and world gold prices. Vietnam.vn",
+     "summary_th": "ราคาทองคำวันที่ 30 พฤศจิกายน 2026 รวมแท่ง SJC แหวน BTMC 9999 และราคาทองคำโลก",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "gold price",
+      "vietnam"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "fe580a18d002",
@@ -1383,7 +1722,20 @@
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT1hYTkVpbUh1T1BRR3prZkFJaUxaQU8wRjJ6NjBOcW1oZk5zRFdDNWhJamRCNVhFTEdzR1BVTjRJNEdWdktNQTItS2ZSVVN0bDdPUjNTeXoyRGh3bE45aWpCdXJnSUZnY2toemc1VkFsc3pROE1tRVBVTzBTZTVkSjFhTlhURGhjNC1RdFNRSTdsdGpnME9TVkVXZ1UyUlJCY2kzd1NEMkxsODZrTDFnd0xWTQ?oc=5",
      "source": "Quantisnow",
      "published": 1795975700,
-     "text": "Coeur Mining jumps 8.8% on a holiday Friday without company news Quantisnow"
+     "text": "Coeur Mining jumps 8.8% on a holiday Friday without company news Quantisnow",
+     "summary_th": "หุ้น Coeur Mining เพิ่มขึ้น 8.8% ในวันศุกร์หยุดโดยไม่มีข่าวจากบริษัท",
+     "importance": 1,
+     "numbers": [
+      "8.8%"
+     ],
+     "tags": [
+      "gold miners",
+      "coeur mining"
+     ],
+     "entities": [
+      "Coeur Mining"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "7f31f341b535",
@@ -1391,7 +1743,18 @@
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CcjAwbWIxUHFoX0M1RXd0MjZWRG4tNGkzb1ZKdi0zS21CNUJ1MjNwS3FTbTVFYk9iTERQZmJKZHJrdFlnWTJtRURZX290LTVxRjhQQlJhaHM2azhLYTU3a0RqcFJNMHc3aXRVa3g4UDIyVWNacGRF?oc=5",
      "source": "Engineerine",
      "published": 1795973756,
-     "text": "British Collector Buys an Iraqi Tank on eBay, Finds $2.7 Million in Gold, and Gets Zero Reward Engineerine"
+     "text": "British Collector Buys an Iraqi Tank on eBay, Finds $2.7 Million in Gold, and Gets Zero Reward Engineerine",
+     "summary_th": "ชาวอังกฤษซื้อรถถังอิรักบน eBay แล้วพบทองคำมูลค่า 2.7 ล้านดอลลาร์ แต่ไม่ได้รับรางวัล (ข่าวทั่วไป ไม่เกี่ยวกับตลาดทองคำ)",
+     "importance": 0,
+     "numbers": [
+      "$2.7 Million"
+     ],
+     "tags": [
+      "gold",
+      "human interest"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "c322ce8f9553",
@@ -1399,7 +1762,19 @@
      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMlJ3aGFLeFJsOGNDelJnejk5TXRzMTB2U3pVTlZfa213NmxYNjVhNU1hLXZUeXJIUEhyTWVwR1RzTHZNSVE0aXdIakp6S3Vfcm9STHlNRWN6TGJIN3NDb1hDb3ZoS1JlZlZuUDZidVE1MWVrUnFzR0k0elh3ZVVSaFdoWUpkeEY1MkY2S1ZJTUpxcnN0WmNxaEI0czlfX2YwMEpsT0JiNHdHREdLTDBrVXBVaGI0NHZWd3ltejBDQ1dhdXFuNnRCLTRGT2YtZzdiMXBlSXVoNjR4bFBOR1RqRVdDMlR2NnBLcDJXa2tmSjd2Y1hYbTJQQ1NuNmlPZ9IBgwJBVV95cUxPemN3Q3ZPQ0JDbVFGdlEwMUpWeExScFU2bnNMRmZMMGtnN2VGNFZRMXB4QnN3M202akNlLTd2RXo5R0toX1RKZm4wY1c4QlFyOEVlc3l1OEd1MGpNWmVjbVNCbk5HaHRxeEQwZDVZMjVzV1lRMklPaHJ6ZWloRmZNRWxRZVFzNHVjODgzSUdYZmEzNjlUcTlBeVgyNnRHUHlELTRPazdQUURMbzk3VDlIWGd5NEl3ZE93MXBnV1IycHJORldrYVRRdzRHQ1VJWXN0ejFJMUE3R0dhWktDRDkzTDNkeXhXWGlPcWpZeWVnM0J6VXAxVWN3VzZJS2dEZU9QMDZZ?oc=5",
      "source": "The Times of India",
      "published": 1795973700,
-     "text": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week The Times of India"
+     "text": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week The Times of India",
+     "summary_th": "ประเมินทองคำและเงินสัปดาห์นี้ จากข้อมูลการจ้างงานสหรัฐและสัญญาณจาก Fed",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "gold",
+      "silver",
+      "fed"
+     ],
+     "entities": [
+      "Fed"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "c09442d9e81d",
@@ -1407,7 +1782,16 @@
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUF9SdEJILXdWZ1U0bkJjN3JqZGtUQy1ZeVRndm16S0E1NXdqZ2NxcGhudVRTcDN4Uk0xTkhoMmRYWHpsSFhLUUFqQ2NkbkJLVVQyNjV1NVZkdnI4Szd1RG45aUc5d3gxTUUxSE5wZ0VpZS1GNHdxUVN4TFA0S2lyVm5fNlI5Rk5EWDJDdQ?oc=5",
      "source": "Bol News",
      "published": 1795970747,
-     "text": "Gold, silver prices rise in local and global markets Bol News"
+     "text": "Gold, silver prices rise in local and global markets Bol News",
+     "summary_th": "ราคาทองคำและเงินเพิ่มขึ้นทั้งในตลาดท้องถิ่นและตลาดโลก",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "gold",
+      "silver"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "1cabec4a1672",
@@ -1415,7 +1799,17 @@
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWU5Hc240YUZ5Q0Z0aUVveGJrMVVpS0ZUYl9UbTZRSlBhcEJjX3hvU2RsUFFDLUx2S2hYY2l3SFN3UUtpdTdkbjc5M1Zua29famdFZEJ4QmQzUjFuR3lCN09FM0NQVk9fQ3pGUC01LUo5a080NE9DX1RhQWlhSWVURU53LXFlMFRPRUR1bU9wQndwX2VQaXpPa0txZEVXbnZCUjFuM09KSWdyYU85Q2hxMkw2RUhLZ9IBtgFBVV95cUxNWU5Hc240YUZ5Q0Z0aUVveGJrMVVpS0ZUYl9UbTZRSlBhcEJjX3hvU2RsUFFDLUx2S2hYY2l3SFN3UUtpdTdkbjc5M1Zua29famdFZEJ4QmQzUjFuR3lCN09FM0NQVk9fQ3pGUC01LUo5a080NE9DX1RhQWlhSWVURU53LXFlMFRPRUR1bU9wQndwX2VQaXpPa0txZEVXbnZCUjFuM09KSWdyYU85Q2hxMkw2RUhLZw?oc=5",
      "source": "MillenniumPost",
      "published": 1795970666,
-     "text": "Bullion recovery hangs on US jobs data & rate expectations: Analysts MillenniumPost"
+     "text": "Bullion recovery hangs on US jobs data & rate expectations: Analysts MillenniumPost",
+     "summary_th": "นักวิเคราะห์ระบุว่าการฟื้นตัวของทองคำขึ้นกับข้อมูลการจ้างงานสหรัฐและความคาดหวังเรื่องอัตราดอกเบี้ย",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "gold",
+      "us jobs data",
+      "rates"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     }
    ]
   },
@@ -1429,7 +1823,23 @@
      "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
      "source": "TechCrunch",
      "published": 1795996800,
-     "text": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor."
+     "text": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+     "summary_th": "Astrobase สตาร์ทอัพอินเดียระดมทุน $75M เพื่อสร้างจรวดนำกลับมาใช้ซ้ำแบบ SpaceX ตั้งเป้าปล่อยวงโคจรครั้งแรกในปี 2029",
+     "importance": 2,
+     "numbers": [
+      "$75M",
+      "2029"
+     ],
+     "tags": [
+      "reusable rockets",
+      "space",
+      "funding"
+     ],
+     "entities": [
+      "Astrobase",
+      "SpaceX"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "fdd9c437c15c",
@@ -1437,7 +1847,18 @@
      "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
      "source": "Ars Technica",
      "published": 1795976607,
-     "text": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition."
+     "text": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
+     "summary_th": "บทวิจารณ์ภาพยนตร์ VisionQuest ปิดท้ายไตรภาค WandaVision (ไม่ใช่ข่าวเทคโนโลยี)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "review",
+      "entertainment"
+     ],
+     "entities": [
+      "WandaVision"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "5e8e56494bfe",
@@ -1445,7 +1866,21 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
      "source": "The Verge",
      "published": 1795988628,
-     "text": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]"
+     "text": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
+     "summary_th": "นายเจนเซน หวง ซีอีโอ Nvidia มีกำหนดให้การต่อหน้าสภาทั้งสองของสหรัฐในสัปดาห์นี้ ส่วนนายทิม เทเตอร์ ที่ปรึกษากฎหมายของ Nvidia จะถูกซักถามในการประชุมลับ",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "nvidia",
+      "congress"
+     ],
+     "entities": [
+      "Nvidia",
+      "Jensen Huang",
+      "Tim Teter",
+      "Congress"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "24e82795a525",
@@ -1453,7 +1888,21 @@
      "link": "https://www.techmeme.com/261129/p17",
      "source": "Techmeme",
      "published": 1796005500,
-     "text": "Financial Times : AI-driven corporate spending on software, alongside data center construction, is boosting UK business investment, ending stagnation since the 2016 Brexit vote — Spending on software and research is part of a broader jump in corporate investment that has wrongfooted economists and stoked longer-term hopes of a productivity revival"
+     "text": "Financial Times : AI-driven corporate spending on software, alongside data center construction, is boosting UK business investment, ending stagnation since the 2016 Brexit vote — Spending on software and research is part of a broader jump in corporate investment that has wrongfooted economists and stoked longer-term hopes of a productivity revival",
+     "summary_th": "รายจ่ายของบริษัทที่เกี่ยวกับซอฟต์แวร์ AI และการก่อสร้างศูนย์ข้อมูล ช่วยดันการลงทุนของธุรกิจในอังกฤษ หลังหยุดนิ่งตั้งแต่การลงประชามติเบร็กซิทปี 2016",
+     "importance": 2,
+     "numbers": [
+      "2016"
+     ],
+     "tags": [
+      "uk economy",
+      "ai spending",
+      "data centers"
+     ],
+     "entities": [
+      "United Kingdom"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "fd44d71eef2b",
@@ -1461,7 +1910,18 @@
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HREVJQUFyaDhla3g4S2FrZEtiMVpKOXJMcHI5MzYwdEtvWEdqekpnX2oycUFUVFYwa2dHbXMzRW5wRlFuSnoxR2pLYjV1eGRZUWl3b2FFR3pieGRETTI2ckhoQllMZw?oc=5",
      "source": "Ahmedabad Mirror",
      "published": 1795999123,
-     "text": "Centres told to ensure full CCTV coverage Ahmedabad Mirror"
+     "text": "Centres told to ensure full CCTV coverage Ahmedabad Mirror",
+     "summary_th": "หน่วยงานในอาห์เมดาบาดได้รับคำสั่งให้ติดตั้งกล้อง CCTV ให้ครอบคลุมทั้งหมด",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "cctv",
+      "india"
+     ],
+     "entities": [
+      "Ahmedabad"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "cc89761acfdc",
@@ -1469,7 +1929,16 @@
      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
      "source": "TechCrunch",
      "published": 1795989297,
-     "text": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin."
+     "text": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+     "summary_th": "สตาร์ทอัพสองแห่งกำลังพัฒนาเทคโนโลยีสวมใส่ ได้แก่คอนแทคเลนส์อัจฉริยะและพลาสเตอร์อัจฉริยะที่ติดกับผิวหนัง",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "wearables",
+      "startups"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "71f888891a2f",
@@ -1477,7 +1946,18 @@
      "link": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
      "source": "The Verge",
      "published": 1795986061,
-     "text": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance music, hardcore noise […]"
+     "text": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance music, hardcore noise […]",
+     "summary_th": "บทวิจารณ์อัลบั้มเพลง Theft World ของวง Lip Critic (ไม่ใช่ข่าวเทคโนโลยี)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "music",
+      "review"
+     ],
+     "entities": [
+      "Lip Critic"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "e89d2a6cc3a9",
@@ -1485,7 +1965,20 @@
      "link": "https://www.techmeme.com/261129/p16",
      "source": "Techmeme",
      "published": 1795999815,
-     "text": "Jagmeet Singh / TechCrunch : Indian vibe-coding startup Rocket.new will shut down on Dec. 31, saying its CEO's illness led investors to cancel a round; a report cites revenue discrepancies — Rocket, an Indian AI startup that sought to compete with the likes of Lovable and Replit in the vibe-coding tools market …"
+     "text": "Jagmeet Singh / TechCrunch : Indian vibe-coding startup Rocket.new will shut down on Dec. 31, saying its CEO's illness led investors to cancel a round; a report cites revenue discrepancies — Rocket, an Indian AI startup that sought to compete with the likes of Lovable and Replit in the vibe-coding tools market …",
+     "summary_th": "Rocket.new สตาร์ทอัพ AI สร้างแอปด้วยการพิมพ์คำสั่งจากอินเดีย จะปิดกิจการ 31 ธันวาคม โดยบอกว่าซีอีโอป่วยทำให้นักลงทุนยกเลิกการระดมทุน และมีรายงานเรื่องความไม่สอดคล้องของรายได้",
+     "importance": 2,
+     "numbers": [
+      "31"
+     ],
+     "tags": [
+      "ai startup",
+      "shutdown"
+     ],
+     "entities": [
+      "Rocket.new"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "678c6753b256",
@@ -1493,7 +1986,18 @@
      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOMW42SHZ2dTRDZEk5NlZLU3NtcDZHVFhkODBqMGNRSFNuU3hiNmNkTF96TVdyVWxtLWQydUF5NEswd0NQaXliOUJ0aEY5RTgxNFQ5WVZWYmdOcjNVNDY1TTBKTndZcG9oMHA1Z1pWRE91VmxDaHpXdmtCZEpfWkZkeTdLRnhYSDZ4bXhZcVh1TjE1eEFUd3ZpNzJHZVJ3U01WRUZ5YkE5UDFDQmQwVFNaSktNYVpfNmJSbW1VeU9qd3lfQzFBb3Q0MjlPQWRjRDFfeWdxYVVFZjNwRlZjM0ZCZ19EN3RSakF1VWUySXR4bWxYM3M3X0FvUDRBbVRvb1prcHR6akloLTI1eTFqU3fSAZMCQVVfeXFMT19QY2hFMU1uY1U2cjVXUmlHMldKWXgydkt6LU5oSDI4bnc5WF9wM2xEUWVMSVY5RlBrR1U1VVBfSHBObEp6RDdrenNsaGh1NlZ6NUFSTFd6Ui1WekZ2OWUzbFFQR0J5MU9KdG1yU1h2RWNTVzhwTDZYM1lkd0tCUnBHLWdKSU45UFhlLXkwUTBMLWM4VWVnQWdpekM4TWNoRF9YQnplZkx5MFdva21tamM5RDhkVmhmb1ctRmtSeWIxZEZBWU9iS2wxOXJHN1VyRjFfM3hWSWJEVkdIbVByVF9iRXNGeEpQR19WZVlESXpuazNyQUppNTVmSmZfMEFXYjhZbWZfdVZXSHJ4N1RUUU82TTg?oc=5",
      "source": "News.com.au",
      "published": 1795998990,
-     "text": "Aussie dead after helping woman in Bali bar News.com.au"
+     "text": "Aussie dead after helping woman in Bali bar News.com.au",
+     "summary_th": "ชาวออสเตรเลียเสียชีวิตหลังช่วยผู้หญิงในบาร์ที่บาหลี (ข่าวทั่วไป ไม่เกี่ยวกับเทคโนโลยี)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "crime",
+      "bali"
+     ],
+     "entities": [
+      "Bali"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "bffeba8e8f5b",
@@ -1501,7 +2005,16 @@
      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
      "source": "TechCrunch",
      "published": 1795987771,
-     "text": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
+     "text": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+     "summary_th": "นักลงทุนกองทุนป้องกันความเสี่ยงคนหนึ่งบันทึกการเดทของตัวเองด้วย AI โดยไม่บอกคู่เดต",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "ai privacy",
+      "dating"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "ca1651dd82c9",
@@ -1509,7 +2022,18 @@
      "link": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
      "source": "The Verge",
      "published": 1795984200,
-     "text": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. Only the TV wouldn’t turn on. This isn’t […]"
+     "text": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. Only the TV wouldn’t turn on. This isn’t […]",
+     "summary_th": "บทความส่วนตัวเรื่องการซื้อทีวีใหม่ Hisense แทนทีวี Frame ที่เสียในวันศุกร์ดำ (ไม่ใช่ข่าว)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "personal",
+      "tv"
+     ],
+     "entities": [
+      "Hisense"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "068fc99a3e9e",
@@ -1517,7 +2041,21 @@
      "link": "https://www.techmeme.com/261129/p15",
      "source": "Techmeme",
      "published": 1795991100,
-     "text": "Greg Otto / CyberScoop : 21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news — Cryptography Incident Review Group's launch follows online speculation about possible AI advances in encryption, though no public evidence has confirmed a practical break."
+     "text": "Greg Otto / CyberScoop : 21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news — Cryptography Incident Review Group's launch follows online speculation about possible AI advances in encryption, though no public evidence has confirmed a practical break.",
+     "summary_th": "นักเข้ารหัสลับ 21 คนตั้งกลุ่มทบทวนเหตุการณ์ด้านการเข้ารหัส ท่ามกลางข่าวลือเรื่องความก้าวหน้าของห้องแล็บ AI โดยนาย Steve Weis จาก Anthropic เป็นหนึ่งในคนแรกที่แชร์ข่าว",
+     "importance": 2,
+     "numbers": [
+      "21"
+     ],
+     "tags": [
+      "cryptography",
+      "ai labs"
+     ],
+     "entities": [
+      "Anthropic",
+      "Steve Weis"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "dfdca7815c3e",
@@ -1525,7 +2063,15 @@
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iVTZCNXppblVQckpzMXdJTEJRazR3OVNRYzk2a2RxWGxreTJ3RlVGSkxTWm5QVmRtZ0ZFZHM3RnI4NTY3TXk3ZDQ0bVBSLVY1dTU2ZG1yWkxkNm5DLVRsaDhDSzFWdXJnYmVrWE1UWVI2N2tKOGg0QjluMA?oc=5",
      "source": "The Irish Sun",
      "published": 1795995230,
-     "text": "Cops release CCTV image in hunt for man who 'inappropriately touched' woman on street in early morning 'attack' The Irish Sun"
+     "text": "Cops release CCTV image in hunt for man who 'inappropriately touched' woman on street in early morning 'attack' The Irish Sun",
+     "summary_th": "ตำรวจเผยแพร่ภาพ CCTV ของชายที่ถูกสงสัยว่าลวนลามผู้หญิงบนถนน (ข่าวอาชญากรรมทั่วไป)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "crime"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "609d3a62e00b",
@@ -1533,7 +2079,19 @@
      "link": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
      "source": "TechCrunch",
      "published": 1795983612,
-     "text": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI."
+     "text": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+     "summary_th": "ธุรกิจจดหมายข่าวทางอีเมลเริ่มชะลอ แพลตฟอร์มอย่าง Substack และ Beehiiv เผชิญกล่องจดหมายที่แออัดและธุรกิจที่เติบโตเต็มที่",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "newsletters",
+      "substack"
+     ],
+     "entities": [
+      "Substack",
+      "Beehiiv"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "a77f363508fa",
@@ -1541,7 +2099,20 @@
      "link": "https://www.theverge.com/tech/1045947/runescape-breach",
      "source": "The Verge",
      "published": 1795982546,
-     "text": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex is recommending that all players immediately change their passwords. While it's very difficult […]"
+     "text": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex is recommending that all players immediately change their passwords. While it's very difficult […]",
+     "summary_th": "RuneScape และ Old School RuneScape ออฟไลน์หลังผู้พัฒนา Jagex พบการเข้าถึงระบบโดยไม่ได้รับอนุญาต ยืนยันการละเมิดข้อมูลที่เปิดเผยอีเมลผู้เล่นหลายล้านรายการ แนะนำให้เปลี่ยนรหัสผ่านทันที",
+     "importance": 3,
+     "numbers": [],
+     "tags": [
+      "data breach",
+      "gaming",
+      "security"
+     ],
+     "entities": [
+      "Jagex",
+      "RuneScape"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "693bbce5fbc6",
@@ -1549,7 +2120,22 @@
      "link": "https://www.techmeme.com/261129/p14",
      "source": "Techmeme",
      "published": 1795982102,
-     "text": "Luke Fountain / CNBC : SpaceX denies a WaPo report that Iran used Starlink against US forces; the Pentagon disputes one element but does not address whether Iran used the service — Elon Musk's SpaceX on Sunday denied a Washington Post report that said Iranian forces used the company's Starlink satellite internet service …"
+     "text": "Luke Fountain / CNBC : SpaceX denies a WaPo report that Iran used Starlink against US forces; the Pentagon disputes one element but does not address whether Iran used the service — Elon Musk's SpaceX on Sunday denied a Washington Post report that said Iranian forces used the company's Starlink satellite internet service …",
+     "summary_th": "SpaceX ปฏิเสธรายงานของ WaPo ที่ว่าอิหร่านใช้ Starlink ต่อต้านกำลังสหรัฐ ขณะที่เพนตากอนโต้แย้งบางส่วนของรายงานแต่ไม่ได้ตอบว่าอิหร่านใช้บริการนี้หรือไม่",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "starlink",
+      "iran",
+      "spacex"
+     ],
+     "entities": [
+      "SpaceX",
+      "Starlink",
+      "Iran",
+      "Pentagon"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "aaabc9ea30c8",
@@ -1557,7 +2143,15 @@
      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSjVYS3phN25SR3NGUEtfWHFRQnV6THdyTU5ITll3bGFscEc3WjVpV2JTZXBJbnNXSl9LYnFaajZ5X3NXMWxmLXpESHNpU1NSRF9pM2FkU0p3VnBxMTFsaWF2MFRaM2NiQzVWbzNXUHlBMUY0RHRCRkwwdURaTWp6WlFXUDY0b2tubmdkemhrSVhSX3pRZWRDQnN5dWZQX1JxYzJvTF9Pd1NtM1pic3M0QzVYU0w1a2JjTUNJNzZhQUJpTzVTVU1pMEhpT2VzVUVTUC1CTDg4SkY2VkFaajg2eHdn?oc=5",
      "source": "The Australian",
      "published": 1795992428,
-     "text": "Images of man with face tat released The Australian"
+     "text": "Images of man with face tat released The Australian",
+     "summary_th": "ตำรวจเผยแพร่ภาพชายที่มีรอยสักบนใบหน้า (ข่าวอาชญากรรมทั่วไป)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "crime"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "e3e992f8d686",
@@ -1565,7 +2159,22 @@
      "link": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
      "source": "TechCrunch",
      "published": 1795981619,
-     "text": "Sounds like SpaceX CEO Elon Musk was not happy when he found out."
+     "text": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+     "summary_th": "SpaceX ปฏิเสธว่ากองทัพอิหร่านใช้ Starlink กับสหรัฐ โดยนายอีลอน มัสก์ ไม่พอใจเมื่อทราบเรื่องนี้",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "starlink",
+      "iran",
+      "spacex"
+     ],
+     "entities": [
+      "SpaceX",
+      "Elon Musk",
+      "Starlink",
+      "Iran"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "f2b641fe5b36",
@@ -1573,7 +2182,21 @@
      "link": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
      "source": "The Verge",
      "published": 1795982400,
-     "text": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads. As always, you can also try out the streaming service free for 30 days. So what is Qobuz, […]"
+     "text": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads. As always, you can also try out the streaming service free for 30 days. So what is Qobuz, […]",
+     "summary_th": "โปรโมชันวันไซเบอร์มันเดย์ของบริการสตรีมมิง Qobuz ลดสูงสุด 20% สำหรับบัตรของขวัญ และสูงสุด 60% สำหรับอัลบั้มที่เลือก (โฆษณา)",
+     "importance": 0,
+     "numbers": [
+      "20 percent",
+      "60 percent"
+     ],
+     "tags": [
+      "deals",
+      "music streaming"
+     ],
+     "entities": [
+      "Qobuz"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "8c2435e6992e",
@@ -1581,7 +2204,19 @@
      "link": "https://www.techmeme.com/261129/p13",
      "source": "Techmeme",
      "published": 1795980602,
-     "text": "Matt Burgess / Wired : A look at curbs on smart glasses like Meta's, from Australian and Utah schools to UK and New York courts, cinemas, and pools, as some countries consider bans — Don't want some creep filming you with smart glasses? You're not alone. From the US to Australia, businesses and other institutions …"
+     "text": "Matt Burgess / Wired : A look at curbs on smart glasses like Meta's, from Australian and Utah schools to UK and New York courts, cinemas, and pools, as some countries consider bans — Don't want some creep filming you with smart glasses? You're not alone. From the US to Australia, businesses and other institutions …",
+     "summary_th": "รวบรวมการจำกัดการใช้แว่นอัจฉริยะเช่นของ Meta ในโรงเรียน ศาล โรงภาพยนตร์ และสระว่ายน้ำหลายประเทศ บางประเทศกำลังพิจารณาการแบน",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "smart glasses",
+      "privacy",
+      "regulation"
+     ],
+     "entities": [
+      "Meta"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "98327410ebed",
@@ -1589,7 +2224,18 @@
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObHRLYk9rX2FPdlJRdFZVYV92ZVFXYVg0bTVGWHBFb0lPZ2tYQ2pzNTg5QkVuMkZqTG9IbWlwNmhoLUhyak5CRThEOFVCNEtCUDRCdzZpSXlWWjFsUjJrc0E1bFl6TkxjZGo3NXlDT29DakRKOUx0TjEzemNwQm1fVGZqVWM0c2pqM29KeXJ5RzI?oc=5",
      "source": "The Sun",
      "published": 1795989600,
-     "text": "Why truth behind BBC worker’s hotel murder remains a mystery 5 years on The Sun"
+     "text": "Why truth behind BBC worker’s hotel murder remains a mystery 5 years on The Sun",
+     "summary_th": "ข่าวการฆาตกรรมพนักงาน BBC ในโรงแรมที่ยังไม่กระจ่างผ่านมา 5 ปี (ข่าวอาชญากรรมทั่วไป)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "crime",
+      "uk"
+     ],
+     "entities": [
+      "BBC"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "b29ffdc1fb0b",
@@ -1597,7 +2243,22 @@
      "link": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
      "source": "TechCrunch",
      "published": 1795977529,
-     "text": "The WLFI token has fallen more than 90% from its all-time high."
+     "text": "The WLFI token has fallen more than 90% from its all-time high.",
+     "summary_th": "โทเคน WLFI ที่ได้รับการสนับสนุนจากทรัมป์ ร่วงลงอีกครั้ง และลดลงมากกว่า 90% จากจุดสูงสุดเมื่อทุกเวลา",
+     "importance": 2,
+     "numbers": [
+      "90%"
+     ],
+     "tags": [
+      "crypto",
+      "wlfi",
+      "trump"
+     ],
+     "entities": [
+      "WLFI",
+      "Trump"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "61bc2845fc1a",
@@ -1605,7 +2266,16 @@
      "link": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
      "source": "The Verge",
      "published": 1795974786,
-     "text": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully, even with Black Friday winding down, […]"
+     "text": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully, even with Black Friday winding down, […]",
+     "summary_th": "โปรโมชันแล็ปท็อปช่วงวันไซเบอร์มันเดย์ (โฆษณา)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "deals",
+      "laptops"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "6eb83542fd34",
@@ -1613,7 +2283,23 @@
      "link": "https://www.techmeme.com/261129/p12",
      "source": "Techmeme",
      "published": 1795978201,
-     "text": "Kashmir Hill / New York Times : Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern “interpersonal challenges”, and relationship advice can inflame user emotions — Kyle wanted to meet the woman he could spend the rest of his life with. He thought A.I. could help."
+     "text": "Kashmir Hill / New York Times : Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern “interpersonal challenges”, and relationship advice can inflame user emotions — Kyle wanted to meet the woman he could spend the rest of his life with. He thought A.I. could help.",
+     "summary_th": "เอกสารภายในของ OpenAI ระบุว่าราว 15% ของการแชทกับ ChatGPT เป็นการขอคำแนะนำด้านชีวิต และราว 50% ของเรื่องนั้นเกี่ยวกับความท้าทายระหว่างบุคคล",
+     "importance": 2,
+     "numbers": [
+      "15%",
+      "50%"
+     ],
+     "tags": [
+      "openai",
+      "chatgpt",
+      "user behavior"
+     ],
+     "entities": [
+      "OpenAI",
+      "ChatGPT"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "a08bc2464d16",
@@ -1621,7 +2307,18 @@
      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPY2VEZnU2UXktTkJWbGpmTVpySktINWtZVUNWOGU5REJjV0xfcF9HYnFOX0JEdHBwcVYzMUNOMzllYVl5UTBQSm11T3c0Y0VOOVI2VUxCOGdVb1dSaktYYWwta1U4dkNaUjJRM25US0UyNG9qazhLUXE1ektPekZHVTNJRXRtdmNGVFNycXJjdkFoNmRQRFFCWldZYUthOFQ4TUV3VkRVQU43OXVMZ2NXdDdCcjJnNVc4RWs3dHVLRTcxWkNWWURfX3dfaTE5d2xUNFcxYzhYSUtqakloWGtMc1BvWWdBZ0lZVmo4SWdzYU5HT2x20gH6AUFVX3lxTE5zUjROcXdvSmRfX3c2YnVlR0h3UkpFUmF5cjlGOWtRdm5LcDdyM0FIdHRkeFVXQXdDdWNybVR0VHhVb2pRZFR1YjZjcS1DOVJwWnVPRkZKRlFTM1VUZ25fYUNXSG5lRHFSTFJPNXpzYXRjOWRTa2tqREtsaXdYTFYyV1oyelc1amZQRWpnYzJrU013NnFJQkJ2M08wNHBXT3Qxb29sZXVlUUFkS1ZGb0lVV19NVjVaSEF5MnlXdlBKeVA0MG9SQ0ZYa3I2d2drZ2owY2Z6a3dkTkIyNGNPeUJ5T0ZkcmZWV2o4ZGFHejd1ODlqQVlUSHN5NlE?oc=5",
      "source": "The Sunday Guardian",
      "published": 1795986782,
-     "text": "WATCH VIDEO: Tourist in Thailand Goes Door-to-Door Folding Strangers’ Laundry; Viral CCTV Clip Leaves Internet Amused The Sunday Guardian"
+     "text": "WATCH VIDEO: Tourist in Thailand Goes Door-to-Door Folding Strangers’ Laundry; Viral CCTV Clip Leaves Internet Amused The Sunday Guardian",
+     "summary_th": "นักท่องเที่ยวในไทยพับผ้าซักแห้งของคนแปลกหน้าจากบ้านไปบ้าน (ข่าวไวรัส ไม่เกี่ยวกับเทคโนโลยี)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "viral",
+      "thailand"
+     ],
+     "entities": [
+      "Thailand"
+     ],
+     "model": "claude/routine"
     }
    ]
   },
@@ -1635,7 +2332,16 @@
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMXNBY0I5cDJoTFV5dFZjMmw5cUswRUtuOElKS1JOTEQzR3hKcThFZ2Z5VTc3UHhDTm1ta0xidE9fNVFROENUTVJoQmM5WmxFdkUxd0d5SE9IaEZ6cmlRelNyTmtocVkzS3BWYWdLdFpEZ0Y1bDZiMlNvYVlWNFhaUlQ0WHFzRU9WbktZRGw0MU12NU9ua0FqVklraGlCSzUtVzgtemdn?oc=5",
      "source": "WSJ",
      "published": 1796004652,
-     "text": "Biology Is Outsmarting Investors Betting Billions on AI Drugs WSJ"
+     "text": "Biology Is Outsmarting Investors Betting Billions on AI Drugs WSJ",
+     "summary_th": "บทความระบุว่าชีววิทยาเอาชนะนักลงทุนที่ลงเงินหลายพันล้านกับยาที่ใช้ AI",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "ai drugs",
+      "biotech"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "12a31dbca2cc",
@@ -1643,7 +2349,18 @@
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XSVBITjZWbVdvbml0NDdnR0hrb2cydTRHZFRPUUhrMDU2d0Z4ZjlSUFQ0eHlDa0ZoNVdaRGl5ZVAyQlhxWEJfSGVuRDY4Z2daSGd1dWQyQQ?oc=5",
      "source": "The Korea Herald",
      "published": 1796003326,
-     "text": "Inside the cold chain: How Zuellig Pharma safeguards clinical trial drugs The Korea Herald"
+     "text": "Inside the cold chain: How Zuellig Pharma safeguards clinical trial drugs The Korea Herald",
+     "summary_th": "Zuellig Pharma ดูแลระบบห่วงโซ่ความเย็นให้ยาในการทดลองทางคลินิกอย่างไร",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "clinical trials",
+      "cold chain"
+     ],
+     "entities": [
+      "Zuellig Pharma"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "737aae4ceb0c",
@@ -1651,7 +2368,18 @@
      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOb1E5eHREUXNKc0pUVUowcTNZUHVqYXNjODNLclRHakxvRlVpYVVtM2UyamRoeG5YNktRU0N4R0t2bUtJbTZjdC1nb25vbE9aeWEzaUEzeEZwQjFINGNMTlNpdGNQdTluMlFVVVUyS3FlQkE3SWk0aXBVZnBHUC1xNEdDX0VWSmFaWERkU1djeDN5V19NeUU3QnNjYnN0bDZieHgtNGllbFMzWkozMkZCOUZoY1ZZRjcyOTBxUl9HQy02SFpwcHYyMVZpd1lpN2RXQk1SWC1kU0p5MU9PWEZPcEpiOUVmY002aVBMZ3VXR3J6SEdFSTNhSjNPMFJDTmxCQ0VtOUZiaUwwM2luaXI3SXdzSQ?oc=5",
      "source": "PR Newswire",
      "published": 1796000760,
-     "text": "Paulex Bio Announces First Participants Dosed in Phase 1/2a Clinical Trial of Dual-Action Beta Cell Regeneration Candidate PAL-119 PR Newswire"
+     "text": "Paulex Bio Announces First Participants Dosed in Phase 1/2a Clinical Trial of Dual-Action Beta Cell Regeneration Candidate PAL-119 PR Newswire",
+     "summary_th": "Paulex Bio ประกาศว่าผู้เข้าร่วมกลุ่มแรกได้รับยาในการทดลองเฟส 1/2a ของ PAL-119 ซึ่งเป็นตัวยาฟื้นฟูเซลล์เบต้าแบบสองกลไก",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "clinical trial",
+      "beta cells"
+     ],
+     "entities": [
+      "Paulex Bio"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "cb46d90f3e13",
@@ -1659,7 +2387,21 @@
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94YUFXUExkb29uXzdvNjcwc1ZZZDkyOGdxNWtjYzJyRzFTMmVDUk5kb1MwOE1aeWhvZXJJcE9Va2dJam1xQlp5T2ZJc3VRcnMwVW83QzRsNnFMVmc?oc=5",
      "source": "Aju Press",
      "published": 1795999106,
-     "text": "CHA Biotech to lead 51.4 billion won startup project Aju Press"
+     "text": "CHA Biotech to lead 51.4 billion won startup project Aju Press",
+     "summary_th": "CHA Biotech จะนำโครงการสตาร์ทอัพมูลค่า 51.4 พันล้านวอน",
+     "importance": 1,
+     "numbers": [
+      "51.4 billion won"
+     ],
+     "tags": [
+      "biotech",
+      "korea",
+      "funding"
+     ],
+     "entities": [
+      "CHA Biotech"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "237097c5cd83",
@@ -1667,7 +2409,19 @@
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmdlB0VDRhdmZxVnA5bjRIZG1ybE1GczJJeVN1YUN0c0RMZkg3Q2M0Ym5OalFXcFR0YTl3OUxKdE44cTNWTkF1TkJfQk1OVm0yWVNhSHRFT2l5b3pBQ1NTUnFLRUs?oc=5",
      "source": "아시아경제",
      "published": 1795998914,
-     "text": "Celltrion Opens Open Innovation Center in Suzhou, Completing South Korea-China-Japan Network 아시아경제"
+     "text": "Celltrion Opens Open Innovation Center in Suzhou, Completing South Korea-China-Japan Network 아시아경제",
+     "summary_th": "Celltrion เปิดศูนย์นวัตกรรมเปิดที่เมืองซูโจว ครบเครือข่ายเกาหลีใต้-จีน-ญี่ปุ่น",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "celltrion",
+      "china",
+      "biotech"
+     ],
+     "entities": [
+      "Celltrion"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "f2e2f3a96b26",
@@ -1675,7 +2429,19 @@
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBXNWN2MlZYSWFENXd1X3EwYXA4dmg3d1NCcnRLeDFGYkUwTS11c1BpeFhpNTBFek16LUFpWnEzVnBzUnhZZHRpaGhVVFJkNk5uS1ZYTE9DTlN5b09vaFppSDBDX1pnLTBuc3Q4bUhQS21TUk9hRzhfWHd3dw?oc=5",
      "source": "MLQ.ai",
      "published": 1795998735,
-     "text": "Reading a Clinical Trial: The Pfizer-BioNTech Vaccine Study MLQ.ai"
+     "text": "Reading a Clinical Trial: The Pfizer-BioNTech Vaccine Study MLQ.ai",
+     "summary_th": "บทความเชิงอธิบายวิธีอ่านงานวิจัยทางคลินิกของวัคซีน Pfizer-BioNTech (ไม่ใช่ข่าว)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "clinical trial",
+      "explainer"
+     ],
+     "entities": [
+      "Pfizer",
+      "BioNTech"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "4a9dbf952925",
@@ -1683,7 +2449,21 @@
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1KMll4RThfM19CZXNWZzItUVgxNDhnb1dULWdnZ19nQXFvblZMeHBLTEthMU01QmtLMXRCRW9OX3FhYzV0MDd3U3UxQUV0T2FfT3RlMU1qcw?oc=5",
      "source": "헤럴드경제",
      "published": 1795998590,
-     "text": "Chabiotech selected to lead $38.3m government biotech scale-up program 헤럴드경제"
+     "text": "Chabiotech selected to lead $38.3m government biotech scale-up program 헤럴드경제",
+     "summary_th": "Chabiotech ได้รับคัดเลือกให้นำโครงการขยายขนาดธุรกิจไบโอเทคของรัฐมูลค่า $38.3m",
+     "importance": 1,
+     "numbers": [
+      "$38.3m"
+     ],
+     "tags": [
+      "biotech",
+      "korea",
+      "government funding"
+     ],
+     "entities": [
+      "Chabiotech"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "4a450fa1631b",
@@ -1691,7 +2471,21 @@
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wek9GLVhpRjVJQzFUQkNuXzg5U3Y5NlRMd190UzRwV09kQWpCWnhTUG4xVTZRYkZsOWJRd2d2ejItS0NIYzZKQWRVNkN0aGxVSk51MFlXZ3M?oc=5",
      "source": "파이낸셜뉴스",
      "published": 1795998401,
-     "text": "CHA Biotech Launches 51.4 Billion-Won Startup Project in Pangyo 파이낸셜뉴스"
+     "text": "CHA Biotech Launches 51.4 Billion-Won Startup Project in Pangyo 파이낸셜뉴스",
+     "summary_th": "CHA Biotech เปิดโครงการสตาร์ทอัพมูลค่า 51.4 Billion-Won ที่พังโย",
+     "importance": 1,
+     "numbers": [
+      "51.4 Billion-Won"
+     ],
+     "tags": [
+      "biotech",
+      "korea",
+      "funding"
+     ],
+     "entities": [
+      "CHA Biotech"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "9b4449980181",
@@ -1699,7 +2493,18 @@
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQazdNSDgzVEN2OE1kVWhEZWUyNi1Eenl2RGNGMllFZnBCdkNCTkhaNDdZRjNGNGNMd011QldycHhtZW1rbEtrV213U2VoeUluVTNmcWJuY2NfbzVuUF9haWZRRDZRQzBfTzVBM09saFRRVDVUbE1fdG5qM1VydHhvZUlsSmNnRWZrU1RWaVI3enUwRTJHMnVB?oc=5",
      "source": "Yahoo Finance",
      "published": 1795998120,
-     "text": "Krystal Biotech: 3 Key Takeaways for Long-Term Investors Yahoo Finance"
+     "text": "Krystal Biotech: 3 Key Takeaways for Long-Term Investors Yahoo Finance",
+     "summary_th": "บทความสรุปสามประเด็นสำคัญสำหรับนักลงทุนระยะยาวของ Krystal Biotech",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "krystal biotech",
+      "stocks"
+     ],
+     "entities": [
+      "Krystal Biotech"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "f56c6f60cce7",
@@ -1707,7 +2512,19 @@
      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSFJvVjdfcTJUdGlSbjMzVktpRkdYWEd3TlNzVUtqV3hhOFhPWXd6OXhOdXpMSHEyMFh0bWIwSWV3N0JDbXVIeG1XVDU0WEpSMlhaTTdjZTZPaVVSVllIaER0cWxrWnFrOGw1RV9uZktETlo1d2lNREJIQzUzUjRuTWxkc09Mb2xoOFEyTVgwNVZacE9fX1JCWDNEYlV6b0pZTFZST3VsLUVxeU5xTlNySUhZa1I2SnczejJycFNRcXdSZGdGcE5ndEVrRVRCcG5GbXdIMVJ3T1dUeld1RGVWai1OaG1mRllLYnM5Q1Y4MVM?oc=5",
      "source": "EIN Presswire",
      "published": 1795996800,
-     "text": "The Clinical Trial Biorepository and Archiving Solutions Market Is Projected to Grow at an 8.1% CAGR Through 2030 EIN Presswire"
+     "text": "The Clinical Trial Biorepository and Archiving Solutions Market Is Projected to Grow at an 8.1% CAGR Through 2030 EIN Presswire",
+     "summary_th": "รายงานตลาดระบุว่าตลาดการจัดเก็บและเก็บรักษาตัวอย่างชีวภาพสำหรับการทดลองทางคลินิกคาดว่าจะโตปีละ 8.1% ถึงปี 2030 (ข่าวประชาสัมพันธ์)",
+     "importance": 1,
+     "numbers": [
+      "8.1%",
+      "2030"
+     ],
+     "tags": [
+      "market research",
+      "clinical trials"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "868b89106111",
@@ -1715,7 +2532,16 @@
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUXRseEhMcHpEamdENWhVdWZ3TFA0T2pWOG96dnhJSnFEMWFFNDBhQjc1QWV5YWtWV29NNm1RaDY2LUJyOU1Sa2pYeXZQTTl2c0FyLTJUR1hSQ0ZSbHBFS0NDekxJSGtHYzVPNkxrUUpXWU1zeVBzN3lDSFpvSkl5NV9XaHEyV1daRU5uWkdhMHIyOUNJQ1pIOVFQbjh1bDFZMS1z?oc=5",
      "source": "Livewire Markets",
      "published": 1795995904,
-     "text": "Biotech's quiet correction: an opportunity hiding in plain sight Livewire Markets"
+     "text": "Biotech's quiet correction: an opportunity hiding in plain sight Livewire Markets",
+     "summary_th": "บทความเรื่องการปรับฐานอย่างเงียบๆ ของกลุ่มไบโอเทค",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "biotech",
+      "valuation"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "dc5df70f83f8",
@@ -1723,7 +2549,20 @@
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcl93UERmWDBFaE94YTloRFliUnhwdGFmU2JSTjAtWUlUeThTaDVOeDhLZjRDZl8tRUVJengwTWpkOUVvMW9YcVg2QUxpdGJBNlBmQ0x3aHozTlpEcUhwZjBBb3E3eThXWWt4SjA0dTVUcWl6TVV6YUQ0LXhYOFJhdktDVHZvRVdDNTNCYjJvYmV5QnhwME5QQ3g0T1BzajZi?oc=5",
      "source": "Yahoo Finance",
      "published": 1795994174,
-     "text": "Shanghai Henlius Biotech (SEHK:2696) Stock Looks Stretched After Its 228% Run Yahoo Finance"
+     "text": "Shanghai Henlius Biotech (SEHK:2696) Stock Looks Stretched After Its 228% Run Yahoo Finance",
+     "summary_th": "หุ้น Shanghai Henlius Biotech (2696) ดูตึงตัวหลังปรับขึ้นถึง 228%",
+     "importance": 1,
+     "numbers": [
+      "228%"
+     ],
+     "tags": [
+      "biotech",
+      "hong kong stocks"
+     ],
+     "entities": [
+      "Shanghai Henlius Biotech"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "8a46b98681f5",
@@ -1731,7 +2570,20 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTGR0ZWVxVG14bzhJSE5Yc1h5b3Nxb2M4eVFiOWE5YU5obXJISWlJQ3ZHbmc5T0x0QWExdFRrdXJfRkNENDVpbzdHRFhHcDZwSHZ4Q0JwRU1GdjMxUjR0bk8wMjd2QnRfQ01TRHBvZnVTSThhUXgwWmNDdFBraWx0TUEwa0M1YkZ2MjBVaEZR?oc=5",
      "source": "조선일보",
      "published": 1795987074,
-     "text": "Retirees Aim for 5% Returns; Young Investors Target S&P500, Biotech 조선일보"
+     "text": "Retirees Aim for 5% Returns; Young Investors Target S&P500, Biotech 조선일보",
+     "summary_th": "ผลสำรวจระบุว่านักลงทุนสูงวัยตั้งเป้าผลตอบแทน 5% ส่วนนักลงทุนรุ่นใหม่เลือกดัชนี S&P500 และหุ้นไบโอเทค",
+     "importance": 1,
+     "numbers": [
+      "5%"
+     ],
+     "tags": [
+      "investor survey",
+      "retirement"
+     ],
+     "entities": [
+      "S&P 500"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "380e48e337e9",
@@ -1739,7 +2591,17 @@
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE54TGpaMlF2NlhKeURXdzRTSWZuOWtUcUZzUVEyQ2s0d2xuX0JOVUUzY2Z5V3lIbnFSejJRVnBPZU9kRG54M1RMaHpwNHh6WnVaUFdUellZZTNnUzFBbEctOFBseXNZMGluVlVUbTRsSFJTdw?oc=5",
      "source": "GenesisCare",
      "published": 1795957200,
-     "text": "GenesisCare Healing on Country GenesisCare"
+     "text": "GenesisCare Healing on Country GenesisCare",
+     "summary_th": "ข่าวประชาสัมพันธ์ของ GenesisCare ไม่มีรายละเอียดเพียงพอ (ไม่ใช่ข่าวสำคัญ)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "healthcare"
+     ],
+     "entities": [
+      "GenesisCare"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "46f47fb7107d",
@@ -1747,7 +2609,22 @@
      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOG9FbkNiYVZJSXc0WVdLNVJoak92dDl6LU44cG1QVnZNN2xBU2xRSVVzSzllLVB4bm5jMEVzX3FkQ2VHVGhYYTJWbk1vMUlzSE80Zm4tM2xhRkJic3ZSaWlRUUpqbW44Smt5RjZoNXRXVWNXRVlCVGExZmNEMTVXQVhVc28xdWNWcnZNenlEb1RkU19hdUhTbE9FZHVRMmNSTlByM0NtM1VkbE9DUXVfSUdQQTJCREJQYmd6dXkxRUwwSTZHdnp1QnF0VFNpbHJBdEtfekR6d25vQQ?oc=5",
      "source": "Stocktwits",
      "published": 1795953324,
-     "text": "Biotech Loses Ground In November’s Market Slide — These 5 Stocks Bucked The Selloff As Lilly, AbbVie And Amgen Fell Stocktwits"
+     "text": "Biotech Loses Ground In November’s Market Slide — These 5 Stocks Bucked The Selloff As Lilly, AbbVie And Amgen Fell Stocktwits",
+     "summary_th": "หุ้นไบโอเทคลดลงในการปรับฐานของตลาดเดือนพฤศจิกายน มีหุ้น 5 ตัวที่ไม่ลดลงตามตลาด ขณะที่ Lilly, AbbVie และ Amgen ร่วง",
+     "importance": 1,
+     "numbers": [
+      "5"
+     ],
+     "tags": [
+      "biotech",
+      "stocks"
+     ],
+     "entities": [
+      "Lilly",
+      "AbbVie",
+      "Amgen"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "0baa4f5ab0d8",
@@ -1755,7 +2632,17 @@
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeDJjTFJ0VzVvSFk5NmtoZWhha1R1Ty1FWHZJVENwaVNiWFNPREVPaVpRMjJ3WXdXd0NRU1ZNTjZ5OFZsTXBYak1NZzRYeWNMQVZCc09kdGF4QllGb0t6WVM0UW5ibll5SDB3XzU1V0U1dHZKTU1WZHhYNnBQN2RUdGJhaFVCUVVyMXVCZU5sellleEhhY25IOGs3eFlyZ2dOckxGY1FVNU0tb0hmcEE?oc=5",
      "source": "TradingView",
      "published": 1795947705,
-     "text": "Enterprise value to EBITDA ratio of Indrayani Biotech Ltd. – BSE:INDRAYANIPP TradingView"
+     "text": "Enterprise value to EBITDA ratio of Indrayani Biotech Ltd. – BSE:INDRAYANIPP TradingView",
+     "summary_th": "ข้อมูลอัตราส่วนมูลค่ากิจการต่อ EBITDA ของ Indrayani Biotech (ข้อมูลตัวเลขทั่วไป ไม่ใช่ข่าว)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "stock data"
+     ],
+     "entities": [
+      "Indrayani Biotech"
+     ],
+     "model": "claude/routine"
     }
    ]
   }
