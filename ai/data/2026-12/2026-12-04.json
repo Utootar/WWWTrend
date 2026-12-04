@@ -1,10 +1,11 @@
 {
  "date": "2026-12-04",
- "collected_at": "2026-12-04T13:24:14+07:00",
+ "collected_at": "2026-12-04T18:18:45+07:00",
  "models": [
+  "gemini/gemini-flash-latest",
   "gemini/gemini-flash-lite-latest"
  ],
- "summary_failed": 65,
+ "summary_failed": 41,
  "prices": [],
  "theme_prices": [],
  "categories": [
@@ -242,28 +243,12 @@
      "text": "Mayumi Negishi / Bloomberg : Australia's AirTrunk plans to invest ~$19B in new data centers in Japan, targeting ~900MW of additional compute capacity across Tokyo, Osaka, and regional Japan — Australia's AirTrunk plans to invest about ¥3 trillion ($19 billion) in new data centers in Japan, targeting roughly 900 megawatts of additional computational capacity."
     },
     {
-     "id": "d7c31a933606",
-     "title": "Qwen4-35B-A3B",
-     "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-     "source": "Hacker News",
-     "published": 1796350332,
-     "text": "https://artificialanalysis.ai/models/qwen4-35b-a3b Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 461 # Comments: 88"
-    },
-    {
      "id": "f639a04f3676",
      "title": "Sources: US Congress nears tighter AI chip and chipmaking tool export rules for China, as Sen. Tim Scott backs adding three bills to a must-pass defense package (Maggie Eastland/Bloomberg)",
      "link": "https://www.techmeme.com/261204/p2",
      "source": "Techmeme",
      "published": 1796363101,
      "text": "Maggie Eastland / Bloomberg : Sources: US Congress nears tighter AI chip and chipmaking tool export rules for China, as Sen. Tim Scott backs adding three bills to a must-pass defense package — Congress is moving closer to passing tougher restrictions on sales of Nvidia Corp.'s artificial intelligence chips …"
-    },
-    {
-     "id": "6adc200fb4c4",
-     "title": "I quit big tech to build with AI",
-     "link": "https://drawsolve.com/blog/building-with-ai",
-     "source": "Hacker News",
-     "published": 1796345748,
-     "text": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking. Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains. Happy to answer technical questions on "
     },
     {
      "id": "11ea8de430c5",
@@ -290,14 +275,6 @@
      "text": "CNN : Sources: Jensen Huang held the Energy Department's Q-level security clearance from 2019 until at least March 2026, granting him access to US nuclear secrets — Tech giants National security Donald Trump — Jensen Huang was granted a highly restricted security clearance by the Department …"
     },
     {
-     "id": "7a1fb5cf2686",
-     "title": "Post-quantum key exchange in Tailscale v1.106",
-     "link": "https://tailscale.com/blog/pqc-key-exchange",
-     "source": "Hacker News",
-     "published": 1796322542,
-     "text": "Article URL: https://tailscale.com/blog/pqc-key-exchange Comments URL: https://news.ycombinator.com/item?id=50750276 Points: 381 # Comments: 66"
-    },
-    {
      "id": "14fb98ae9984",
      "title": "Memo: Coinbase CEO Brian Armstrong calls a \"code red\" to prioritize post-quantum security, saying it has been \"preparing for years\" and upgrades are \"underway\" (Lloyd Lee/Business Insider)",
      "link": "https://www.techmeme.com/261203/p71",
@@ -312,6 +289,246 @@
      "source": "Hacker News",
      "published": 1796300798,
      "text": "Article URL: https://blog.cloudflare.com/project-quantum-leap/ Comments URL: https://news.ycombinator.com/item?id=50744609 Points: 802 # Comments: 420"
+    },
+    {
+     "id": "a738724282f8",
+     "title": "Jensen Huang's grilling from US lawmakers drew sympathy from China, where it is seen as politically motivated punishment for doing business with the country (Reuters)",
+     "link": "https://www.techmeme.com/261204/p8",
+     "source": "Techmeme",
+     "published": 1796382602,
+     "text": "Reuters : Jensen Huang's grilling from US lawmakers drew sympathy from China, where it is seen as politically motivated punishment for doing business with the country — Nvidia CEO Jensen Huang's grilling from US lawmakers on Thursday drew sympathy from spectators in China who see him as an American technology titan …",
+     "summary_th": "การถูกซักถามของ Jensen Huang ซีอีโอ Nvidia จากสมาชิกรัฐสภาสหรัฐฯ ทำให้เกิดความเห็นอกเห็นใจในจีน ซึ่งมองว่าเป็นการลงโทษทางการเมือง",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "nvidia",
+      "us politics",
+      "china"
+     ],
+     "entities": [
+      "Jensen Huang",
+      "Nvidia",
+      "US",
+      "China"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "d7c31a933606",
+     "title": "Qwen4-35B-A3B",
+     "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "source": "Hacker News",
+     "published": 1796350332,
+     "text": "https://artificialanalysis.ai/models/qwen4-35b-a3b Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 748 # Comments: 167",
+     "summary_th": "Qwen4-35B-A3B",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "ai models",
+      "qwen"
+     ],
+     "entities": [
+      "Qwen4-35B-A3B"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "08c7ae190730",
+     "title": "Filing: NAND maker Kioxia says it plans to buy back up to ~$13.7B of shares to offset possible dilution from its forthcoming American depositary shares listing (Bloomberg)",
+     "link": "https://www.techmeme.com/261204/p7",
+     "source": "Techmeme",
+     "published": 1796382117,
+     "text": "Bloomberg : Filing: NAND maker Kioxia says it plans to buy back up to ~$13.7B of shares to offset possible dilution from its forthcoming American depositary shares listing — Japanese memory chipmaker Kioxia Holdings Corp. said it will buy back up to ¥2.2 trillion ($13.7 billion) …",
+     "summary_th": "Kioxia ผู้ผลิตหน่วยความจำ NAND วางแผนซื้อคืนหุ้นมูลค่าสูงสุดประมาณ 13.7 พันล้านดอลลาร์ เพื่อชดเชยการเจือจางที่อาจเกิดขึ้นจากการจดทะเบียนหุ้น American depositary shares",
+     "importance": 3,
+     "numbers": [
+      "$13.7B",
+      "$13.7 billion"
+     ],
+     "tags": [
+      "kioxia",
+      "memory chips",
+      "stock buyback"
+     ],
+     "entities": [
+      "Kioxia",
+      "Kioxia Holdings Corp."
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "6adc200fb4c4",
+     "title": "I quit big tech to build with AI",
+     "link": "https://drawsolve.com/blog/building-with-ai",
+     "source": "Hacker News",
+     "published": 1796345748,
+     "text": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking. Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains. Happy to answer technical questions on ",
+     "summary_th": "วิศวกรออกแบบผลิตภัณฑ์ลาออกจากบริษัท Big Tech เพื่อมาสร้างเอ็นจินฟิสิกส์วิศวกรรมเดี่ยวด้วยเอเจนต์เขียนโค้ด AI",
+     "importance": 1,
+     "numbers": [
+      "23",
+      "1,000+",
+      "~300k",
+      "75%",
+      "2",
+      "5-month",
+      "89",
+      "15",
+      "~100k"
+     ],
+     "tags": [
+      "ai coding",
+      "big tech",
+      "software engineering"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "40404d7df945",
+     "title": "In an open letter, Bill Gates asks Congress to regulate AI, calling for a law to incentivize hiring humans, an executive branch office for AI policy, and more (Ina Fried/Axios)",
+     "link": "https://www.techmeme.com/261204/p6",
+     "source": "Techmeme",
+     "published": 1796380811,
+     "text": "Ina Fried / Axios : In an open letter, Bill Gates asks Congress to regulate AI, calling for a law to incentivize hiring humans, an executive branch office for AI policy, and more — Bill Gates published an open letter Friday urging the incoming Congress to make AI its highest priority, calling for legislation …",
+     "summary_th": "Bill Gates ส่งจดหมายเปิดผนึกถึงสภาคองเกรสสหรัฐฯ เพื่อขอให้มีการกำกับดูแล AI และออกกฎหมายจ้างงานมนุษย์",
+     "importance": 3,
+     "numbers": [],
+     "tags": [
+      "bill gates",
+      "ai regulation",
+      "congress"
+     ],
+     "entities": [
+      "Bill Gates",
+      "Congress",
+      "Ina Fried",
+      "Axios"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "2545dedd66f6",
+     "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+     "link": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+     "source": "Hacker News",
+     "published": 1796334078,
+     "text": "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ Comments URL: https://news.ycombinator.com/item?id=50752861 Points: 315 # Comments: 226",
+     "summary_th": "macOS 27.3: คำเตือนสิทธิ์การเข้าถึงใหม่",
+     "importance": 1,
+     "numbers": [
+      "27.3"
+     ],
+     "tags": [
+      "macos",
+      "apple",
+      "security"
+     ],
+     "entities": [
+      "macOS"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "6bf395d5a376",
+     "title": "Filing: Elon Musk was the 2026 midterms' top donor at $486M, up from his 2024 total of $288M+, after giving another $41M in the final days before the election (Bloomberg)",
+     "link": "https://www.techmeme.com/261204/p5",
+     "source": "Techmeme",
+     "published": 1796369401,
+     "text": "Bloomberg : Filing: Elon Musk was the 2026 midterms' top donor at $486M, up from his 2024 total of $288M+, after giving another $41M in the final days before the election — Elon Musk's political donations neared half a billion dollars in the 2026 midterm elections after the world's richest person spent …",
+     "summary_th": "Elon Musk กลายเป็นผู้บริจาคสูงสุดในการเลือกตั้งกลางเทอมปี 2026 ด้วยยอดเงิน 486 ล้านดอลลาร์",
+     "importance": 2,
+     "numbers": [
+      "2026",
+      "$486M",
+      "2024",
+      "$288M+",
+      "$41M"
+     ],
+     "tags": [
+      "elon musk",
+      "politics",
+      "donations"
+     ],
+     "entities": [
+      "Elon Musk"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "68bf163bbab6",
+     "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+     "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+     "source": "Hacker News",
+     "published": 1796329854,
+     "text": "Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 Comments URL: https://news.ycombinator.com/item?id=50751970 Points: 343 # Comments: 72",
+     "summary_th": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+     "importance": 1,
+     "numbers": [
+      "748B",
+      "4090"
+     ],
+     "tags": [
+      "deepseek",
+      "ai model",
+      "rtx 4090"
+     ],
+     "entities": [
+      "DeepSeek-v4.1-Flash",
+      "RTX 4090"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "0ff092631abd",
+     "title": "Sources: TeraWulf seeks ~$5B in debt led by Morgan Stanley and will commit ~$1B in equity to fund a 401MW Kentucky data center leased to Anthropic for 20 years (Ryan McMorrow/Financial Times)",
+     "link": "https://www.techmeme.com/261204/p4",
+     "source": "Techmeme",
+     "published": 1796365803,
+     "text": "Ryan McMorrow / Financial Times : Sources: TeraWulf seeks ~$5B in debt led by Morgan Stanley and will commit ~$1B in equity to fund a 401MW Kentucky data center leased to Anthropic for 20 years — TeraWulf's bond offering will cover cost of building Kentucky facility — Anthropic data centre partner TeraWulf is raising …",
+     "summary_th": "TeraWulf ต้องการหาเงินกู้ประมาณ 5 พันล้านดอลลาร์ และจะลงทุนในส่วนทุนประมาณ 1 พันล้านดอลลาร์ เพื่อสร้างศูนย์ข้อมูลขนาด 401MW ในเคนตักกี้สำหรับให้ Anthropic เช่าเป็นเวลา 20 ปี",
+     "importance": 3,
+     "numbers": [
+      "~$5B",
+      "~$1B",
+      "401MW",
+      "20"
+     ],
+     "tags": [
+      "terawulf",
+      "anthropic",
+      "data center",
+      "morgan stanley"
+     ],
+     "entities": [
+      "TeraWulf",
+      "Morgan Stanley",
+      "Anthropic",
+      "Ryan McMorrow"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "7a1fb5cf2686",
+     "title": "Post-quantum key exchange in Tailscale v1.106",
+     "link": "https://tailscale.com/blog/pqc-key-exchange",
+     "source": "Hacker News",
+     "published": 1796322542,
+     "text": "Article URL: https://tailscale.com/blog/pqc-key-exchange Comments URL: https://news.ycombinator.com/item?id=50750276 Points: 446 # Comments: 78",
+     "summary_th": "Tailscale v1.106 เพิ่มการแลกเปลี่ยนคีย์แบบ Post-quantum",
+     "importance": 1,
+     "numbers": [
+      "1.106"
+     ],
+     "tags": [
+      "tailscale",
+      "security",
+      "post-quantum"
+     ],
+     "entities": [
+      "Tailscale"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
     }
    ]
   },
@@ -550,22 +767,6 @@
      "text": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been"
     },
     {
-     "id": "c304995626e0",
-     "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
-     "link": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
-     "source": "Dark Reading",
-     "published": 1796338291,
-     "text": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive."
-    },
-    {
-     "id": "6db9f61fa70e",
-     "title": "CISA Adds Acronis Backup Flaw to KEV Catalog",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYktaeHYzb2swM2RHTTBzVXRSTHFtbUhoa1hZZnZNdXAzRzdLR2NxWDB0ZjRBYXQ3dmRsdkpoY3BWVDdGclY2SHR1QmZzX1I4a005ZEVNZEVmVkF1TENaOFRMeTJ0ZlRwTjlWb2tJaTBoYnIwZE5DTnJDYWhYM0tBVURTUQ?oc=5",
-     "source": "Wisevoter",
-     "published": 1796362818,
-     "text": "CISA Adds Acronis Backup Flaw to KEV Catalog Wisevoter"
-    },
-    {
      "id": "8d874a183ff4",
      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
      "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
@@ -590,20 +791,226 @@
      "text": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the interface used to program and manage it. Thirteen of the 26 affected products have a fixed version"
     },
     {
-     "id": "ef77bd9e0205",
-     "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
-     "link": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
-     "source": "Dark Reading",
-     "published": 1796336851,
-     "text": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers."
-    },
-    {
      "id": "8254bd5b3dd8",
      "title": "CISA Flags Exploited Rejetto HFS and TYPO3 Flaws with Urgent Federal Deadlines + Video",
      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE80QjBVckdhVXpNRGU3anBUZk55MVc3NE9PbUNKX1lNU2tnMTQwVlhuMUV1dFNCeVRwUFZn?oc=5",
      "source": "Howl.Link",
      "published": 1796326987,
      "text": "CISA Flags Exploited Rejetto HFS and TYPO3 Flaws with Urgent Federal Deadlines + Video Howl.Link"
+    },
+    {
+     "id": "05b2285dfdce",
+     "title": "Hackers now exploiting critical Veeam flaws patched in August",
+     "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+     "source": "BleepingComputer",
+     "published": 1796381425,
+     "text": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+     "summary_th": "ช่องโหว่ความปลอดภัยระดับวิกฤตของ Veeam สองรายการที่ได้รับการแพทช์ในเดือนสิงหาคม กำลังถูกแฮกเกอร์โจมตีอย่าง active แล้ว",
+     "importance": 3,
+     "numbers": [],
+     "tags": [
+      "veeam",
+      "vulnerability",
+      "cybersecurity"
+     ],
+     "entities": [
+      "Veeam",
+      "Canadian Centre for Cyber Security"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "7af80f27f51e",
+     "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+     "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+     "source": "SecurityWeek",
+     "published": 1796381484,
+     "text": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .",
+     "summary_th": "ช่องโหว่ CVE-2026-136858 ของ JetBrains TeamCity ถูกนำไปใช้โจมตีแล้วหลังจากการเปิดเผยเพียงหนึ่งวัน",
+     "importance": 3,
+     "numbers": [
+      "CVE-2026-136858"
+     ],
+     "tags": [
+      "jetbrains",
+      "teamcity",
+      "vulnerability"
+     ],
+     "entities": [
+      "JetBrains"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "2ce1bfce29ed",
+     "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+     "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+     "source": "The Hacker News",
+     "published": 1796378199,
+     "text": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
+     "summary_th": "Google Chrome วางแผนเลิกเชื่อถือคีย์ใบรับรอง P-256 ของ CA เริ่มวันที่ 15 มีนาคม 2027",
+     "importance": 2,
+     "numbers": [
+      "2027",
+      "15"
+     ],
+     "tags": [
+      "google chrome",
+      "ssl",
+      "certificate authority"
+     ],
+     "entities": [
+      "Google",
+      "Chrome"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "c304995626e0",
+     "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
+     "link": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
+     "source": "Dark Reading",
+     "published": 1796338291,
+     "text": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
+     "summary_th": "ระบบสาธารณูปโภคน้ำประปาเผชิญกับปัญหาขาดแคลนความเชี่ยวชาญและเงินทุน ท่ามกลางการถกเถียงเรื่องการแก้ไขปัญหา",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "water utilities",
+      "cybersecurity"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "6db9f61fa70e",
+     "title": "CISA Adds Acronis Backup Flaw to KEV Catalog",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYktaeHYzb2swM2RHTTBzVXRSTHFtbUhoa1hZZnZNdXAzRzdLR2NxWDB0ZjRBYXQ3dmRsdkpoY3BWVDdGclY2SHR1QmZzX1I4a005ZEVNZEVmVkF1TENaOFRMeTJ0ZlRwTjlWb2tJaTBoYnIwZE5DTnJDYWhYM0tBVURTUQ?oc=5",
+     "source": "Wisevoter",
+     "published": 1796362818,
+     "text": "CISA Adds Acronis Backup Flaw to KEV Catalog Wisevoter",
+     "summary_th": "CISA เพิ่มช่องโหว่ของ Acronis Backup เข้าสู่แคตตาล็อก KEV แล้ว",
+     "importance": 3,
+     "numbers": [],
+     "tags": [
+      "cisa",
+      "acronis",
+      "kev"
+     ],
+     "entities": [
+      "CISA",
+      "Acronis"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "f1026d54089f",
+     "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+     "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+     "source": "BleepingComputer",
+     "published": 1796377462,
+     "text": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
+     "summary_th": "Meta เผชิญความเสี่ยงที่จะถูกปรับเงินสูงสุด 6% ของรายได้ประจำปีทั่วโลกจากกรณีโฆษณาหลอกลวงบน Facebook และ Instagram",
+     "importance": 3,
+     "numbers": [
+      "6%"
+     ],
+     "tags": [
+      "meta",
+      "eu",
+      "fine",
+      "scam ads"
+     ],
+     "entities": [
+      "Meta",
+      "European Commission",
+      "Facebook",
+      "Instagram"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "6e430d660a7a",
+     "title": "UK Advances Targeted Ransomware Payment Ban",
+     "link": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+     "source": "SecurityWeek",
+     "published": 1796380926,
+     "text": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek .",
+     "summary_th": "สหราชอาณาจักรผลักดันมาตรการแบนการจ่ายเงินค่าไถ่สำหรับหน่วยงานภาครัฐและโครงสร้างพื้นฐานสำคัญ พร้อมกำหนดให้บริษัทขนาดใหญ่ต้องรายงานการโจมตี",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "uk",
+      "ransomware",
+      "ban"
+     ],
+     "entities": [
+      "UK"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "d90d73473f8a",
+     "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+     "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+     "source": "The Hacker News",
+     "published": 1796369218,
+     "text": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix. Zimbra released version 10.1.22 the same day, but the",
+     "summary_th": "ช่องโหว่ใหม่ใน Zimbra ช่วยให้แฮกเกอร์ยังคงเข้าถึงกล่องจดหมายได้แม้เจ้าของจะเปลี่ยนรหัสผ่านแล้วก็ตาม",
+     "importance": 3,
+     "numbers": [
+      "10.1.22"
+     ],
+     "tags": [
+      "zimbra",
+      "vulnerability",
+      "email"
+     ],
+     "entities": [
+      "Zimbra",
+      "Rapid7"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "ef77bd9e0205",
+     "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
+     "link": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
+     "source": "Dark Reading",
+     "published": 1796336851,
+     "text": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.",
+     "summary_th": "การศึกษาใหม่พบอุปกรณ์ผู้บริโภค เช่น เครื่องเกมและสมาร์ทวอทช์ จำนวนนับหมื่นเครื่องเชื่อมต่ออยู่ในเครือข่าย OT และสุขภาพ",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "iot",
+      "ot networks",
+      "healthcare"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "74952758411f",
+     "title": "Mitel MiCollab and MiVB SVI Exploited, No Patch Yet (MISA-2026-0015): Harden Now",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSWRzSFd0bDZOdnNnNlczVHZxdWdtcHM4bW5yVmk3eHMtMGZFYWtNcFlDeTFnaW50SzlHS1plZkd3cFdicGtXNVVYU3pYS3NjblpiWkJqNURWZUJ6ZXU4TVdxcWRvWU93Y1dMWkhaNDhYM2o4YkVKcXZqdWJLQTVSRDdxMzhSVVJNT0xtYWdKSTlla1BRMkdBUl9VYzJnLS11dkk3VFRQUTI?oc=5",
+     "source": "Rescana",
+     "published": 1796330375,
+     "text": "Mitel MiCollab and MiVB SVI Exploited, No Patch Yet (MISA-2026-0015): Harden Now Rescana",
+     "summary_th": "ช่องโหว่ Mitel MiCollab และ MiVB SVI กำลังถูกโจมตีและยังไม่มีแพทช์ให้อัปเดต",
+     "importance": 3,
+     "numbers": [
+      "0015"
+     ],
+     "tags": [
+      "mitel",
+      "vulnerability",
+      "exploit"
+     ],
+     "entities": [
+      "Mitel"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
     }
    ]
   },
@@ -856,38 +1263,6 @@
      "model": "gemini/gemini-flash-lite-latest"
     },
     {
-     "id": "66a22631f353",
-     "title": "Pillsbury is rethinking access to its collective legal knowledge",
-     "link": "https://openai.com/business/customer-stories/pillsbury",
-     "source": "OpenAI",
-     "published": 1796284800,
-     "text": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
-    },
-    {
-     "id": "dbb2285f26a4",
-     "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-     "link": "https://huggingface.co/blog/qwen4",
-     "source": "Hugging Face",
-     "published": 1796342400,
-     "text": ""
-    },
-    {
-     "id": "8b6fa013cae6",
-     "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-     "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-     "source": "TechCrunch",
-     "published": 1796344552,
-     "text": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
-    },
-    {
-     "id": "a9a9d5e638d8",
-     "title": "Silicon Valley, is this your king?",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-     "source": "The Verge",
-     "published": 1796339700,
-     "text": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]"
-    },
-    {
      "id": "291160505e8d",
      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
      "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
@@ -912,22 +1287,6 @@
      "text": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
     },
     {
-     "id": "65c68bfa98c8",
-     "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-     "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-     "source": "TechCrunch",
-     "published": 1796343252,
-     "text": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
-    },
-    {
-     "id": "dd6541651691",
-     "title": "Rumors of the encryption AI apocalypse keep coming",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-     "source": "The Verge",
-     "published": 1796338754,
-     "text": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]"
-    },
-    {
      "id": "037b03b95d75",
      "title": "Stocks Slump on AI Revenue Concerns, Bitcoin Falls: Markets Wrap",
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5",
@@ -944,12 +1303,268 @@
      "text": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
     },
     {
+     "id": "66a22631f353",
+     "title": "Pillsbury is rethinking access to its collective legal knowledge",
+     "link": "https://openai.com/business/customer-stories/pillsbury",
+     "source": "OpenAI",
+     "published": 1796284800,
+     "text": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+     "summary_th": "Oz Benamram ประธานเจ้าหน้าที่ฝ่าย AI ของ Pillsbury อธิบายว่า AI สามารถช่วยทนายความดึงข้อมูลงานในอดีตของบริษัทมาใช้ โดยที่การตัดสินใจทางกฎหมายยังคงเป็นของทนายความ",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "ai legal",
+      "pillsbury"
+     ],
+     "entities": [
+      "Pillsbury",
+      "Oz Benamram"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "dbb2285f26a4",
+     "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+     "link": "https://huggingface.co/blog/qwen4",
+     "source": "Hugging Face",
+     "published": 1796342400,
+     "text": "",
+     "summary_th": "ต้อนรับ Qwen 4 โมเดลปัญญาประดิษฐ์ระดับแนวหน้าสำหรับการประมวลผลบนอุปกรณ์",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "qwen",
+      "on-device ai",
+      "llm"
+     ],
+     "entities": [
+      "Qwen 4"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "8b6fa013cae6",
+     "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+     "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+     "source": "TechCrunch",
+     "published": 1796344552,
+     "text": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+     "summary_th": "วุฒิสมาชิกสหรัฐฯ ทั้งสองพรรคซักถามและท้าทายความน่าเชื่อถือของ Jensen Huang ซีอีโอ Nvidia ในประเด็นเรื่องการลักลอบนำชิปเข้าจีน ความสัมพันธ์กับ Trump และความสัมพันธ์ชู้สาวกับอดีตผู้บริหาร Megaspeed",
+     "importance": 3,
+     "numbers": [],
+     "tags": [
+      "nvidia",
+      "senate",
+      "chips"
+     ],
+     "entities": [
+      "Nvidia",
+      "Jensen Huang",
+      "Senate",
+      "Trump",
+      "Megaspeed",
+      "China"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "a9a9d5e638d8",
+     "title": "Silicon Valley, is this your king?",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+     "source": "The Verge",
+     "published": 1796339700,
+     "text": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
+     "summary_th": "สื่อตั้งคำถามถึง Jensen Huang หลังการเข้าให้การต่อคณะกรรมาธิการการธนาคารของวุฒิสภาสหรัฐฯ จากเดิมที่ถูกมองว่าเป็นอัจฉริยะที่อุตสาหกรรม AI ขาดไม่ได้",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "nvidia",
+      "jensen huang",
+      "senate"
+     ],
+     "entities": [
+      "Jensen Huang",
+      "Nvidia",
+      "Senate Banking"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "7b5ecb529d64",
+     "title": "Wall Street set to open lower after new AI fears spook investors",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ3hFZnlfT0p1OGlfLUpNSkFjVTZTQjZSa0lkZDAyd0M2eFRZUW1aZzlPcWxHN2ZPcERlbGlfdTBlN1pOR2hERERhNmJPcnVGbGdJZUQwb3JNMk5mMkI1anp5QlhXd2lkZXV0QnBFdWNjc3RNbHFyYXkycnNNMVE4SHZZTnk?oc=5",
+     "source": "Financial Times",
+     "published": 1796381550,
+     "text": "Wall Street set to open lower after new AI fears spook investors Financial Times",
+     "summary_th": "ตลาดหุ้นวอลล์สตรีทมีแนวโน้มเปิดตลาดแดนลบหลังความกังวลใหม่เกี่ยวกับ AI ส่งผลกระทบต่อนักลงทุน",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "wall street",
+      "ai fears",
+      "stocks"
+     ],
+     "entities": [
+      "Wall Street",
+      "Financial Times"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "65c68bfa98c8",
+     "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+     "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+     "source": "TechCrunch",
+     "published": 1796343252,
+     "text": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+     "summary_th": "สว. Warren ซึ่งเป็นแกนนำพรรคเดโมแครตในคณะกรรมาธิการการธนาคารระบุว่า Jensen Huang โกหกต่อสภาคองเกรส และจะหารือเพื่อส่งเรื่องให้กระทรวงยุติธรรมดำเนินคดีอาญา",
+     "importance": 3,
+     "numbers": [],
+     "tags": [
+      "nvidia",
+      "congress",
+      "investigation"
+     ],
+     "entities": [
+      "Jensen Huang",
+      "Congress",
+      "Warren",
+      "Senate Banking Committee",
+      "Justice Department"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "dd6541651691",
+     "title": "Rumors of the encryption AI apocalypse keep coming",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+     "source": "The Verge",
+     "published": 1796338754,
+     "text": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
+     "summary_th": "กระแสข่าวลือเรื่องผลกระทบของ AI ต่อการเข้ารหัสทวีความรุนแรงขึ้น โดยซีอีโอ Cloudflare เตือนไม่ให้มองข้าม และกลุ่มบริษัทเทคโนโลยีเรียกร้องให้อัปเดตมาตรฐานการเข้ารหัสโดยเร็ว",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "encryption",
+      "security",
+      "cybersecurity"
+     ],
+     "entities": [
+      "Cloudflare",
+      "Matthew Prince",
+      "Bitcoin",
+      "X"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "5271ffa73f10",
+     "title": "Under fire in Washington, Nvidia's Huang finds sympathy in China",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdlVsLTVmbXJjU2NKYUtWc21MZndoYkxiLWM5MTB6ajIwQzZvWDZrc042bHQ5ZUNMak5hX1VDZFdIR3YzT1pEMlk4S2hKZmp2bko5ekVFUlB6bGNLdDY5WnZoZlFhMF9IVVhoUUJCYlBpM04yNzkwa0tmT3Rhc3RfbDFnaDN1YkpZLUdDUmswRlR2WGdoakRlcDBXamdGd1FFMmhFTVUyNA?oc=5",
+     "source": "Reuters",
+     "published": 1796381197,
+     "text": "Under fire in Washington, Nvidia's Huang finds sympathy in China Reuters",
+     "summary_th": "Jensen Huang ซีอีโอของ Nvidia ได้รับความเห็นอกเห็นใจในประเทศจีน ท่ามกลางกระแสการถูกโจมตีในวอชิงตัน",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "nvidia",
+      "us china",
+      "chips"
+     ],
+     "entities": [
+      "Nvidia",
+      "Huang",
+      "Washington",
+      "China",
+      "Reuters"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
      "id": "7b3f4e64074c",
      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
      "source": "TechCrunch",
      "published": 1796336558,
-     "text": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
+     "text": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+     "summary_th": "Emergent และ Replit กำลังผสานรวม Google Ads เข้ากับแพลตฟอร์มเขียนโค้ด AI เพื่อช่วยให้ผู้ใช้ดึงดูดลูกค้า แม้จะมีความเสี่ยงเรื่องสแปมตามมา",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "vibe-coding",
+      "startups",
+      "google ads"
+     ],
+     "entities": [
+      "Google",
+      "Emergent",
+      "Replit",
+      "Google Ads"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "016489a39aed",
+     "title": "My AI shopping agent failed me on Black Friday",
+     "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+     "source": "The Verge",
+     "published": 1796319772,
+     "text": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves […]",
+     "summary_th": "บริษัทเทคโนโลยีเปิดตัวบอตตัวแทนช็อปปิ้ง AI เพื่อช่วยอ่านอีเมล ท่องเว็บ และสั่งซื้อสินค้าอัตโนมัติในช่วงเทศกาลจับจ่ายหลังได้รับการอนุมัติจากผู้ใช้",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "ai agents",
+      "shopping",
+      "e-commerce"
+     ],
+     "entities": [
+      "Black Friday"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "6cfc2a46940f",
+     "title": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUxwTFc1UjdOb1B1VUM2c2lpT3BRSjFhRHo0RDNyLVFhbml1bnMwc01oNTVQdUhSeGNqUWlXbFdGbnJEZWtrMWNwak02ZUVybUY2UDJqN3Bya2dGN0NETE5mOXc4Rzc4MWIxaVliSzViWHVCQnZ2UmN6eEN2OUFzNUdsbWRwNEw1b1p5SWFyNDd1V3FfS0ZXLWRrZVkzZnZ6VXd5VFVCZDJnWlF4?oc=5",
+     "source": "Bloomberg.com",
+     "published": 1796380057,
+     "text": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff Bloomberg.com",
+     "summary_th": "รายงานเกี่ยวกับการชะลอตัวของรายได้ OpenAI ส่งผลให้เกิดแรงเทขายในหุ้นกลุ่ม AI ทั่วโลก",
+     "importance": 3,
+     "numbers": [],
+     "tags": [
+      "openai",
+      "selloff",
+      "revenue"
+     ],
+     "entities": [
+      "OpenAI",
+      "Bloomberg.com"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "1c806ea541cd",
+     "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+     "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+     "source": "TechCrunch",
+     "published": 1796319394,
+     "text": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+     "summary_th": "Jensen Huang ซีอีโอ Nvidia ให้การว่าคณะกรรมการบริษัทไม่ได้ขอให้เขาลาออก แต่เขาลาออกเองเนื่องจากละเมิดหลักจริยธรรมของบริษัทจากกรณีความสัมพันธ์ชู้สาวกับพนักงานระดับสูง",
+     "importance": 3,
+     "numbers": [],
+     "tags": [
+      "nvidia",
+      "jensen huang",
+      "resignation"
+     ],
+     "entities": [
+      "Jensen Huang",
+      "Nvidia"
+     ],
+     "model": "gemini/gemini-flash-latest"
     }
    ]
   },
@@ -982,68 +1597,12 @@
      "text": "OpenAI just dropped the cost of Dots by $80 a month The Verge"
     },
     {
-     "id": "f15f71e32aec",
-     "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-     "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
-     "source": "Simon Willison",
-     "published": 1796342361,
-     "text": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.0a47 ), so that when that table is included in a relationship Datasette knows which columns to use to summarize it. In this video I used this uvx command to launch Datasette without needing to first install it: uvx --pre datasette sightings.db --create --root The --pre gets me the latest Datasette alpha, --create causes it to create that sightings.db database if it does not yet "
-    },
-    {
-     "id": "06a27c97fa61",
-     "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
-     "link": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
-     "source": "Latent Space",
-     "published": 1796359630,
-     "text": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers."
-    },
-    {
      "id": "fb4e6a1262e0",
      "title": "Agent harnesses need their eBPF",
      "link": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
      "source": "Hacker News",
      "published": 1796270154,
      "text": "Article URL: https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/ Comments URL: https://news.ycombinator.com/item?id=50740535 Points: 285 # Comments: 85"
-    },
-    {
-     "id": "50052802d338",
-     "title": "Nvidia wants its next set of open-weight AI models to keep pace with coding agents that run ...",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxWXVBUmZ5R0QyZGo3aEp3OHhUcDhCalBFdzEyckhxOXh5TFcxLVREREswT0VnOVFOQ0xyeGFOX2VNWEV1NGt4dE1OQ3JRY1kwa1FEbFdGb0Ffd2NIVUE?oc=5",
-     "source": "The New Stack",
-     "published": 1796350452,
-     "text": "Nvidia wants its next set of open-weight AI models to keep pace with coding agents that run ... The New Stack"
-    },
-    {
-     "id": "63a15405048f",
-     "title": "datasette-graphql 3.1a0",
-     "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
-     "source": "Simon Willison",
-     "published": 1796324697,
-     "text": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106 GraphiQL now sends queries to the correct endpoint when Datasette is running with a base_url , including in Datasette Lite . #106 Now requires Datasette 1.0a47 or later. Getting GraphiQL working with Datasette Lite was worthwhile because it means I can now link to live demos of different queries without needing to run a dedicated server. The "
-    },
-    {
-     "id": "df6f05af3d3a",
-     "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
-     "link": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
-     "source": "Latent Space",
-     "published": 1796357767,
-     "text": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s..."
-    },
-    {
-     "id": "8d25dfbebd67",
-     "title": "Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XTUFCX2RKZkdXVVFhQ3NIZUFHZllHQ1NUN3ZkejZNMlkyeGlQaEpjUlNseW1UMy1VZkRBNGk0VXptU1Y2TW1SMVB3MVRNYzRjYmxKZFdadU5BN1dFUGFr?oc=5",
-     "source": "The New Stack",
-     "published": 1796329531,
-     "text": "Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key The New Stack"
-    },
-    {
-     "id": "71435c123958",
-     "title": "Google’s newest app is a collaborative game builder, Pillowfort",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ3ZtVEhXak1lR3JFVGFySGkxOG03a19qMWFBcTRvay1tYWFYQU12NXhuVUJHSnNvSVZNQnJyYlgzQ04yVWZoeC1wNUh3LV9VTzJzQmw0dzhFaUdrM3Rud2FkMjR2M1JWM01yTW9MUDJGV2xvV0VqS2I0bW9GNktQTHBxTC1YaWh4Nk96bDhneTJIQlMtbUtET1U0Mm8?oc=5",
-     "source": "TechCrunch",
-     "published": 1796320800,
-     "text": "Google’s newest app is a collaborative game builder, Pillowfort TechCrunch"
     },
     {
      "id": "6b2086449069",
@@ -1076,6 +1635,273 @@
      "source": "The Verge",
      "published": 1796310000,
      "text": "Why Zocdoc’s CEO opened the door to AI agents The Verge"
+    },
+    {
+     "id": "f15f71e32aec",
+     "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+     "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+     "source": "Simon Willison",
+     "published": 1796342361,
+     "text": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.0a47 ), so that when that table is included in a relationship Datasette knows which columns to use to summarize it. In this video I used this uvx command to launch Datasette without needing to first install it: uvx --pre datasette sightings.db --create --root The --pre gets me the latest Datasette alpha, --create causes it to create that sightings.db database if it does not yet ",
+     "summary_th": "วิดีโอแนะนำการสร้างตารางและการป้อนข้อมูลใน Datasette 1.0a47",
+     "importance": 1,
+     "numbers": [
+      "3",
+      "1.0"
+     ],
+     "tags": [
+      "datasette",
+      "database"
+     ],
+     "entities": [
+      "Datasette"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "06a27c97fa61",
+     "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+     "link": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+     "source": "Latent Space",
+     "published": 1796359630,
+     "text": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
+     "summary_th": "บริษัทเบื้องหลัง Devin ได้รับเงินทุนมากกว่า $6B",
+     "importance": 2,
+     "numbers": [
+      "$78B",
+      "$30B",
+      "$6B"
+     ],
+     "tags": [
+      "ai",
+      "funding"
+     ],
+     "entities": [
+      "Cognition",
+      "Baseten",
+      "Devin"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "48b9ffa4bd84",
+     "title": "AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents",
+     "link": "https://www.infoq.com/news/2026/12/aws-greenlight-agents/",
+     "source": "InfoQ",
+     "published": 1796380380,
+     "text": "AWS has put Greenlight into preview, a service that drafts agent rules from documents and traces, checks them with automated reasoning, and enforces approved policies outside the agent. By Daniel Dominguez",
+     "summary_th": "AWS เปิดตัวบริการ Greenlight ในรูปแบบพรีวิว เพื่อร่างและตรวจสอบนโยบายสำหรับ AI agents",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "aws",
+      "ai agents",
+      "security"
+     ],
+     "entities": [
+      "AWS",
+      "Greenlight"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "89757eafe4cd",
+     "title": "AWS open-sources Strands Stash so Claude Code and Codex can pull context from a single folder",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CaW1jNjBJeDRZTUNDXzZTNkF3NUgtVVJHODVnMmlFbkszSFpCbDNoSjE1ZkZ1Y0x3bmNaeVlVOVFwT3lPa0l6blo5MzI3TTRNeXk0MmhJNjZWYmtIdkE?oc=5",
+     "source": "The New Stack",
+     "published": 1796381433,
+     "text": "AWS open-sources Strands Stash so Claude Code and Codex can pull context from a single folder The New Stack",
+     "summary_th": "AWS เปิดซอร์สโค้ด Strands Stash เพื่อให้ Claude Code และ Codex ดึงบริบทจากโฟลเดอร์เดียวได้",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "aws",
+      "claude code",
+      "codex"
+     ],
+     "entities": [
+      "AWS",
+      "Strands Stash",
+      "Claude Code",
+      "Codex"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "63a15405048f",
+     "title": "datasette-graphql 3.1a0",
+     "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+     "source": "Simon Willison",
+     "published": 1796324697,
+     "text": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106 GraphiQL now sends queries to the correct endpoint when Datasette is running with a base_url , including in Datasette Lite . #106 Now requires Datasette 1.0a47 or later. Getting GraphiQL working with Datasette Lite was worthwhile because it means I can now link to live demos of different queries without needing to run a dedicated server. The ",
+     "summary_th": "เผยแพร่ปลั๊กอิน datasette-graphql 3.1a0 ซึ่งรองรับการทำงานร่วมกับผู้ใช้ที่ผ่านการตรวจสอบสิทธิ์แล้ว",
+     "importance": 1,
+     "numbers": [
+      "3.1",
+      "1.5.1",
+      "4.1.2",
+      "1.0"
+     ],
+     "tags": [
+      "graphql",
+      "datasette"
+     ],
+     "entities": [
+      "Datasette",
+      "GraphiQL"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "df6f05af3d3a",
+     "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+     "link": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+     "source": "Latent Space",
+     "published": 1796357767,
+     "text": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
+     "summary_th": "การพูดคุยเจาะลึกเกี่ยวกับ Grok Bot 1.0 โดย Lauren Tan และ Matt Palmer จาก SpaceXSI",
+     "importance": 1,
+     "numbers": [
+      "1.0"
+     ],
+     "tags": [
+      "ai",
+      "grok"
+     ],
+     "entities": [
+      "Grok Bot",
+      "SpaceXSI",
+      "Cursor",
+      "Matt Palmer",
+      "Lauren Tan"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "29e5126b05b2",
+     "title": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ",
+     "link": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/",
+     "source": "InfoQ",
+     "published": 1796371980,
+     "text": "Microsoft has made Azure HorizonDB, its PostgreSQL-compatible database with disaggregated compute and storage, generally available in 13 regions, a year after its Ignite 2025 preview. The release adds in-database AI functions and hybrid search, while a serverless Fabric HorizonDB enters preview and several operational features remain missing. By Steef-Jan Wiggers",
+     "summary_th": "Microsoft ประกาศให้ Azure HorizonDB พร้อมใช้งานทั่วไปใน 13 ภูมิภาค พร้อมฟังก์ชัน AI และการค้นหาแบบไฮบริดใน PostgreSQL",
+     "importance": 2,
+     "numbers": [
+      "13",
+      "2025"
+     ],
+     "tags": [
+      "microsoft",
+      "azure",
+      "database",
+      "postgresql"
+     ],
+     "entities": [
+      "Microsoft",
+      "Azure HorizonDB",
+      "PostgreSQL",
+      "Fabric HorizonDB"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "0670d51d70a5",
+     "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcERVSkpOUXEtam5zVDlfNXRxbE9CUzFCSUdmTVRQQ2NPZk1RWkJvVzhsQlU5R1JTcTVJZW5odEtnaDlVei16bFM0RjhzNkFJTnZlWk1GWVBuUzlWTjg1VGVVQkVEUWRWTy1qcE9mMnl1Z1dLR3JWM245N1VsZzVtb1kxNjhRZTllTzBHMzR5Szl1VkdWOEZPMmlCMGN3cGo4bV9iSUdWZWc4b1ZSOTd1aDFxalJkZw?oc=5",
+     "source": "TechCrunch",
+     "published": 1796374243,
+     "text": "A former textile factory in Lithuania aims to become Europe’s largest tech campus TechCrunch",
+     "summary_th": "อดีตโรงงานสิ่งทอในลิทัวเนียตั้งเป้าเป็นวิทยาเขตเทคโนโลยีที่ใหญ่ที่สุดในยุโรป",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "tech campus",
+      "lithuania"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "50052802d338",
+     "title": "Nvidia wants its next set of open-weight AI models to keep pace with coding agents that run ...",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxWXVBUmZ5R0QyZGo3aEp3OHhUcDhCalBFdzEyckhxOXh5TFcxLVREREswT0VnOVFOQ0xyeGFOX2VNWEV1NGt4dE1OQ3JRY1kwa1FEbFdGb0Ffd2NIVUE?oc=5",
+     "source": "The New Stack",
+     "published": 1796350452,
+     "text": "Nvidia wants its next set of open-weight AI models to keep pace with coding agents that run ... The New Stack",
+     "summary_th": "Nvidia ต้องการให้โมเดล AI แบบเปิดรุ่นถัดไปตามทัน AI agents สำหรับเขียนโค้ด",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "nvidia",
+      "ai models",
+      "coding agents"
+     ],
+     "entities": [
+      "Nvidia"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "8d25dfbebd67",
+     "title": "Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XTUFCX2RKZkdXVVFhQ3NIZUFHZllHQ1NUN3ZkejZNMlkyeGlQaEpjUlNseW1UMy1VZkRBNGk0VXptU1Y2TW1SMVB3MVRNYzRjYmxKZFdadU5BN1dFUGFr?oc=5",
+     "source": "The New Stack",
+     "published": 1796329531,
+     "text": "Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key The New Stack",
+     "summary_th": "Vercel อนุญาตให้ Claude Code และ Codex เรียกใช้งานโมเดลรูปภาพ การดึงข้อมูล และการให้คะแนนได้โดยไม่ต้องใช้ API key",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "vercel",
+      "claude code",
+      "codex"
+     ],
+     "entities": [
+      "Vercel",
+      "Claude Code",
+      "Codex"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "9223fd57c431",
+     "title": "Devframe: a Framework-Neutral Foundation for Pluggable DevTools",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16TzV1NWtIWExWZ09sMGUzZnFtUEhGVVBZSFFQejVoWnM5NFlUb05NWDkybDQxQ0lGVEs3cExuLWNwd2VwRUM0N2xkOG1kdjN1SEVwZEw4Nm9IWmdWR3pBd1lIcXM?oc=5",
+     "source": "infoq.com",
+     "published": 1796323510,
+     "text": "Devframe: a Framework-Neutral Foundation for Pluggable DevTools infoq.com",
+     "summary_th": "Devframe เปิดตัวเป็นรากฐานที่เป็นกลางทางเฟรมเวิร์กสำหรับเครื่องมือพัฒนาแบบปลั๊กอินได้",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "devframe",
+      "devtools"
+     ],
+     "entities": [
+      "Devframe"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "71435c123958",
+     "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ3ZtVEhXak1lR3JFVGFySGkxOG03a19qMWFBcTRvay1tYWFYQU12NXhuVUJHSnNvSVZNQnJyYlgzQ04yVWZoeC1wNUh3LV9VTzJzQmw0dzhFaUdrM3Rud2FkMjR2M1JWM01yTW9MUDJGV2xvV0VqS2I0bW9GNktQTHBxTC1YaWh4Nk96bDhneTJIQlMtbUtET1U0Mm8?oc=5",
+     "source": "TechCrunch",
+     "published": 1796320800,
+     "text": "Google’s newest app is a collaborative game builder, Pillowfort TechCrunch",
+     "summary_th": "Google เปิดตัวแอปสร้างเกมแบบร่วมมือกันตัวใหม่ชื่อ Pillowfort",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "google",
+      "gaming",
+      "app"
+     ],
+     "entities": [
+      "Google",
+      "Pillowfort"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
     }
    ]
   },
@@ -1089,7 +1915,18 @@
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HcW1GREtZaERzd0RQYUJZdktWU1d3S3kyS2p2c0pHTjIzM1BPb2EyTDdTLVd1RlNieERuN0YtX2QzMGktd1NlZFVqZHBrTnBsdllEWk1rWHlNT2x2M0pVd0MzcjZMVDBTd1ZZaVVSVldDem9YUnc?oc=5",
      "source": "Facilitiesnet",
      "published": 1796277767,
-     "text": "Leaning Into HVAC Facilitiesnet"
+     "text": "Leaning Into HVAC Facilitiesnet",
+     "summary_th": "การให้ความสำคัญกับระบบ HVAC จากรายงานของ Facilitiesnet",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "hvac",
+      "facilities management"
+     ],
+     "entities": [
+      "Facilitiesnet"
+     ],
+     "model": "gemini/gemini-flash-latest"
     },
     {
      "id": "e4a19c2f294c",
@@ -1097,7 +1934,18 @@
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUl9oOEtzUnRpMFVSNWRqaF9aMnc2c2w0ckJVTVRiT1FoOEtYcDFldXpmWEhGREFJX3dyUExaWm5LVW5CYXY1ejFGYTFGNmJmQUlrTnFpX1VZcFJ5OTh0MzZTU0V5aGRKbGlrZlROZ2FZVmtPaDE3V29Td05wRTlsMUZJMUJZZjFhWFVCOWFVSGk1d045a1RHX3lxZ3IzLTFZS21fRWpjdThyTnIza1hQNnl3?oc=5",
      "source": "Facilitiesnet",
      "published": 1796277767,
-     "text": "Making Room for Women in Facilities Management Facilitiesnet"
+     "text": "Making Room for Women in Facilities Management Facilitiesnet",
+     "summary_th": "การเปิดพื้นที่ให้ผู้หญิงเข้ามามีบทบาทในงานด้านการบริหารจัดการสิ่งอำนวยความสะดวก",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "facilities management",
+      "workforce"
+     ],
+     "entities": [
+      "Facilitiesnet"
+     ],
+     "model": "gemini/gemini-flash-latest"
     }
    ]
   },
@@ -1170,28 +2018,12 @@
      "text": "AI cyberattacks stir business leaders on who should shoulder the costs Reuters"
     },
     {
-     "id": "ef892f542983",
-     "title": "Stocks drop as AI jitters return, bitcoin extends fall on encryption fear",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
-     "source": "Reuters",
-     "published": 1796364038,
-     "text": "Stocks drop as AI jitters return, bitcoin extends fall on encryption fear Reuters"
-    },
-    {
      "id": "5a4c54d6889d",
      "title": "Morning Bid: From AI jitters to crypto nerves",
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWFN6SlRlZ2xnd2ZNMWtTdUFMVzIweWI5Rk9yakdpMXhpZ1ptNlRaME9NZXVQWF9qbk5KWlEtcWpqLWZ6QkxGZmVwNWQzQ2RQdFNwX1BUVUEwX1pNb1dkbmlYZVY2LUl4ZU82LXZDaE9uQ2VGSi1yQXdEZnFfQ0RLcXpZYw?oc=5",
      "source": "Reuters",
      "published": 1796363797,
      "text": "Morning Bid: From AI jitters to crypto nerves Reuters"
-    },
-    {
-     "id": "5b14dd2f424e",
-     "title": "Fear AI could break encryption sends investors chasing quantum-safe assets",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5",
-     "source": "Reuters",
-     "published": 1796361745,
-     "text": "Fear AI could break encryption sends investors chasing quantum-safe assets Reuters"
     },
     {
      "id": "db388e8161cf",
@@ -1232,6 +2064,163 @@
      "source": "Reuters",
      "published": 1796353515,
      "text": "US administration officials met with signers of AI accord on Thursday Reuters"
+    },
+    {
+     "id": "41a984754d0f",
+     "title": "PODCAST: Senators rebuke Huang, AI encryption warning and Catholic Church criticism",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdDVUQ29OYnNFSzhCV2VXaVlVbjNaUm00N05WaUhmZmFVNnRJR2hYVXR3TDZJVDV4VGpiWmlyQ195MHRQQXZ3bTdsejZEc1hSMTY2TXktQjhqLTNTbWNTNGR2a0xQTDZDZXp5dFRnbEpJLTFOOENzaFRVb2lWZU00LU5EbkJoMlBLUmFZUm9wZVUwYXdFa0FYR25lZVhKWmN6ZlRuU1NFT010RWlQd3hNVlk4MGw?oc=5",
+     "source": "Reuters",
+     "published": 1796382540,
+     "text": "PODCAST: Senators rebuke Huang, AI encryption warning and Catholic Church criticism Reuters",
+     "summary_th": "วุฒิสมาชิกตำหนิ Huang พร้อมคำเตือนเรื่องการเข้ารหัสของ AI และเสียงวิจารณ์คริสตจักรคาทอลิก",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "ai",
+      "encryption",
+      "senators"
+     ],
+     "entities": [
+      "Huang",
+      "Catholic Church"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "167a0aaa27be",
+     "title": "Wall St futures retreat as OpenAI report rekindles AI concerns",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw?oc=5",
+     "source": "Reuters",
+     "published": 1796380675,
+     "text": "Wall St futures retreat as OpenAI report rekindles AI concerns Reuters",
+     "summary_th": "ฟิวเจอร์สวอลล์สตรีทปรับตัวลดลงจากรายงานของ OpenAI ที่จุดชนวนความกังวลเรื่อง AI อีกครั้ง",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "wall street",
+      "openai",
+      "stocks"
+     ],
+     "entities": [
+      "OpenAI"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "103daff3313d",
+     "title": "EXCLUSIVE: Chinese AI firms halt IPO plans after Shanghai party chief's downfall, sources say",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdFh6MVpqTWs3T19nWS1tUjV3TzQxdWN6WDJCTExWWG5UUzkxdDdVR2dZV2Z3NzZfZ082SnRmUXJ0ZndXNHRVXzRYdkNUZExZODhWdFd4dGl1WUZ1VnhmT3h3RXNBYVVGSDNaLTVYMEtlanVXaVB4YmUzaGFzTFBacUY1d3dVeGhsVGd6andfZS1IdTJRTVRjd1VnRTVVem9kWWtodzVTV2NIODIyOHVTV1J5NFhfMzNfckg3NVdORVJZUTd0TWZN?oc=5",
+     "source": "Reuters",
+     "published": 1796378930,
+     "text": "EXCLUSIVE: Chinese AI firms halt IPO plans after Shanghai party chief's downfall, sources say Reuters",
+     "summary_th": "บริษัท AI ของจีนระงับแผนการเสนอขายหุ้น IPO หลังการหลุดจากตำแหน่งของหัวหน้าพรรคเซี่ยงไฮ้",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "ipo",
+      "chinese ai",
+      "shanghai"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "723fe43444fd",
+     "title": "Dollar set for sixth weekly gain as AI jitters, Fed outlook drive demand",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMl91X3NXYy1fdUJPQllpcmVoOEJQUjJad2paX1ktMDNNSDFGeGVhcmxPTjJGSVFqb1Z6OEY3bkJRS3p5UlZJWG11V0lvdEdxX2NjOUNxYmFtNmdSN3ZLRFZrR1VhbS1LbHZYU2dEUFVHNVFuWG5QbXp3QVQ3RXR6dE9qcWFLR2pISzZ3RFBjRlJIUGVKazZ1WkRWNWEwQS14VmE4SkZENA?oc=5",
+     "source": "Reuters",
+     "published": 1796377323,
+     "text": "Dollar set for sixth weekly gain as AI jitters, Fed outlook drive demand Reuters",
+     "summary_th": "ค่าเงินดอลลาร์เตรียมทำสกำไรรายสัปดาห์ติดต่อกันเป็นครั้งที่หก จากความกังวลเรื่อง AI และแนวโน้ม Fed",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "dollar",
+      "fed",
+      "ai"
+     ],
+     "entities": [
+      "Fed"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "ef892f542983",
+     "title": "Stocks drop as AI jitters return, bitcoin extends fall on encryption fear",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
+     "source": "Reuters",
+     "published": 1796377113,
+     "text": "Stocks drop as AI jitters return, bitcoin extends fall on encryption fear Reuters",
+     "summary_th": "หุ้นร่วงลงเนื่องจากความกังวลเรื่อง AI กลับมาอีกครั้ง ขณะที่บิตคอยน์ปรับตัวลดลงจากความกลัวเรื่องการเข้ารหัส",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "stocks",
+      "bitcoin",
+      "encryption",
+      "ai"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "cac92bd7897b",
+     "title": "Why rumors of AI breakthroughs have bitcoin spooked",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NWEt0SmZvNXNNZTRVdE9QQ2ZJUnlldm4tbEZTdUJxOUxnX0pkOVRGd05Mekdham9UNjdYVTdISUR0ZjRQcGhwUDlBbHY3ZkhRa1FHaTcxQ2pDYVVqOERfTDNVeWtWdEE?oc=5",
+     "source": "Reuters",
+     "published": 1796376213,
+     "text": "Why rumors of AI breakthroughs have bitcoin spooked Reuters",
+     "summary_th": "รายงานข่าวเกี่ยวกับสาเหตุที่ข่าวลือเรื่องความก้าวหน้าของ AI ทำให้บิตคอยน์เกิดความกังวล",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "bitcoin",
+      "ai"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "5b14dd2f424e",
+     "title": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5",
+     "source": "Reuters",
+     "published": 1796375314,
+     "text": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets Reuters",
+     "summary_th": "บิตคอยน์ปรับตัวลดลงเข้าใกล้ระดับ $50,000 จากภัยคุกคามของ AI ต่อการเข้ารหัส",
+     "importance": 2,
+     "numbers": [
+      "$50,000"
+     ],
+     "tags": [
+      "bitcoin",
+      "encryption",
+      "ai",
+      "quantum-safe"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "fb0056a12a5b",
+     "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMUI3WHFYX0pvTFJkaC1pcmkwSF9Kd25LX09DdVdlb2tCMG5abjhKYnFHbUJaS3pRSnJoejVxUi0xM3lMU3c0VzFmbW5tZnlhQVpyMFFDVllVdFlfUUxoM25ycnVUWU11djRoWVJXWjRLNTVQOHpfOEcyVnZvcC1MNjE4bGtUZXZ1cm9pdnZ3WkxzOW43TlpQSjFwNk1iY19PWjdZWTUxWlp4WVh0TV8tLVdJbGpSWXZJTDMwYm5lZ0dUdENqNFpEVg?oc=5",
+     "source": "Reuters",
+     "published": 1796373219,
+     "text": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing Reuters",
+     "summary_th": "มาตรการควบคุมชิปใหม่ของสหรัฐฯ ทำให้ธนาคารเพิ่มความเข้มงวดในการตรวจสอบการจัด финансирование ศูนย์ข้อมูล AI ในเอเชีย",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "us chips",
+      "banking",
+      "ai data centre",
+      "asia"
+     ],
+     "entities": [
+      "US"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
     }
    ]
   }
