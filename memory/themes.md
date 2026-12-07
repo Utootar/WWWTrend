@@ -17,7 +17,7 @@ Claude เขียนไฟล์นี้จากข่าวที่เก�
 
 ## ธีมที่กำลังเดิน
 
-## ไฟฟ้าจาก AI: ไฟฟ้า นิวเคลียร์ ระบบไฟ (เริ่มเจอ 2026-10-06 · ล่าสุด 2026-12-06)
+## ไฟฟ้าจาก AI: ไฟฟ้า นิวเคลียร์ ระบบไฟ (เริ่มเจอ 2026-10-06 · ล่าสุด 2026-12-07)
 ทำไม: data center และ AI ใช้ไฟมากขึ้น ผู้ผลิตและผู้รับเหมาระบบไฟได้งาน
 หลักฐานจากข่าว: นิวเคลียร์พุ่ง · MYR/Powell/Comfort Systems พุ่ง · GE Vernova ราคาวิ่ง · X-energy (ดู analysis/2026-10/2026-10-07-2day.md)
 | หุ้น | ตลาด | เกี่ยวยังไง | ที่มา |
@@ -55,8 +55,9 @@ MYR ชื่อย่อจริงคือ MYRG แก้ใน theme_stocks
 อัปเดต 2026-11-17 (2day): ปิด 16 พ.ย. GEV -4.97% FIX -5.24% CEG -2.14% VST -4.02% BE -7.72% POWL +5.72% ลงตามตลาด (S&P -1.94%) ไม่มีหลักฐานข่าวใหม่ของธีม
 อัปเดต 2026-11-22 (weekly): ทั้งสัปดาห์ BE -25.8% CEG -15.3% CAT -15.0% VST -13.4% GEV -12.9% MYRG -9.3% FIX -6.3% GPSC -2.4% GULF -2.0% NEE -2.0% POWL +3.8% ข่าวธีมดีขึ้นแต่ราคาร่วงตามหุ้น AI: [วุฒิสภาผ่าน BAAJA](https://www.cnbc.com/2026/11/20/baaja-bill-senate-passes-permitting-reform.html) · [IEA ไฟ data center อาจเท่าตัวใน 2030](https://www.cnbc.com/2026/11/19/data-center-electricity-demand-iea.html) · [ค่าก่อสร้าง data center +13%](https://www.cnbc.com/2026/11/20/data-center-construction-costs-soar-13-percent-in-2026.html) · [ทรัมป์ขู่ภาษี data center นอกประเทศ](https://www.cnbc.com/2026/11/20/trump-data-centers-ai-companies-tax.html) (ดีต่อการสร้างในสหรัฐ ลบต่อไทย) · [Google ดีลความร้อนใต้พิภพ](https://oilprice.com/Alternative-Energy/Geothermal-Energy/Google-Signs-Landmark-Superhot-Geothermal-Deal.html) ความเสี่ยงใหม่: [ทองแดงร่วง](https://www.marketwatch.com/story/coppers-plunge-could-make-the-ai-data-center-buildout-more-painful-7057f41c) น่าศึกษาก่อน: GEV (analysis/2026-11/2026-11-22-weekly.md)
 อัปเดต 2026-12-06 (weekly): BE +32.2% GEV +6.8% POWL +6.5% GPSC +5.5% VST +5.2% FIX +4.8% CAT +4.4% GULF +4.3% CEG +4.2% NEE +2.9% · หลักฐานใหม่: [ทรัมป์ลงนามกฎหมาย BAAJA เร่งอนุมัติโครงการพลังงาน](https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html) · [รัฐจะเลิกขวางพลังงานหมุนเวียน](https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html) · [บริษัทน้ำมันยุโรปจะขายไฟให้ Big Tech](https://oilprice.com/Energy/Energy-General/Big-Oil-Turns-Electricity-Supplier-to-Big-Tech.html) · ความเสี่ยง: [Microsoft ถูกฟ้องเรื่องเสียง data center](https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/) BE วิ่งนำข่าวมาก
+อัปเดต 2026-12-07 (2day): ปิด 4 ธ.ค. POWL -7.80% GEV -6.68% CEG -5.86% FIX -5.40% BE -5.14% VST -3.49% CAT -1.62% ลงตามหุ้น AI หลัง [Nvidia เลื่อน 10-Q](https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html) ไม่มีข่าวบริษัทในธีม · GULF +0.42% GPSC +0.40% NEE 0%
 
-## LNG/ก๊าซนอกอ่าวเปอร์เซีย (เริ่มเจอ 2026-10-07 · ล่าสุด 2026-12-06)
+## LNG/ก๊าซนอกอ่าวเปอร์เซีย (เริ่มเจอ 2026-10-07 · ล่าสุด 2026-12-07)
 ทำไม: ฮอร์มุซไม่ปลอดภัย Qatar ขยายเหตุสุดวิสัย ผู้ส่งออก LNG/ก๊าซนอกอ่าวได้ออเดอร์
 หลักฐานจากข่าว: [5 หุ้นก๊าซได้จากฮอร์มุซ (Cheniere)](https://oilprice.com/Energy/Natural-Gas/5-Natural-Gas-Stocks-Profiting-From-the-Strait-of-Hormuz-Standoff.html) · [Kinder Morgan ส่งก๊าซไปเม็กซิโกได้อีก](https://oilprice.com/Latest-Energy-News/World-News/Kinder-Morgan-Restores-US-Mexico-Gas-Flows-After-Pipeline-Outage.html) · [Alaska LNG กลับมา](https://oilprice.com/Energy/Natural-Gas/Who-Is-Going-to-Pay-for-Alaska-LNG.html)
 | หุ้น | ตลาด | เกี่ยวยังไง | ที่มา |
@@ -80,13 +81,14 @@ MYR ชื่อย่อจริงคือ MYRG แก้ใน theme_stocks
 อัปเดต 2026-11-29 (weekly): ข่าวน้อย [ส่งออกพลังงานสหรัฐสถิติ](https://oilprice.com/Energy/Energy-General/US-Energy-Exports-Hit-Records-as-Global-Competition-Intensifies.html) · KMI +5.6% LNG +3.5% PTTEP +0.3% PTT +0.5%
 อัปเดต 2026-11-03: Brent -15.5% ใน 2 วันจากความหวังเจรจาอิหร่าน LNG -2.3% PTTEP -3.4% [CNBC](https://www.cnbc.com/2026/11/02/oil-prices-fall-as-iran-us-pursue-diplomacy.html)
 อัปเดต 2026-12-06 (weekly): LNG +6.4% KMI +3.6% PTT +1.6% PTTEP -1.4% Brent +0.9% · [LNG กาตาร์ฟื้นไม่ทันหน้าหนาว](https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html) · [ฮอร์มุซทำกาตาร์เสียหลายพันล้านดอลลาร์](https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html)
+อัปเดต 2026-12-07 (2day): ปิด 4 ธ.ค. LNG +0.34% KMI +0.36% PTTEP -0.70% PTT -0.26% · Goldman ลดคาดการณ์น้ำมันหลังข้อตกลงเปิดฮอร์มุซ แต่ Qatar เสียหายหลายพันล้าน [CNBC](https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html) · ยุโรปก๊าซสำรองต่ำสุดตั้งแต่ 2013 [OilPrice](https://oilprice.com/Energy/Energy-General/Europe-Faces-Its-Toughest-Winter-Energy-Test-Since-2022.html)
 
 อัปเดต 2026-11-05: Brent 93.96 (-9.3%) แต่หลักฐานฝั่งก๊าซยังแรง [แอฟริกา LNG +175%](https://oilprice.com/Energy/Natural-Gas/Africas-LNG-Exports-Set-to-Soar-175-as-Buyers-Flee-Hormuz.html) · [กาตาร์ซื้อ LNG สหรัฐมากสุด](https://oilprice.com/Energy/Natural-Gas/Qatar-Becomes-Largest-Buyer-of-US-LNG-Amid-Hormuz-Crisis.html) LNG -0.16% KMI +0.49% PTTEP -1.96% PTT -1.23%
 อัปเดต 2026-11-08 (weekly): กลับทิศแรง LNG -15.9% PTTEP -13.6% KMI -11.5% PTT -8.9% Brent -13.3% (113.43→98.32) ตามความหวังสันติภาพหลังเลือกตั้ง [CNBC](https://www.cnbc.com/2026/11/04/oil-price-iran-war-us-election-strait-hormuz.html) · [แก๊สยุโรปลง](https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Drop-on-Iran-Deal-Hopes-after-US-Midterms.html) พื้นฐานก๊าซยังตึง · 7 พ.ย. [สหรัฐโจมตีอิหร่านเล็กน้อย](https://www.cnbc.com/2026/11/07/trump-us-minor-strikes-iran-qeshm-island.html) ถ้าข่าวสงบอีก 2 สัปดาห์ พิจารณาย้ายลงธีมจบ
 อัปเดต 2026-11-15 (weekly): LNG +11.1% KMI +6.5% PTTEP +1.4% PTT -0.7% หลักฐาน: [LNG หน้าหนาวไม่แน่นอนสูง](https://oilprice.com/Energy/Energy-General/Global-LNG-Markets-Face-a-Winter-of-Extreme-Uncertainty.html) ข่าวบริษัทเงียบ ราคาตามน้ำมัน/อากาศ
 อัปเดต 2026-11-22 (weekly): LNG -4.5% KMI -4.9% PTT -1.6% PTTEP -0.3% ลงน้อยกว่าตลาดมาก หลักฐาน: [ยุโรปดึงก๊าซไปแล้ว 11%](https://oilprice.com/Latest-Energy-News/World-News/Europe-Has-Already-Drained-11-of-Its-Summer-Gas-Injections.html) · [ขั้วโลกเหนือแปรปรวนเร็ว คลังก๊าซเสี่ยง](https://www.cnbc.com/2026/11/21/polar-vortex-europe-gas-prices.html) · [นอร์เวย์ขายก๊าซ +20%](https://oilprice.com/Latest-Energy-News/World-News/Norways-Gas-Sales-Surge-Nearly-20-as-Europe-Braces-for-Winter.html) แต่ Brent ลงสัปดาห์ที่ 3 ทั้งที่เรือถูกโจมตีทุกวัน [OilPrice](https://oilprice.com/Energy/Crude-Oil/Tankers-Are-Being-Hit-Daily-So-Why-Is-Oil-Falling.html)
 
-## ชิปหน่วยความจำ (เริ่มเจอ 2026-10-08 · ล่าสุด 2026-12-06)
+## ชิปหน่วยความจำ (เริ่มเจอ 2026-10-08 · ล่าสุด 2026-12-07)
 ทำไม: AI ดูดหน่วยความจำ RAM ขาดและแพง ผู้ผลิตกำไรสถิติ
 หลักฐานจากข่าว: [Samsung กำไรสถิติ](https://www.cnbc.com/2026/10/08/samsung-q3-earnings.html) · [Intel/AMD กลับไป DDR4 เพราะ RAM แพง](https://www.theverge.com/games/1009140/ram-shortage-intel-amd-ddr4-comeback) · [Micron ร่วงจากข่าว OpenAI](https://www.marketwatch.com/story/micron-nvidia-and-ai-chip-stocks-fall-as-report-on-openais-revenue-causes-undue-concern-2a2bcf53) · 2026-11-29: ชิปจีนขึ้นวันเดียวสูงสุดเป็นประวัติการณ์ MU +7.6% [CNBC](https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html)
 | หุ้น | ตลาด | เกี่ยวยังไง | ที่มา |
@@ -116,6 +118,7 @@ MYR ชื่อย่อจริงคือ MYRG แก้ใน theme_stocks
 อัปเดต 2026-11-22 (weekly): MU -23.6% Samsung -11.1% SK Hynix -8.5% SMH -17.8% นักวิเคราะห์เตือน [ราคาที่ดูถูกคือสัญญาณอันตราย](https://www.marketwatch.com/story/micron-and-sandisk-stocks-might-look-like-bargains-but-analysts-say-thats-actually-a-red-flag-da1f1f5d) · ญี่ปุ่นส่งออกชิปแรง +20.5% [CNBC](https://www.cnbc.com/2026/11/18/japan-exports-october-imports-chips.html) · ราคา SNDK ในไฟล์ผิดปกติ (776 → 94 ใน 1 วัน) ยังไม่ใช้ ยังไม่มีข่าวราคา RAM ลดจริง
 อัปเดต 2026-11-25 (2day): หลักฐานเป็นลบ BNP เตือนผลิตเกิน [MarketWatch](https://www.marketwatch.com/story/microns-stock-falls-as-an-analyst-warns-about-a-future-supply-glut) · 24 พ.ย. MU -11.1% SNDK -18.2% Samsung -3.1% SK Hynix -2.5% (ความเห็นนักวิเคราะห์เดียว ยังไม่ใช่ตัวเลขอุปทาน)
 อัปเดต 2026-12-06 (weekly): SNDK +20.0% SK Hynix +12.9% MU +12.4% Samsung +5.4% ขณะ SMH +0.2% · [Kioxia ซื้อหุ้นคืน ~$13.7B](https://www.techmeme.com/261204/p7) · รองบ Micron 17 ธ.ค.
+อัปเดต 2026-12-07 (2day): ปิด 4 ธ.ค. MU -4.47% SK Hynix -0.88% Samsung -0.26% SNDK +1.33% SMH -6.05% ลงตาม Nvidia · Micron CEO บอก NAND มือถือแทบหมด เพราะโยกไป SSD data center [Techmeme](https://www.techmeme.com/261206/p16)
 
 ## โรงกลั่น/ดีเซลขาด (เริ่มเจอ 2026-10-14 · ล่าสุด 2026-12-06)
 ทำไม: ดีเซลตึงถึง 2027 ส่วนต่างราคาดีเซลกับน้ำมันดิบกว้าง รัฐเร่งกำลังกลั่น
@@ -142,7 +145,7 @@ MYR ชื่อย่อจริงคือ MYRG แก้ใน theme_stocks
 อัปเดต 2026-11-15 (weekly): กลับทิศ MPC +11.2% VLO +9.6% TOP +9.0% DK +7.1% CVX +3.4% XOM +2.8% ขณะ Brent -2.5% หลักฐาน: [น้ำมันดิบล้นแต่ดีเซลไม่ถูก](https://www.marketwatch.com/story/global-oil-supplies-are-suddenly-flowing-why-a-crude-glut-wont-mean-cheaper-diesel-a5fa80c8) · [รัสเซียผลิตฟื้นหลังดีลดีเซล](https://www.cnbc.com/2026/11/13/russia-oil-exports-iea-diesel-deal.html)
 อัปเดต 2026-12-06 (weekly): หุ้นเริ่มตามข่าว VLO +8.2% DK +5.5% MPC +4.6% TOP +4.5% XOM +1.3% CVX -0.1% · [สายการบินขายเครื่องบินตัวเองสู้ค่าน้ำมัน](https://oilprice.com/Energy/Energy-General/Airlines-Sell-Their-Own-Jets-to-Survive-the-Fuel-Shock.html)
 
-## ความปลอดภัยไซเบอร์ยุค AI agent + ความทนทานของระบบ + เปลี่ยนระบบเข้ารหัส (เริ่มเจอ 2026-10-12 · ล่าสุด 2026-12-06)
+## ความปลอดภัยไซเบอร์ยุค AI agent + ความทนทานของระบบ + เปลี่ยนระบบเข้ารหัส (เริ่มเจอ 2026-10-12 · ล่าสุด 2026-12-07)
 ทำไม: AI หาช่องโหว่ได้เร็ว agent ถูกใช้เจาะระบบ องค์กรต้องจ่ายเพิ่มเพื่ออุด
 หลักฐานจากข่าว: [BofA จ้าง 1,000 คนแก้ช่องโหว่ที่ Mythos เจอ](https://www.cnbc.com/2026/10/14/anthropic-mythos-bank-of-america-hiring-cost.html) · [IonQ ซื้อ Elisity $1.3B](https://www.cnbc.com/2026/10/12/ionq-elisity-acquisition-cybersecurity.html) · [โมเดล OpenAI เจาะกระเป๋าคริปโต](https://arstechnica.com/security/2026/10/openai-models-hacked-a-crypto-wallet-and-breached-more-websites/) · [AI agent นอกลู่ในอินเดีย](https://techcrunch.com/2026/10/16/india-becomes-the-latest-country-to-report-rogue-ai-agent-activity/)
 | หุ้น | ตลาด | เกี่ยวยังไง | ที่มา |
@@ -169,6 +172,7 @@ MYR ชื่อย่อจริงคือ MYRG แก้ใน theme_stocks
 อัปเดต 2026-11-25 (2day): CRWD ประกาศซื้อ ZS $44bn [CNBC](https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-aquisition-ai-cyberattacks.html) · Azure APIM ถูกใช้ขโมย credential [BleepingComputer](https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/) · ราคา 24 พ.ย. CRWD +0.95% PANW -1.07% ตลาดรวมลง
 อัปเดต 2026-11-27 (2day): 1Password ข้อมูลลูกค้ารั่วจากบัญชี GitHub พนักงาน [BleepingComputer](https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/) · PAN-OS ถูกโจมตีผ่าน Fragnesia · ราคา 25 พ.ย. PANW +0.89% CRWD -0.74% BE8 -5.74%
 อัปเดต 2026-12-06 (weekly): PANW +27.2% CRWD +23.1% BE8 +1.7% ตัวเร่งใหม่คือเรื่องการเข้ารหัส: [OpenAI/Anthropic ยืนยันจุดอ่อนในการเข้ารหัส ไม่ใช่ภัยทันที](https://www.anthropic.com/news/joint-statement-cryptography) · [NSA ให้เปลี่ยนเป็น post-quantum ทันที](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) · [หุ้นไซเบอร์พุ่ง](https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html) · [DoorDash ถูกเจาะด้วยเครื่องมือ AI อัตโนมัติ](https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach) · เพิ่ม FTNT (ไฟร์วอลล์ต้องอัปเกรด ความรู้ทั่วไป) · ราคาวิ่งนำข่าวไปมาก ยังไม่มีบริษัทประกาศงบเปลี่ยนระบบ
+อัปเดต 2026-12-07 (2day): ปิด 4 ธ.ค. FTNT +8.31% PANW +1.02% CRWD -1.59% BE8 +0.55% ขึ้นสวนตลาด [CNBC](https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html) · Mixpanel ถูกเจาะซ้ำ [BleepingComputer](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-cust) · FTNT วิ่งแรงแล้ววันเดียว
 
 
 ## สุขภาพ: ยาที่มีผลทดลองเด่น (เริ่มเจอ 2026-10-25 · ล่าสุด 2026-12-06)
@@ -191,7 +195,7 @@ MYR ชื่อย่อจริงคือ MYRG แก้ใน theme_stocks
 อัปเดต 2026-11-25 (2day): Sanofi ซื้อ Insmed ราว $41bn [CNBC](https://www.cnbc.com/2026/11/24/insmed-sanofi-deal-stock-pharma.html) · 24 พ.ย. XLV +3.0% AMGN +5.0% MRK +4.6% NVO +3.4% LLY +3.4% เงินหมุนเข้ากลุ่มตั้งรับ
 อัปเดต 2026-12-06 (weekly): AMGN +2.4% MRK +2.3% LLY +2.3% BDMS +0.7% XLV +0.6% NVO +0.4% · [FDA อนุมัติ Gazyva ของ Roche รักษาลูปัส](https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/) · [ยาแรกสำหรับ CNS lymphoma](https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/) · ความเสี่ยงใหม่: [ผู้รักษาการ ผอ. FDA สาย MAHA](https://www.cnbc.com/2026/12/01/sara-brenner-acting-fda-commissioner-rkf-jr.html)
 
-## หุ้นตั้งรับ: ค้าปลีกของจำเป็น (เริ่มเจอ 2026-11-22 · ล่าสุด 2026-12-06)
+## หุ้นตั้งรับ: ค้าปลีกของจำเป็น (เริ่มเจอ 2026-11-22 · ล่าสุด 2026-12-07)
 ทำไม: เงินย้ายจากเทคไปหุ้นตั้งรับ ระบบล่มทำให้คนกักตุนของ ค้าปลีกใหญ่ขึ้นคาดการณ์ทั้งที่ค่าน้ำมันแพง
 หลักฐานจากข่าว: [Walmart ขึ้นคาดการณ์](https://www.cnbc.com/2026/11/19/walmart-wmt-q3-2026-earnings.html) · [Target ยอดขายดีสุดใน 5 ปี](https://www.cnbc.com/2026/11/18/target-tgt-q3-2026-earnings.html) · [Costco ได้จากคนกักตุน](https://www.cnbc.com/2026/11/18/tech-outage-costco-panic-buying.html) · [เงินย้ายจากเทคไปหุ้นตั้งรับ](https://www.cnbc.com/investingclub/2026/11/17/a-generational-flight-from-tech-to-defensive-stocks-is-underway-how-were-capitalizing.html)
 | หุ้น | ตลาด | เกี่ยวยังไง | ที่มา |
@@ -204,6 +208,7 @@ MYR ชื่อย่อจริงคือ MYRG แก้ใน theme_stocks
 อัปเดต 2026-11-29 (weekly): WMT +4.1% COST -0.4% CPALL +1.7% · เงินไหลกลับเทค หลักฐานธีมอ่อนลง ถ้าเงียบอีก 2 สัปดาห์ย้ายลงธีมที่จบ
 อัปเดต 2026-11-27 (2day): Walmart/McDonald's ขึ้นท่ามกลาง GLP-1 ลดค่าอาหาร [Benzinga](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcjRJZXMzUE9ETXlqcVBkdEp0VDdrYzlFdTVoNHVXTzU4UXlFRDBPRlNLM2htdkZDX1ZEYy1ncG9aN1hDVnNUUUVjbl9vMWNtRm01eHZqY0x5dDgtanVIV21zcDhuUVhoVXBDYXpzMHRSa1hiUGVtNnR3MGxpMzIyQnFnU0hPbnlKRm9BQUNzYjBDTnU2QUtNWmRISnhYRzJBYlZTeWg1bENNUQ?oc=5) · WMT -0.28% COST -0.45% (หลักฐานบาง)
 อัปเดต 2026-12-06 (weekly): WMT -4.8% COST +0.7% CPALL +1.5% แม้ [Black Friday ดี](https://www.cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html) · ธีมอ่อน ถ้าสัปดาห์หน้าไม่มีหลักฐานใหม่จะย้ายลงธีมที่จบแล้ว
+อัปเดต 2026-12-07 (2day): ไม่มีข่าวใหม่ของธีม ราคาปิด 4 ธ.ค. WMT +0.57% COST +0.89% CPALL +2.00% Costco รายงานงบสัปดาห์นี้ [CNBC](https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html)
 
 
 ## ธีมที่จบแล้ว
