@@ -7,6 +7,12 @@ Claude เขียนไฟล์นี้จากข่าวที่เก�
 รูปแบบแต่ละธีม:
 
 ```
+อัปเดต 2026-12-09 (2day): ปิด 8 ธ.ค. FTNT +9.48% CRWD +3.88% PANW +2.85% BE8 +0.55% หลักฐาน: [LG Energy ถูกโจมตีหยุดผลิตทั่วโลก](https://oilprice.com/Energy/Energy-General/Cyberattack-Shuts-Down-LG-Energys-Entire-Global-Battery-Production-Network.html) · [HashiCorp ถูกเจาะ](https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/) · [Anthropic จำกัด Claude ไม่ให้เจาะการเข้ารหัส](https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html)
+อัปเดต 2026-12-09 (2day): 7 ธ.ค. MU -6.73% SNDK -11.35% · 8 ธ.ค. MU -1.09% SNDK -0.56% งบ Micron สัปดาห์หน้าเป็นตัวชี้ [MarketWatch](https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3)
+อัปเดต 2026-12-09 (2day): retatrutide ชนะ Zepbound เทียบตรง ลดสูงสุด 29% vs 23.5% ยื่น FDA Q1 2027 [CNBC](https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html) · LLY 8 ธ.ค. -0.11% ราคาไม่ตอบรับ
+อัปเดต 2026-12-09 (2day): เรือ LNG ถูกโจมตีที่ฮอร์มุซ [CNBC](https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html) · 8 ธ.ค. LNG +1.96% KMI +0.98% PTTEP -0.70% PTT -0.26%
+
+
 ## <ชื่อธีม> (เริ่มเจอ YYYY-MM-DD · ล่าสุด YYYY-MM-DD)
 ทำไม: <เหตุผล 1-2 บรรทัด>
 หลักฐานจากข่าว: <หัวข่าวสั้น [ลิงก์]> (ใส่ 2-5 ข่าวล่าสุด)
@@ -57,7 +63,7 @@ MYR ชื่อย่อจริงคือ MYRG แก้ใน theme_stocks
 อัปเดต 2026-12-06 (weekly): BE +32.2% GEV +6.8% POWL +6.5% GPSC +5.5% VST +5.2% FIX +4.8% CAT +4.4% GULF +4.3% CEG +4.2% NEE +2.9% · หลักฐานใหม่: [ทรัมป์ลงนามกฎหมาย BAAJA เร่งอนุมัติโครงการพลังงาน](https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html) · [รัฐจะเลิกขวางพลังงานหมุนเวียน](https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html) · [บริษัทน้ำมันยุโรปจะขายไฟให้ Big Tech](https://oilprice.com/Energy/Energy-General/Big-Oil-Turns-Electricity-Supplier-to-Big-Tech.html) · ความเสี่ยง: [Microsoft ถูกฟ้องเรื่องเสียง data center](https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/) BE วิ่งนำข่าวมาก
 อัปเดต 2026-12-07 (2day): ปิด 4 ธ.ค. POWL -7.80% GEV -6.68% CEG -5.86% FIX -5.40% BE -5.14% VST -3.49% CAT -1.62% ลงตามหุ้น AI หลัง [Nvidia เลื่อน 10-Q](https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html) ไม่มีข่าวบริษัทในธีม · GULF +0.42% GPSC +0.40% NEE 0%
 
-## LNG/ก๊าซนอกอ่าวเปอร์เซีย (เริ่มเจอ 2026-10-07 · ล่าสุด 2026-12-07)
+## LNG/ก๊าซนอกอ่าวเปอร์เซีย (เริ่มเจอ 2026-10-07 · ล่าสุด 2026-12-09)
 ทำไม: ฮอร์มุซไม่ปลอดภัย Qatar ขยายเหตุสุดวิสัย ผู้ส่งออก LNG/ก๊าซนอกอ่าวได้ออเดอร์
 หลักฐานจากข่าว: [5 หุ้นก๊าซได้จากฮอร์มุซ (Cheniere)](https://oilprice.com/Energy/Natural-Gas/5-Natural-Gas-Stocks-Profiting-From-the-Strait-of-Hormuz-Standoff.html) · [Kinder Morgan ส่งก๊าซไปเม็กซิโกได้อีก](https://oilprice.com/Latest-Energy-News/World-News/Kinder-Morgan-Restores-US-Mexico-Gas-Flows-After-Pipeline-Outage.html) · [Alaska LNG กลับมา](https://oilprice.com/Energy/Natural-Gas/Who-Is-Going-to-Pay-for-Alaska-LNG.html)
 | หุ้น | ตลาด | เกี่ยวยังไง | ที่มา |
@@ -88,7 +94,7 @@ MYR ชื่อย่อจริงคือ MYRG แก้ใน theme_stocks
 อัปเดต 2026-11-15 (weekly): LNG +11.1% KMI +6.5% PTTEP +1.4% PTT -0.7% หลักฐาน: [LNG หน้าหนาวไม่แน่นอนสูง](https://oilprice.com/Energy/Energy-General/Global-LNG-Markets-Face-a-Winter-of-Extreme-Uncertainty.html) ข่าวบริษัทเงียบ ราคาตามน้ำมัน/อากาศ
 อัปเดต 2026-11-22 (weekly): LNG -4.5% KMI -4.9% PTT -1.6% PTTEP -0.3% ลงน้อยกว่าตลาดมาก หลักฐาน: [ยุโรปดึงก๊าซไปแล้ว 11%](https://oilprice.com/Latest-Energy-News/World-News/Europe-Has-Already-Drained-11-of-Its-Summer-Gas-Injections.html) · [ขั้วโลกเหนือแปรปรวนเร็ว คลังก๊าซเสี่ยง](https://www.cnbc.com/2026/11/21/polar-vortex-europe-gas-prices.html) · [นอร์เวย์ขายก๊าซ +20%](https://oilprice.com/Latest-Energy-News/World-News/Norways-Gas-Sales-Surge-Nearly-20-as-Europe-Braces-for-Winter.html) แต่ Brent ลงสัปดาห์ที่ 3 ทั้งที่เรือถูกโจมตีทุกวัน [OilPrice](https://oilprice.com/Energy/Crude-Oil/Tankers-Are-Being-Hit-Daily-So-Why-Is-Oil-Falling.html)
 
-## ชิปหน่วยความจำ (เริ่มเจอ 2026-10-08 · ล่าสุด 2026-12-07)
+## ชิปหน่วยความจำ (เริ่มเจอ 2026-10-08 · ล่าสุด 2026-12-09)
 ทำไม: AI ดูดหน่วยความจำ RAM ขาดและแพง ผู้ผลิตกำไรสถิติ
 หลักฐานจากข่าว: [Samsung กำไรสถิติ](https://www.cnbc.com/2026/10/08/samsung-q3-earnings.html) · [Intel/AMD กลับไป DDR4 เพราะ RAM แพง](https://www.theverge.com/games/1009140/ram-shortage-intel-amd-ddr4-comeback) · [Micron ร่วงจากข่าว OpenAI](https://www.marketwatch.com/story/micron-nvidia-and-ai-chip-stocks-fall-as-report-on-openais-revenue-causes-undue-concern-2a2bcf53) · 2026-11-29: ชิปจีนขึ้นวันเดียวสูงสุดเป็นประวัติการณ์ MU +7.6% [CNBC](https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html)
 | หุ้น | ตลาด | เกี่ยวยังไง | ที่มา |
@@ -145,7 +151,7 @@ MYR ชื่อย่อจริงคือ MYRG แก้ใน theme_stocks
 อัปเดต 2026-11-15 (weekly): กลับทิศ MPC +11.2% VLO +9.6% TOP +9.0% DK +7.1% CVX +3.4% XOM +2.8% ขณะ Brent -2.5% หลักฐาน: [น้ำมันดิบล้นแต่ดีเซลไม่ถูก](https://www.marketwatch.com/story/global-oil-supplies-are-suddenly-flowing-why-a-crude-glut-wont-mean-cheaper-diesel-a5fa80c8) · [รัสเซียผลิตฟื้นหลังดีลดีเซล](https://www.cnbc.com/2026/11/13/russia-oil-exports-iea-diesel-deal.html)
 อัปเดต 2026-12-06 (weekly): หุ้นเริ่มตามข่าว VLO +8.2% DK +5.5% MPC +4.6% TOP +4.5% XOM +1.3% CVX -0.1% · [สายการบินขายเครื่องบินตัวเองสู้ค่าน้ำมัน](https://oilprice.com/Energy/Energy-General/Airlines-Sell-Their-Own-Jets-to-Survive-the-Fuel-Shock.html)
 
-## ความปลอดภัยไซเบอร์ยุค AI agent + ความทนทานของระบบ + เปลี่ยนระบบเข้ารหัส (เริ่มเจอ 2026-10-12 · ล่าสุด 2026-12-07)
+## ความปลอดภัยไซเบอร์ยุค AI agent + ความทนทานของระบบ + เปลี่ยนระบบเข้ารหัส (เริ่มเจอ 2026-10-12 · ล่าสุด 2026-12-09)
 ทำไม: AI หาช่องโหว่ได้เร็ว agent ถูกใช้เจาะระบบ องค์กรต้องจ่ายเพิ่มเพื่ออุด
 หลักฐานจากข่าว: [BofA จ้าง 1,000 คนแก้ช่องโหว่ที่ Mythos เจอ](https://www.cnbc.com/2026/10/14/anthropic-mythos-bank-of-america-hiring-cost.html) · [IonQ ซื้อ Elisity $1.3B](https://www.cnbc.com/2026/10/12/ionq-elisity-acquisition-cybersecurity.html) · [โมเดล OpenAI เจาะกระเป๋าคริปโต](https://arstechnica.com/security/2026/10/openai-models-hacked-a-crypto-wallet-and-breached-more-websites/) · [AI agent นอกลู่ในอินเดีย](https://techcrunch.com/2026/10/16/india-becomes-the-latest-country-to-report-rogue-ai-agent-activity/)
 | หุ้น | ตลาด | เกี่ยวยังไง | ที่มา |
@@ -175,7 +181,7 @@ MYR ชื่อย่อจริงคือ MYRG แก้ใน theme_stocks
 อัปเดต 2026-12-07 (2day): ปิด 4 ธ.ค. FTNT +8.31% PANW +1.02% CRWD -1.59% BE8 +0.55% ขึ้นสวนตลาด [CNBC](https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html) · Mixpanel ถูกเจาะซ้ำ [BleepingComputer](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-cust) · FTNT วิ่งแรงแล้ววันเดียว
 
 
-## สุขภาพ: ยาที่มีผลทดลองเด่น (เริ่มเจอ 2026-10-25 · ล่าสุด 2026-12-06)
+## สุขภาพ: ยาที่มีผลทดลองเด่น (เริ่มเจอ 2026-10-25 · ล่าสุด 2026-12-09)
 ทำไม: เงินหมุนออกจาก AI เข้าหุ้นสุขภาพ (XLV สถิติ) ยาใหญ่มีผลทดลองระยะท้ายดีหลายตัวในสัปดาห์เดียว
 หลักฐานจากข่าว: [หุ้นสุขภาพทำสถิติ](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOERPV24tN3hRdl9Ca1NtZHlzcndtUlp3TW1wSnc0emxOdy1nd1lDNXBtNTdBYmg1Qm0wVE9ERU01WkdGVUFOSzN4d3JJMkpKbGFjaFFvNnZwaV82akIwX0VIVHJ1NUJZQUlGSWMxemFQX2h3Y0tuems0MXJyNWxGY2Y0Q3pseklpMlVVZ2UxeVNjMVpKOVA4VUtveUliSDRIV25mbG8xNld3dzFPWW1sWXBZWmpMZ3ZIc1ZmRVdQa0I1bV9yNmRTZFFpMmNCZTFuMVk4?oc=5) · [Moderna/Merck วัคซีนมะเร็ง -42%](https://www.statnews.com/2026/10/22/esmo-moderna-merck-cancer-vaccine-intismeran-data-released/) · [Amgen มะเร็งปอด -58%](https://www.cnbc.com/2026/10/24/amgen-imdelltra-lung-cancer-data.html) · [Novo CagriSema -25% ในผู้หญิง](https://www.cnbc.com/2026/10/20/novo-cagrisema-women-weight-loss-analysis.html) · [สหรัฐเสนอจำกัดลงทุนไบโอเทคจีน](https://www.statnews.com/2026/10/22/biotech-news-treasury-restrictions-for-us-investment-in-chinese-biotech/)
 | หุ้น | ตลาด | เกี่ยวยังไง | ที่มา |
