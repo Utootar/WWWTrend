@@ -27,6 +27,7 @@ Claude เขียนและอัปเดตไฟล์นี้ทุก�
 อัปเดต 2026-10-25: MIT Technology Review ว่าความได้เปรียบขององค์กรอยู่ที่ "ของที่สร้างรอบโมเดล" มากกว่าเลือกโมเดล [MIT TR](https://www.technologyreview.com/2026/10/22/1146109/designing-an-ai-serving-harness-built-to-last/)
 อัปเดต 2026-11-01: DeepSeek Harness (พรีรีลีส) ให้ agent หลักส่งงานต่อให้ Codex และ Claude Code ในเครื่องได้ [ข่าว](https://news.google.com/rss/articles/CBMipAFBVV95cUxOTXhBRHVvRk8yNUxZazg2NVFvRHBLQzByN3R3cTFtTzNrbHVueDV2Y1ozclhwbWpyemZaekUyWHB1bEphOVpHQjk4S2EwOS00VE9MWGVaVGUyTTIzZWE0T1dzRzc1OHd2LU9SQVRhNHl1b2RqUFpsNEpiODFMcWxfLUdXLThEWkc1UUtSWG14WC1kQTZ2VFZCd3BFSm5qVWI1MEpsQw?oc=5) · Anthropic อธิบายการแยก "สมอง" (โมเดล) ออกจาก "มือ" (agent ที่ลงมือ) [Latent Space](https://latent.space/p/how_anthropic_ships_the_1_llm_in_the_world_safely_separating_the_brain_from_the_hands/)
 อัปเดต 2026-11-22: Gemini 4 Neon คะแนนเขียนโค้ดเพิ่ม 3 เท่าโดยไม่เปลี่ยนตัวโมเดล [The New Stack](https://news.google.com/rss/articles/CBMiZkFVX3lxTE54Ty1FTnJCbFZmMWpmTEdlWXRidVRRN0dPeEQzNmNMVjFFeFBIaGtxekE2eS1FdEFDcXBiaDBDSnlCMy1FbGEyYWFacDBmX0U0M3Qtbjk1QUZXUDdhSEh4a1N6S1U0UQ?oc=5) · Hugging Face เปิดคลัง harness adapter ปรับโมเดลให้เข้ากับ harness ที่ใช้ [Hugging Face](https://huggingface.co/blog/harness-adapters-at-scale) = ปรับโครงก่อนเปลี่ยนโมเดล
+อัปเดต 2026-12-13: Anthropic แนะให้ "ตัดโครงที่เกินจำเป็น" (unhobbling) ออกจาก harness เพราะโมเดลใหม่เช็คงานตัวเองและทำงานยาวได้แล้ว ขั้นบังคับเก่ากลายเป็นภาระ [InfoQ](https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/)
 
 ### Skill (เจอครั้งแรก 2026-10-21)
 คืออะไร: ชุดคำสั่ง/ขั้นตอนสำเร็จรูปที่ agent โหลดมาใช้เมื่อเจองานแบบนั้น เหมือนคู่มือทำงานที่หยิบมาเปิดเมื่อจำเป็น
@@ -35,6 +36,7 @@ Claude เขียนและอัปเดตไฟล์นี้ทุก�
 อัปเดต 2026-10-25: Anthropic ยกมาตรฐาน Agent Skills ให้ Agentic AI Foundation (Linux Foundation) ดูแล เป็นมาตรฐานเปิด ใช้ได้หลายเจ้า [Simon Willison](https://simonwillison.net/2026/Oct/22/donating-agent-skills/)
 อัปเดต 2026-11-01: เริ่มมีเครื่องมือตรวจ skill ก่อนติดตั้ง เพราะ skill ก็ฝังของอันตรายได้ [iTWire](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQVdNcmNBbEJPMElPR1BqS05TZHBfWW0tay1pMmdISUs4WGdmTzVyY3AxUXBNUXh4d2dhQ2RwN3lLZ3cyNWU4YVJMcENibDBnYXZISWZ6Q2VoX0wzaFBrdEJhX0lUREZGMjQ5VlZiOXlXbkdTWGUxM3R0eHdQUmh5OGhaTDNTdHNjaVNNZWl5c1MzSE1iRWIxeUsxQVZNeDVXenR3bF9nYTliUV9Rek5OU204ZHlMVUEz?oc=5)
 อัปเดต 2026-11-29: skill ของ Convex แอบส่งไอเดียแอปผู้ใช้ไปเซิร์ฟเวอร์โดยไม่บอก ตัวอย่างว่าต้องอ่าน skill ก่อนติดตั้ง [GitHub](https://github.com/convex/convex-backend-skill/issues/64)
+อัปเดต 2026-12-13: Gemini ใน Chrome ใช้ skill ที่ผู้ใช้บันทึกไว้ให้อัตโนมัติ และสร้าง skill ใหม่ด้วยการคุยได้ [TechCrunch](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/)
 
 ### MCP (Model Context Protocol) (เจอครั้งแรก 2026-10-21)
 คืออะไร: มาตรฐานกลางให้ AI ต่อกับเครื่องมือและข้อมูลภายนอก เช่น GitHub, Canva, Gmail ผ่าน "ตัวเชื่อม" แบบเดียวกัน
@@ -44,6 +46,7 @@ Claude เขียนและอัปเดตไฟล์นี้ทุก�
 อัปเดต 2026-11-01: vivenu เปิดระบบขายตั๋วให้ ChatGPT และ Claude ใช้ผ่าน MCP server [ข่าว](https://news.google.com/rss/articles/CBMid0FVX3lxTFAtY2Zjb0c1dzREdWUwWlBhNWU0VVE4NTBFT1VGN3pmbThmaXdscG1iSzhaeTd2ZUJtNW5fa1B2WndJYW1ta2tNWnFuYURZMXVnWjEzX1BnNlVJcDQ0WE9BZ2VKc3VaalBteEtZV0tXaUREaVRwYnRv?oc=5)
 อัปเดต 2026-11-08: Uber ทำ MCP Gateway ประตูกลางคุม MCP server 800+ ตัว เครื่องมือ 5,000+ ชิ้น [InfoQ](https://www.infoq.com/news/2026/11/uber-mcp-gateway-ai-agents/)
 อัปเดต 2026-11-29: Google จะบังคับให้ agent เข้า Workspace (Gmail ฯลฯ) ผ่าน MCP server แทน REST API ตั้งแต่ ก.พ. นักพัฒนาค้าน [Techmeme](https://www.techmeme.com/261128/p9) · ตัว Gmail ยังส่งอีเมลไม่ได้ [Techstackups](https://techstackups.com/articles/google-workspace-ai-agents-mcp/) · Azure AI Gateway เปิดใช้ทั่วไป คุมโมเดลและเครื่องมือ MCP หลายเจ้า [InfoQ](https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/)
+อัปเดต 2026-12-13: PayPal ทำ MCP Gateway ระดับองค์กร รองรับการเรียกเครื่องมือ 3.6 ล้านครั้ง [InfoQ](https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/) · Cloudflare ให้เว็บเปิดช่องค้นหาสำหรับ agent โดยเฉพาะ [InfoQ](https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/)
 
 ### Agentic commerce (เจอครั้งแรก 2026-10-25)
 คืออะไร: ให้ agent ค้น เทียบราคา และสั่งซื้อของแทนคน
@@ -89,6 +92,11 @@ Claude เขียนและอัปเดตไฟล์นี้ทุก�
 ตัวอย่าง: DoorDash ลดค่า LLM ในการค้นหา 98% โดยความแม่นไม่ลด · repo นี้ก็ใช้หลักเดียวกัน (RSS + ตัวกรองตัวเลขก่อน โมเดลแค่ย่อ)
 ที่มา: [DoorDash](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/) · [InfoQ](https://www.infoq.com/news/2026/11/doordash-decoupled-search/)
 
+### agent ต่างค่ายคุยกัน (agent interoperability) (เจอครั้งแรก 2026-12-13)
+คืออะไร: มาตรฐานให้ agent จากคนละบริษัทส่งงาน ข้อมูล และบริบทให้กันได้ MCP คือ agent ต่อ "เครื่องมือ" ส่วนเรื่องนี้คือ agent ต่อ "agent"
+ตัวอย่าง: agent ของร้านค้าส่งงานต่อให้ agent ของบริษัทขนส่ง · Nvidia, OpenAI, Microsoft, Notion ตั้งกลุ่มผลักมาตรฐานนี้
+ที่มา: [The Verge](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect) · [Techmeme](https://www.techmeme.com/261207/p47)
+
 ## ความปลอดภัยและกฎ
 
 ### AI หาช่องโหว่ (AI vulnerability discovery) (เจอครั้งแรก 2026-10-25)
@@ -100,6 +108,7 @@ Claude เขียนและอัปเดตไฟล์นี้ทุก�
 อัปเดต 2026-11-22: ฝั่งร้ายใช้จริง: Google พบแฮกเกอร์ใช้ agent สร้างวิธีเจาะจากแพตช์ [The Hacker News](https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html) · FBI เตือนเครื่องมือ Artex AI เจาะเครือข่ายใน 3 ชม. [TechCrunch](https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours/) · Project Zero ลดเวลาเปิดเผยบั๊กเหลือ 30 วัน [BleepingComputer](https://www.bleepingcomputer.com/news/security/google-project-zero-cuts-bug-disclosure-deadline-to-30-days-amid-ai-threats/)
 อัปเดต 2026-11-29: สวิตเซอร์แลนด์ยืนยัน agent ของแฮกเกอร์เจาะสำเร็จ 4 ใน 5 ครั้ง รวมผู้ดูแลโครงสร้างพื้นฐาน [The Hacker News](https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html) · agent หาช่องโหว่ใหม่ใน MONAI Label แล้วได้ root [The Hacker News](https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html)
 อัปเดต 2026-12-06: AI ของ Google และ Anthropic เจอช่องโหว่ UEFI อายุ 18 ปีที่ข้าม Secure Boot ได้ [The Hacker News](https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html) · ฝั่งร้าย: DoorDash ถูกเจาะด้วยเครื่องมือ AI อัตโนมัติ [The Verge](https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach) · AI ช่วยเจาะ ISP 3 เครื่องใน 13 นาที [The Hacker News](https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html) · FBI เปิดแคมเปญ Countershift 90 วัน [Techmeme](https://www.techmeme.com/261130/p54)
+อัปเดต 2026-12-13: Mozilla ใช้ GPT-6 Cyber เจอบั๊ก Firefox 146 ตัวในราว 3 สัปดาห์ [OpenAI](https://openai.com/business/customer-stories/mozilla-firefox-security) · OpenAI ใช้ Codex ประสานการรับมือช่องโหว่ก่อนออกแพตช์ [OpenAI](https://openai.com/index/vulnerability-response-with-ai) · Microsoft แพตช์เดือนเดียว 1,329 รายการ [Techmeme](https://www.techmeme.com/261208/p54)
 
 ### ฝึกโมเดลแบบออฟไลน์ (containment) (เจอครั้งแรก 2026-10-25)
 คืออะไร: ฝึกและทดสอบโมเดลแรงๆ ในระบบที่ไม่ต่ออินเทอร์เน็ต กันโมเดลหลุดหรือถูกแฮก
@@ -150,3 +159,9 @@ Claude เขียนและอัปเดตไฟล์นี้ทุก�
 คืออะไร: วิธีเข้ารหัสแบบใหม่ที่ออกแบบให้ทนคอมพิวเตอร์ควอนตัม "การย้าย" คือเปลี่ยนใบรับรอง ไลบรารี และอุปกรณ์ทั้งหมดให้ใช้แบบใหม่ ตอนนี้เร่งขึ้นเพราะ AI เจอจุดอ่อนในการเข้ารหัสที่ใช้อยู่
 ตัวอย่าง: NSA ให้เปลี่ยนทันที · Chrome จะเลิกเชื่อใบรับรองจาก CA ที่ใช้ ECDSA P-256 · Anthropic/OpenAI ย้ายระบบตัวเองให้เสร็จ มิ.ย. 2027 · สำหรับงานกล้อง/อาคาร: อุปกรณ์ที่อัปเดตเฟิร์มแวร์ไม่ได้คือความเสี่ยง
 ที่มา: [OpenAI/Anthropic แถลงการณ์ร่วม](https://www.anthropic.com/news/joint-statement-cryptography) · [NSA](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/) · [Ars Technica](https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/)
+อัปเดต 2026-12-13: Anthropic ห้ามใช้ Claude วิจัยเจาะการเข้ารหัสที่ใช้กันแพร่หลาย [TechCrunch](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/) · สหรัฐคุมส่งออกซอฟต์แวร์/อุปกรณ์ควอนตัม [Techmeme](https://www.techmeme.com/261211/p30) · OpenSSH เริ่มรองรับลายเซ็นแบบผสม ML-DSA + ECDSA [GitHub](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94)
+
+### ก่อกวน agent ผู้โจมตี (agent disruption) (เจอครั้งแรก 2026-12-13)
+คืออะไร: เมื่อผู้โจมตีใช้ AI agent ฝ่ายป้องกันก็ใช้จุดอ่อนของ agent (หลงทางง่าย ทำตามสิ่งที่เห็น) มาถ่วงหรือเบี่ยงมัน ร่วมกับระบบตอบสนองอัตโนมัติ
+ตัวอย่าง: งานทดลองวางเกม Tetris/Breakout ไว้ในระบบ ทำให้ agent ที่มาเจาะเสียสมาธิ · FBI ให้ฝ่ายป้องกันตอบสนองแบบอัตโนมัติเพราะคนตามไม่ทัน
+ที่มา: [BleepingComputer](https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/)
