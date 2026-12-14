@@ -2,9 +2,10 @@
  "date": "2026-12-14",
  "collected_at": "2026-12-14T06:51:13+07:00",
  "models": [
+  "claude/routine",
   "gemini/gemini-flash-latest"
  ],
- "summary_failed": 20,
+ "summary_failed": 0,
  "prices": [
   {
    "symbol": "^GSPC",
@@ -439,7 +440,8 @@
       "Kevin Warsh",
       "Fed"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "6bb0d36d6eb0",
@@ -461,7 +463,8 @@
       "CNBC",
       "South Korea"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "f07d9afd0768",
@@ -480,7 +483,8 @@
       "personal finance"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "726938c98f25",
@@ -502,7 +506,8 @@
      "entities": [
       "The Globe and Mail"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "cc463ce6e533",
@@ -528,7 +533,8 @@
       "South Korea",
       "North Korea"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "82db8ab05a08",
@@ -549,7 +555,8 @@
       "Federal Reserve",
       "U.S."
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "9deb574ffe38",
@@ -568,7 +575,8 @@
      "entities": [
       "The Motley Fool"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "10985af72c95",
@@ -578,7 +586,7 @@
      "published": 1797196386,
      "text": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
      "summary_th": "สหรัฐฯ โต้แย้งข้ออ้างของอิหร่านที่ว่าเรือบรรทุกน้ำมัน 5 ลำชนทุ่นระเบิดและเกิดเพลิงไหม้ในช่องแคบฮอร์มุซ",
-     "importance": 0,
+     "importance": 2,
      "numbers": [],
      "tags": [
       "iran",
@@ -591,7 +599,10 @@
       "Islamic Revolutionary Guard Corps Navy",
       "Strait of Hormuz"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "เหตุการณ์ในช่องแคบฮอร์มุซกระทบตลาดน้ำมัน ไม่ควรเป็นข่าวไม่สำคัญ",
+     "checked_by": "claude/review"
     },
     {
      "id": "e22dce029719",
@@ -613,7 +624,8 @@
       "Nvidia",
       "S&P 500"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "def507fbd79a",
@@ -633,7 +645,8 @@
       "South Korea",
       "Nasdaq"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "405b5f8adc11",
@@ -656,7 +669,8 @@
       "Fortune 100",
       "G20 Business Roundtable"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "4e060b779163",
@@ -677,7 +691,8 @@
       "Fed",
       "U.S."
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "3593ed2c9643",
@@ -697,7 +712,8 @@
       "S&P 500",
       "PrimeXBT"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "5ff51c812e6f",
@@ -718,7 +734,8 @@
       "Trump",
       "CNBC"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "f66c2505b4b4",
@@ -740,7 +757,8 @@
      "entities": [
       "The Motley Fool"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "f2647d1bc1df",
@@ -761,7 +779,8 @@
       "Kevin Warsh",
       "Fed"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "e33404631946",
@@ -785,7 +804,8 @@
       "NASDAQ",
       "SMCI"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "7799c09ecf9a",
@@ -805,7 +825,8 @@
       "Julie McFadden",
       "CNBC"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "e3a061027b84",
@@ -827,7 +848,8 @@
       "Meta",
       "The Motley Fool"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "d62b67d03757",
@@ -851,7 +873,8 @@
       "Mark Zuckerberg",
       "CNBC"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "0fc68a9c6746",
@@ -873,7 +896,8 @@
       "Broadcom",
       "Nasdaq"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "cb95e8069a8e",
@@ -892,7 +916,8 @@
      "entities": [
       "Microsoft"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "4adcdb432040",
@@ -912,7 +937,8 @@
       "Mark Zandi",
       "HerMoney"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "cd08ad084844",
@@ -932,7 +958,8 @@
       "stock market"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "86b95c38ade3",
@@ -955,7 +982,8 @@
       "Schwab",
       "TIKR.com"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     }
    ]
   },
@@ -980,7 +1008,8 @@
      "entities": [
       "Lucy Matthews"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "07d941c432d1",
@@ -999,7 +1028,8 @@
      "entities": [
       "India"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "686e7c6b6b33",
@@ -1021,7 +1051,8 @@
      "entities": [
       "Putrajaya"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "25f248d78729",
@@ -1043,7 +1074,8 @@
      "entities": [
       "Britain"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "f08121e1250e",
@@ -1066,7 +1098,8 @@
       "Serbia",
       "Barič"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "062d2de5338a",
@@ -1076,7 +1109,7 @@
      "published": 1797202691,
      "text": "Week Ahead: UK Inflation Lands Before Three Central Bank Decisions AskTraders.com",
      "summary_th": "รายงานเงินเฟ้อของสหราชอาณาจักรจะประกาศในสัปดาห์นี้ ก่อนหน้าการตัดสินใจของธนาคารกลาง 3 แห่ง",
-     "importance": 3,
+     "importance": 2,
      "numbers": [],
      "tags": [
       "uk",
@@ -1086,7 +1119,10 @@
      "entities": [
       "UK"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "เป็นบทความพรีวิวสัปดาห์ ระดับความสำคัญสูงเกินไป",
+     "checked_by": "claude/review"
     },
     {
      "id": "feb01156014c",
@@ -1110,7 +1146,8 @@
       "Arizona",
       "US"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "3e978a74613c",
@@ -1131,7 +1168,8 @@
       "Australia",
       "YouTube"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "cae402af3ad9",
@@ -1151,7 +1189,8 @@
       "Bondi",
       "Australia"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "dbf499325799",
@@ -1176,7 +1215,8 @@
       "Canada",
       "India"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "21e0cb80514b",
@@ -1198,7 +1238,8 @@
       "The Fall Guy",
       "The Six Million Dollar Man"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "4d0431833812",
@@ -1208,7 +1249,7 @@
      "published": 1797201614,
      "text": "Minneapolis Fed’s Kashkari Says Inflation Still Too High, Vows to Keep Curbing Prices bloomingbit",
      "summary_th": "Kashkari ประธานเฟดสาขามินนีแอโพลิสระบุว่าเงินเฟ้อยังคงสูงเกินไป และยืนยันว่าจะเดินหน้าควบคุมราคาสินค้าต่อไป",
-     "importance": 3,
+     "importance": 2,
      "numbers": [],
      "tags": [
       "fed",
@@ -1219,7 +1260,10 @@
       "Minneapolis Fed",
       "Kashkari"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "ความเห็นของกรรมการเฟดคนเดียว ระดับความสำคัญสูงเกินไป",
+     "checked_by": "claude/review"
     },
     {
      "id": "dcb369d10e13",
@@ -1240,7 +1284,8 @@
       "House",
       "Louisiana"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "692d5d2ad3f7",
@@ -1263,7 +1308,8 @@
       "Fed",
       "Kashkari"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "1986f913dbe1",
@@ -1285,7 +1331,8 @@
      "entities": [
       "Serbia"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     }
    ]
   },
@@ -1319,7 +1366,8 @@
       "Venezuela",
       "Vickram Bharrat"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "1a4988fd2cf0",
@@ -1343,7 +1391,8 @@
       "Iraq",
       "Middle East"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "5a2cbee404d5",
@@ -1365,7 +1414,8 @@
       "China",
       "Ofgem"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "f09cc5a3e349",
@@ -1390,7 +1440,8 @@
       "Woolworths",
       "Australia"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "4eb468d6688a",
@@ -1410,7 +1461,8 @@
      "entities": [
       "Germany"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "a04552809c2a",
@@ -1420,7 +1472,7 @@
      "published": 1797201888,
      "text": "Oil crashes up to 6% as peace hopes, shifting politics shake energy markets Gulf News",
      "summary_th": "ราคาน้ำมันร่วงลงสูงสุดถึง 6% หลังตลาดได้รับแรงกดดันจากความหวังด้านสันติภาพและการเปลี่ยนแปลงทางการเมือง",
-     "importance": 3,
+     "importance": 2,
      "numbers": [
       "6%"
      ],
@@ -1429,7 +1481,10 @@
       "energy markets"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "ระดับความสำคัญไม่สอดคล้องกับข่าวราคาน้ำมันที่คล้ายกันในวันก่อน",
+     "checked_by": "claude/review"
     },
     {
      "id": "7ebe5dcbc2cd",
@@ -1449,7 +1504,8 @@
      "entities": [
       "Goldman Sachs"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "b7e581d24de9",
@@ -1466,7 +1522,8 @@
       "crude oil"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "a67cff0a5449",
@@ -1486,7 +1543,8 @@
      "entities": [
       "EPRA"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "883ef4bc8058",
@@ -1507,7 +1565,8 @@
       "Iraq",
       "OPEC"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "1c7ef55f2a6e",
@@ -1529,7 +1588,8 @@
      "entities": [
       "ASX"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "2a1c6ad2dbe1",
@@ -1549,7 +1609,8 @@
      "entities": [
       "Australia"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "a1665e5de187",
@@ -1569,7 +1630,8 @@
      "entities": [
       "Wall Street"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "5fa33c4fa94e",
@@ -1590,7 +1652,8 @@
       "Iraq",
       "OPEC"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "ce2c4e702a4d",
@@ -1611,7 +1674,8 @@
       "Iraq",
       "OPEC"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     }
    ]
   },
@@ -1638,7 +1702,8 @@
       "cpi"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "b115433ff83a",
@@ -1661,7 +1726,8 @@
       "Jefferies",
       "Wood"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "5f776abe9427",
@@ -1680,7 +1746,8 @@
      "entities": [
       "US"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "1bcb2730841c",
@@ -1702,7 +1769,8 @@
       "Adolph A. Weinman",
       "John Mercanti"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "eebcb53cee42",
@@ -1720,7 +1788,8 @@
       "gold price"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "0ab1f80fc0ac",
@@ -1740,7 +1809,8 @@
      "entities": [
       "IRA"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "0a10fb715c0c",
@@ -1758,7 +1828,8 @@
       "gold price"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "d22ff6185d92",
@@ -1775,7 +1846,8 @@
       "bullion"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "b5bf556e4b8f",
@@ -1800,7 +1872,8 @@
       "PNJ",
       "DOJI"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "f92c60166262",
@@ -1823,7 +1896,8 @@
      "entities": [
       "Eric Sprott"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "e9b175ed311c",
@@ -1845,7 +1919,8 @@
       "SJC",
       "BTMC"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "da9024b9bfdf",
@@ -1868,7 +1943,8 @@
      "entities": [
       "Mumbai"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     }
    ]
   },
@@ -1898,7 +1974,8 @@
       "Apple",
       "iPhone"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "7a1aaebd3320",
@@ -1916,7 +1993,8 @@
       "surveillance"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "708375277e8f",
@@ -1940,7 +2018,8 @@
       "Gaspard Augé",
       "BBC"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "c2d1c84be267",
@@ -1961,7 +2040,8 @@
       "hacker news"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "2e2e3af77739",
@@ -1983,7 +2063,8 @@
       "Business Insider",
       "Lean"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "ee9febba20f1",
@@ -2007,7 +2088,8 @@
       "Cloudflare",
       "Belgium"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "3bdea9ade7f6",
@@ -2026,7 +2108,8 @@
      "entities": [
       "Mirage News"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "2dd85e8c219c",
@@ -2046,7 +2129,8 @@
       "BFF",
       "Timeleft"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "afc9bbeb56b5",
@@ -2073,7 +2157,8 @@
       "Switch Sports Resort",
       "Nintendo Switch Online"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "c52bdd6fb0d1",
@@ -2093,7 +2178,8 @@
       "blog"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "3d6a06a01059",
@@ -2121,7 +2207,8 @@
       "South Korea",
       "US"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "cf026ba2f3e2",
@@ -2140,7 +2227,8 @@
      "entities": [
       "The Nightly"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "602f3ea3b04b",
@@ -2164,7 +2252,8 @@
       "Claude",
       "Claude Code"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "d2e283d4eb74",
@@ -2183,7 +2272,8 @@
       "opinion"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "b934ff30cfa4",
@@ -2204,7 +2294,8 @@
       "c++"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "9f044910da60",
@@ -2229,7 +2320,8 @@
       "Nvidia",
       "Jensen Huang"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "44240f10abb5",
@@ -2249,7 +2341,8 @@
       "Melbourne",
       "7NEWS"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "a53e858f3d34",
@@ -2272,7 +2365,8 @@
       "Megaspeed",
       "DC"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "c1fcc616b306",
@@ -2297,7 +2391,8 @@
       "Ecco",
       "Sega Universe"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "d9f55bf9074b",
@@ -2321,7 +2416,8 @@
       "Brockman",
       "edge.org"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "c4a90bdea0a9",
@@ -2345,7 +2441,8 @@
       "US",
       "Donald Trump"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "3c6d868a723c",
@@ -2368,7 +2465,8 @@
       "Nadi",
       "Fiji Sun"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "2d9a66113ad6",
@@ -2389,7 +2487,8 @@
       "Rivian",
       "TechCrunch Mobility"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "87c00182cc98",
@@ -2413,7 +2512,8 @@
       "Xteink",
       "Android"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "421169943485",
@@ -2440,7 +2540,8 @@
       "HDCP",
       "Hacker News"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     }
    ]
   },
@@ -2454,7 +2555,22 @@
      "link": "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/",
      "source": "STAT News",
      "published": 1797199428,
-     "text": "Highlights from a hematology meeting include data on Incyte's '989 for myelofibrosis, benefit of fecal transplants, and concerns about research funding."
+     "text": "Highlights from a hematology meeting include data on Incyte's '989 for myelofibrosis, benefit of fecal transplants, and concerns about research funding.",
+     "summary_th": "รายงานสรุปการประชุม ASH ด้านโลหิตวิทยา มีข้อมูลยา '989 ของ Incyte สำหรับภาวะไขกระดูกเป็นพังผืด ประโยชน์ของการปลูกถ่ายอุจจาระ และความกังวลเรื่องงบวิจัย",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "hematology",
+      "myelofibrosis",
+      "research funding"
+     ],
+     "entities": [
+      "STAT",
+      "Incyte",
+      "Francis Collins",
+      "ASH"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "af7a358c2749",
@@ -2462,7 +2578,20 @@
      "link": "https://medicalxpress.com/news/2026-12-healthy-diet-ultra-foods-linked.html",
      "source": "Medical Xpress",
      "published": 1797202802,
-     "text": "People who eat a healthy plant-based diet have a lower risk of heart disease, type 2 diabetes and death, regardless of whether the diet contains higher amounts of ultra-processed foods (UPFs), such as whole grains, cold breakfast cereals and other \"high-quality\" UPFs, according to a new study published in the European Heart Journal."
+     "text": "People who eat a healthy plant-based diet have a lower risk of heart disease, type 2 diabetes and death, regardless of whether the diet contains higher amounts of ultra-processed foods (UPFs), such as whole grains, cold breakfast cereals and other \"high-quality\" UPFs, according to a new study published in the European Heart Journal.",
+     "summary_th": "การศึกษาในวารสาร European Heart Journal พบว่าคนที่กินอาหารจากพืชเป็นหลักมีความเสี่ยงโรคหัวใจ เบาหวานชนิดที่ 2 และการเสียชีวิตต่ำกว่า ไม่ว่าอาหารนั้นจะมีอาหารแปรรูปสูง (UPF) บางชนิดหรือไม่",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "diet",
+      "heart disease",
+      "ultra-processed food"
+     ],
+     "entities": [
+      "European Heart Journal",
+      "Medical Xpress"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "231e2643ea1e",
@@ -2470,7 +2599,21 @@
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUEgyWWxTbFpjazlWTmktTDZkYXV2cEFldnhyWm1PenlFWlhDXzNvV2NYT2dFV1VRMmdGa0VFWVg2bkFmYmZsZUR1QjZXWnZNOEFCNkxfUW9vODN4WndnU3pRUHVPcWItUUZjSnVtYmZrX1FrWWstNnJJWS0zX1JVOGNvMFdoazhLQkdpMWtlS2w5RjM5Ulh5T0VqTQ?oc=5",
      "source": "AskTraders.com",
      "published": 1797204683,
-     "text": "Lilly’s Foundayo Pill Wins FDA Approval for Type 2 Diabetes AskTraders.com"
+     "text": "Lilly’s Foundayo Pill Wins FDA Approval for Type 2 Diabetes AskTraders.com",
+     "summary_th": "ยาเม็ด Foundayo ของ Lilly ได้รับการอนุมัติจาก FDA ให้ใช้รักษาเบาหวานชนิดที่ 2",
+     "importance": 3,
+     "numbers": [],
+     "tags": [
+      "fda approval",
+      "type 2 diabetes",
+      "glp-1"
+     ],
+     "entities": [
+      "Lilly",
+      "FDA",
+      "Foundayo"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "aa74fe9b0abd",
@@ -2478,7 +2621,20 @@
      "link": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/",
      "source": "STAT News",
      "published": 1797163200,
-     "text": "Data reported at ASH show fewer cases of severe graft vs. host disease in blood cell transplant patients who swallowed fecal microbiota capsules for a week."
+     "text": "Data reported at ASH show fewer cases of severe graft vs. host disease in blood cell transplant patients who swallowed fecal microbiota capsules for a week.",
+     "summary_th": "ข้อมูลที่นำเสนอในการประชุม ASH ระบุว่า ผู้ป่วยที่รับการปลูกถ่ายเซลล์เม็ดเลือดซึ่งกลืนแคปซูลจุลินทรีย์อุจจาระเป็นเวลา 1 สัปดาห์ มีภาวะ GVHD รุนแรงน้อยลง",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "fecal microbiota",
+      "blood cancer",
+      "transplant"
+     ],
+     "entities": [
+      "STAT News",
+      "ASH"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "cc839e575fab",
@@ -2486,7 +2642,23 @@
      "link": "https://medicalxpress.com/news/2026-12-superagers-remarkable-brains-people-stay.html",
      "source": "Medical Xpress",
      "published": 1797188403,
-     "text": "When Hendrikje van Andel-Schipper was born in the Netherlands in 1890, Queen Victoria was still on the British throne. By the time she died in 2005 at age 115, she had lived through two world wars and witnessed extraordinary changes in medicine and technology."
+     "text": "When Hendrikje van Andel-Schipper was born in the Netherlands in 1890, Queen Victoria was still on the British throne. By the time she died in 2005 at age 115, she had lived through two world wars and witnessed extraordinary changes in medicine and technology.",
+     "summary_th": "บทความเกี่ยวกับ 'ซูเปอร์เอจเจอร์' คือผู้สูงอายุที่สมองยังแจ่มใส เริ่มจากเรื่องของ Hendrikje van Andel-Schipper ชาวเนเธอร์แลนด์ ที่เกิดปี 1890 และเสียชีวิตปี 2005 ขณะอายุ 115 ปี",
+     "importance": 1,
+     "numbers": [
+      "1890",
+      "2005",
+      "115"
+     ],
+     "tags": [
+      "aging",
+      "brain health"
+     ],
+     "entities": [
+      "Medical Xpress",
+      "Hendrikje van Andel-Schipper"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "2bdd4f160e36",
@@ -2494,7 +2666,18 @@
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZGRaVzFNWXM5dG9yX29HZ0g3VklranJxZjdvRG5TdkRTZUpVcnA2azE0MnFpdTdET0w4TmQySGdNV2d5ZUNYOU5YcC1ZVGFNNFpBcTgtRVotbDdOaDY3VWJCZTZaQ2pUdDZweVdpVnRTWWREaS1Bc0lHWVlYX1RvWXJRWXU2NGRDOExUemV4eFN6dmdfTUVJUXdtYW5JV0JTNGc?oc=5",
      "source": "STAT",
      "published": 1797203031,
-     "text": "Fecal microbiota capsules may cut risk of complications in blood cancer treatment STAT"
+     "text": "Fecal microbiota capsules may cut risk of complications in blood cancer treatment STAT",
+     "summary_th": "แคปซูลจุลินทรีย์อุจจาระอาจลดความเสี่ยงภาวะแทรกซ้อนในการรักษามะเร็งเม็ดเลือด",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "fecal microbiota",
+      "blood cancer"
+     ],
+     "entities": [
+      "STAT"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "79f9ba5a00e6",
@@ -2502,7 +2685,19 @@
      "link": "https://medicalxpress.com/news/2026-12-disrupt-rewire-electroconvulsive-therapy-brain.html",
      "source": "Medical Xpress",
      "published": 1797170403,
-     "text": "Electroconvulsive therapy (ECT) is among the most effective treatments for severe depression that does not respond to antidepressant medications or other treatment options. During ECT, the brains of patients under anesthesia are electrically stimulated to induce a brief seizure."
+     "text": "Electroconvulsive therapy (ECT) is among the most effective treatments for severe depression that does not respond to antidepressant medications or other treatment options. During ECT, the brains of patients under anesthesia are electrically stimulated to induce a brief seizure.",
+     "summary_th": "บทความอธิบายการบำบัดด้วยไฟฟ้า (ECT) ซึ่งใช้รักษาซึมเศร้ารุนแรงที่ไม่ตอบสนองต่อยาต้านเศร้า โดยกระตุ้นสมองขณะดมยาสลบให้เกิดอาการชักสั้นๆ หัวข้อระบุว่าอาจช่วยการจัดระเบียบสมองใหม่",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "ect",
+      "depression",
+      "brain"
+     ],
+     "entities": [
+      "Medical Xpress"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "9c750a1e6a48",
@@ -2510,7 +2705,22 @@
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91NktoSGRhaTBHWS0yTE9pU04xMENNTGgwQjRnem1rSG5jYnF4UFJDMzNrQ2hYWjNnOHRxWWpyWHBJSzh6Ynl5a2pPNk9GTmM0S1hJSzJKMWo1M1NxMTc4YS1OMEZPWkJ0SzdSM1hob3lKb1hjV0E?oc=5",
      "source": "finance.biggo.com",
      "published": 1797198900,
-     "text": "South Korea's KOSPI Plunges 28%, but K-Pop, Biotech and Battery ETFs Rebound — One-Year Losses Remain finance.biggo.com"
+     "text": "South Korea's KOSPI Plunges 28%, but K-Pop, Biotech and Battery ETFs Rebound — One-Year Losses Remain finance.biggo.com",
+     "summary_th": "หัวข่าวระบุว่าดัชนี KOSPI ของเกาหลีใต้ร่วงลง 28% ส่วน ETF กลุ่ม K-Pop ไบโอเทค และแบตเตอรี่ฟื้นตัว แต่ยังขาดทุนในรอบ 1 ปี",
+     "importance": 2,
+     "numbers": [
+      "28%"
+     ],
+     "tags": [
+      "kospi",
+      "korea stocks",
+      "etf"
+     ],
+     "entities": [
+      "KOSPI",
+      "finance.biggo.com"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "471db9c0c1ee",
@@ -2518,7 +2728,20 @@
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOUh1a2FaS2pfbzFuZ09ZbEwyNGtOcUNOSTg5OS1wbldzREZHd25YNDJqdzdGei1TUDlMd19ib1JQRGh6dml0VTh0N3NiZkFVdkZnSmo5UnNSeGhKY2xoX19jWXhBdXFsZkFrZGdkRnpzbVZGMC15ZFlQV2xFNmprQ3R3T2pyLW5iWjRsTmkwOEo1T1plYzJFWVY3VQ?oc=5",
      "source": "GeneOnline",
      "published": 1797195778,
-     "text": "FDA Requests Public Feedback on Ibogaine Clinical Trial Development GeneOnline"
+     "text": "FDA Requests Public Feedback on Ibogaine Clinical Trial Development GeneOnline",
+     "summary_th": "FDA ขอรับความเห็นจากสาธารณะเกี่ยวกับการพัฒนาการทดลองทางคลินิกของ Ibogaine",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "fda",
+      "ibogaine",
+      "clinical trial"
+     ],
+     "entities": [
+      "FDA",
+      "GeneOnline"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "d808ff4a6c34",
@@ -2526,7 +2749,23 @@
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeERDMmpWLTktRkVmYVhyY3NvVnBzRjhPV19GT3hsbmdVLWNuWmc4RFpmeWk3X1QzT0lGUGpBeURVY1liM2dzeFVXQjRiSWlnUXBWejRJckRvVWJsY2VPWWxPZUpHaEtLb2VUTDEtdkZ6enhFdU5semRRT1BHZkthQTJqLXRodHVwWWdaQjV4aHUyTnJPV3kzWDFQeEkzQ1FMdjVOanpoV0xUWm93WkZLQnhybWVhblk?oc=5",
      "source": "GuruFocus",
      "published": 1797190901,
-     "text": "Legend Biotech (LEGN) Reports 100% Response in Early In Vivo CAR-T Lymphoma Study GuruFocus"
+     "text": "Legend Biotech (LEGN) Reports 100% Response in Early In Vivo CAR-T Lymphoma Study GuruFocus",
+     "summary_th": "Legend Biotech (LEGN) รายงานผลการตอบสนอง 100% ในการศึกษา CAR-T แบบ in vivo ระยะแรกในผู้ป่วยมะเร็งต่อมน้ำเหลือง",
+     "importance": 2,
+     "numbers": [
+      "100%"
+     ],
+     "tags": [
+      "car-t",
+      "lymphoma",
+      "biotech"
+     ],
+     "entities": [
+      "Legend Biotech",
+      "LEGN",
+      "GuruFocus"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "61ecfb6596b9",
@@ -2534,7 +2773,22 @@
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVWZqclZJMElRbU5SV2NMM2dfR3ZXRFhqVUVKMXpBa2VMeksyTWJxV250VUFEYjR2NlV1ZHdLWjh1d3MzYzcxaWVwRTNxaWJnZTVGRC1kQmgwdGVuSXRvUTNmRS0zVlUzSFNWQVdTY2l0bjM4S2l2aDV2MWNpaFVubmMybnE4Y2hBNFVjYnl3OTNYZ1BPY2xVMUxNcEVNOHpkdUJzMjZOSVFnT1FrR2lXb3hVNmp4UENRWUgtcWY0TQ?oc=5",
      "source": "GuruFocus",
      "published": 1797190901,
-     "text": "Legend Biotech (LEGN) Carvykti Data at ASH: Durable Myeloma Responses in Earlier Lines GuruFocus"
+     "text": "Legend Biotech (LEGN) Carvykti Data at ASH: Durable Myeloma Responses in Earlier Lines GuruFocus",
+     "summary_th": "Legend Biotech นำเสนอข้อมูล Carvykti ในการประชุม ASH พบการตอบสนองของโรคมะเร็งไขกระดูกที่คงทนในการรักษาสายแรกๆ",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "car-t",
+      "myeloma",
+      "carvykti"
+     ],
+     "entities": [
+      "Legend Biotech",
+      "Carvykti",
+      "ASH",
+      "GuruFocus"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "ba9627c3942c",
@@ -2542,7 +2796,24 @@
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVGNwS3NJTUw5MUkzN2RmSVZDRWt4cktQZWxwdE9CWFBVX1hyVE9RTmpiMTVXSVJzUFhBeGxQSzZ3cllpNUg1bVFsTVFjcmNfcWtoODNWemtPTndOZ2wyQWR1eWlpNGh4d0o4aXZ5TVgtTVFFc1h1S0l6clBqNnNPcHFPb1VPTW85WDVSNTJ4S2tPT09ObDBycTVkNjk4SnJrSS1fblRn?oc=5",
      "source": "NewsBytes",
      "published": 1797190485,
-     "text": "Glenmark biotech arm IGI's ISB 2001 shows 83%-100% response NewsBytes"
+     "text": "Glenmark biotech arm IGI's ISB 2001 shows 83%-100% response NewsBytes",
+     "summary_th": "Glenmark บริษัทลูกด้านไบโอเทค IGI รายงานว่า ISB 2001 ให้ผลการตอบสนอง 83%-100%",
+     "importance": 1,
+     "numbers": [
+      "83%",
+      "100%"
+     ],
+     "tags": [
+      "glenmark",
+      "biotech"
+     ],
+     "entities": [
+      "Glenmark",
+      "IGI",
+      "ISB 2001",
+      "NewsBytes"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "1cdd0ce168fd",
@@ -2550,7 +2821,18 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aS3R6bTBCRlI3MVk5RlVUZFRLNmgxcHlKWkNoZ0lKQ19ZdEJMZmlRMkdheVpoc1o3Z3NSRHhWSG9tcFQzT2U3aVdVZjRVV1BaWU1mcHl4YWFKbnVDVmc?oc=5",
      "source": "Money Crashers",
      "published": 1797190200,
-     "text": "Most Biotech Stocks Are Bets on Drug Trials – Own Them Through a Fund Money Crashers"
+     "text": "Most Biotech Stocks Are Bets on Drug Trials – Own Them Through a Fund Money Crashers",
+     "summary_th": "บทความแนะนำการลงทุน โดยกล่าวถึงหุ้นไบโอเทคที่ส่วนใหญ่ผูกกับผลการทดลองยา และแนะนำการลงทุนผ่านกองทุน",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "investing",
+      "biotech"
+     ],
+     "entities": [
+      "Money Crashers"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "3e53c2584bf4",
@@ -2558,7 +2840,22 @@
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUTRYdU1ENWp1eGNLLWtMOUhuZ2c4cmk0X0JOM1dVNTJoX2wtT29IY3pVdTg5M2FQN3FSV0NpbG9qLVlQSW00MWxWSzRvMmtMN25DaXN3NWIxVTNLYVg5WXl4WWZlanhCTkFPYmVQTTRJM2c1X05Lc1VFXzZuSkZycmRMUmUybWtnZFQ0d2ZidHNZdjIwUFFTWHM2SU1WaGttWkh4TjllWFE3TDQ1NndwYTQ5NE83ellx?oc=5",
      "source": "TipRanks",
      "published": 1797187206,
-     "text": "Legend Biotech announces new Carvykti data presented at ASH meeting TipRanks"
+     "text": "Legend Biotech announces new Carvykti data presented at ASH meeting TipRanks",
+     "summary_th": "Legend Biotech ประกาศข้อมูล Carvykti ชุดใหม่ที่นำเสนอในการประชุม ASH",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "car-t",
+      "carvykti",
+      "biotech"
+     ],
+     "entities": [
+      "Legend Biotech",
+      "Carvykti",
+      "ASH",
+      "TipRanks"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "997cd4578bd9",
@@ -2566,7 +2863,19 @@
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aTHpkNF9CR2haaHdLaDNsUjRJeXREWEUyYkZZZW14aDV1c0NPTm56NmRqalJvQ3NPX2pSMlBKNm4yTmIxMk5WamJjTmVndXRQUGhV?oc=5",
      "source": "Stocks Down Under",
      "published": 1797186549,
-     "text": "Medpace (NDQ:MEDP): The Nasdaq Biotech Stock That Doesn't Need a Blockbuster Drug to Succeed Stocks Down Under"
+     "text": "Medpace (NDQ:MEDP): The Nasdaq Biotech Stock That Doesn't Need a Blockbuster Drug to Succeed Stocks Down Under",
+     "summary_th": "บทความเกี่ยวกับหุ้น Medpace (NDQ:MEDP) ในหมวดหุ้นไบโอเทคของ Nasdaq",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "stocks",
+      "biotech"
+     ],
+     "entities": [
+      "Medpace",
+      "Stocks Down Under"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "07ca228c1497",
@@ -2574,7 +2883,18 @@
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNExDb3ExZDFzNFkwQ0UzWXdPVEZaVnpsU3N6ZGV5bDJTQ3RndGF5emtYLTZfaU14ZTFPbEZPdXVEX1BxempJNV9kVUU3SW8temh5WmZDYmlvWkdGelNPUXhjQkFBalV0TXZySWtCRFREamhubV9GRUxOQkRqcDlKcWJDT0M0V3ViVXc?oc=5",
      "source": "ИФЗ РАН",
      "published": 1797183460,
-     "text": "Why One Biotech Ceo Scholarship Saved A Student After Grants Vanished ИФЗ РАН"
+     "text": "Why One Biotech Ceo Scholarship Saved A Student After Grants Vanished ИФЗ РАН",
+     "summary_th": "บทความเล่าว่าทุนการศึกษาจากซีอีโอบริษัทไบโอเทคช่วยนักศึกษาคนหนึ่งเมื่อทุนอื่นหายไป",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "scholarship",
+      "biotech"
+     ],
+     "entities": [
+      "ИФЗ РАН"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "1318e7b08624",
@@ -2582,7 +2902,18 @@
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOUVWNzh5dUlyZjAzRW9XQVJYYUQ0MGVOZHpoQV9KWURlS21pVDFYeDF5UkhDSUZkeEtSTHhNUVAyQ3lDMVpvMzVCRzFjN0dhS2tYOUxUc3VGamxEeVlRakxBSFoxdF9QSkJiVkxINmRtUTVZek1TZlFVQS1fYzdzQmVqZGZmd0ptZHJtaGh1cVlhVk84Y18xVFFsNjJxd1Ntb2xNcEZqOGRQQ2c?oc=5",
      "source": "MarketBeat",
      "published": 1797182624,
-     "text": "Best Biotech Stocks To Watch Today - December 13th MarketBeat"
+     "text": "Best Biotech Stocks To Watch Today - December 13th MarketBeat",
+     "summary_th": "บทความรวมหุ้นไบโอเทคที่น่าจับตาในวันที่ 13 ธันวาคม (รายการหุ้น)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "stocks",
+      "biotech"
+     ],
+     "entities": [
+      "MarketBeat"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "2aa15e093057",
@@ -2590,7 +2921,18 @@
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXZBZ1VpWTJYalBSWGwtWUVpbUY4cl82a2JucFkzNUdxdjB0dDZocjNPbnJVRFhlY0JkVWVUZXNwTkpwWDlsRFdtM29Mb2VWNDRiSEdGNGNybzJqc2lFV1pXdDZkamVQR0p6M2xmc3pyQklfWWpGSC1LWUdmQ3VXczhoVW5uWjdUWFItam1fY0hoLXdNdExvblhn?oc=5",
      "source": "FlipItMoney",
      "published": 1797178259,
-     "text": "Biotech CEO of Indian origin funds US scholarship in father's honour FlipItMoney"
+     "text": "Biotech CEO of Indian origin funds US scholarship in father's honour FlipItMoney",
+     "summary_th": "ซีอีโอบริษัทไบโอเทคเชื้อสายอินเดียตั้งทุนการศึกษาในสหรัฐฯ เพื่อเป็นเกียรติแก่พ่อของตน",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "scholarship",
+      "biotech"
+     ],
+     "entities": [
+      "FlipItMoney"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "b8101528a361",
@@ -2598,7 +2940,18 @@
      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQY2VzTXJPQktSOE4tMVJTUW5wVlRBOXk3aGk3bmo1d2lzbE5MOFNIMVJjVVd3TUpxUHg3V24xVnAybjFGb3pWMUdGc3B6bkdmRjU4R0FITDVaWVNTWFZXWE1YNnozalRkWlUtT0FjS3BNZGZBQXY4TThCMGdSdzUtcnAyOHVUUkJOSDByWUJ2RDlxWDN3aTg1Vi1qRXhQY2ZpcW9hZ0t4NTQ0OThIUlMxT0pzOUNUNU5EbGNYc0JfQmVPMXBGVEN1ci0talZVS0ZRRXhHZkViakdCVENpT2wzdUdaZzlHOGVXQjlnQ01tRXJUeDh6dm5Vek9NRnR4TURhTUo5Z09PcW1tcEhvYzcwYWxFd0RBNXh3TkRDSjhJTmVyaW1XaU5kN1gxdjBQaThZcWxueE1abXZIMFVGUm1tT1B3Yk9KcWp1QkQwWkxmMXY5QQ?oc=5",
      "source": "Belfast Telegraph",
      "published": 1797174000,
-     "text": "‘We didn’t know if Zion would see another Christmas’: Mum of boy diagnosed with stage four neuroblastoma as a tot amazed as he celebrates five years free of cancer Belfast Telegraph"
+     "text": "‘We didn’t know if Zion would see another Christmas’: Mum of boy diagnosed with stage four neuroblastoma as a tot amazed as he celebrates five years free of cancer Belfast Telegraph",
+     "summary_th": "เด็กชายที่เคยตรวจพบมะเร็งระยะที่ 4 (neuroblastoma) ตอนยังเป็นเด็กวัยเตาะแตะ ฉลองการปลอดมะเร็งครบ 5 ปี",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "neuroblastoma",
+      "pediatric cancer"
+     ],
+     "entities": [
+      "Belfast Telegraph"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "0688394e3e9b",
@@ -2606,7 +2959,21 @@
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZnV5SEV1TWYyWDQzeDdVVTc4N1c3b3owWWZlOEM0QnVmZnFBeElodHhZOUxyalhzV2xZbTZ3V25oUzlMUDFfbDFLME1weXhvcFF4dnlSMkxGNEJuRktrbjM0OFkwUGlCVVR0ZzFNbm9wa20wUDlGVzN5YXZ0SDNuSXpaVDM4eGRfLVlFSVMzR185Z3RJTm9Xa0hjaVlfX2Z5Z0tOazNJOE5sV3Jl?oc=5",
      "source": "TODAY.com",
      "published": 1797173894,
-     "text": "Woman Diagnosed With Stage 3 Breast Cancer at 49 Recalls First Symptoms: ‘Just Not Right’ TODAY.com"
+     "text": "Woman Diagnosed With Stage 3 Breast Cancer at 49 Recalls First Symptoms: ‘Just Not Right’ TODAY.com",
+     "summary_th": "หญิงวัย 49 ปีที่ตรวจพบมะเร็งเต้านมระยะที่ 3 เล่าอาการแรกที่รู้สึกว่า 'ไม่ปกติ'",
+     "importance": 1,
+     "numbers": [
+      "49",
+      "3"
+     ],
+     "tags": [
+      "breast cancer",
+      "symptoms"
+     ],
+     "entities": [
+      "TODAY.com"
+     ],
+     "model": "claude/routine"
     }
    ]
   }
