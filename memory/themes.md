@@ -93,7 +93,7 @@ MYR ชื่อย่อจริงคือ MYRG แก้ใน theme_stocks
 อัปเดต 2026-12-13 (2day): ปิด 11 ธ.ค. น้ำมันดิ่ง Brent -6% [CNBC](https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html) LNG -3.62% KMI -3.12% PTTEP -2.08% PTT -1.56% (2 วัน LNG -4.4% KMI -5.7%)
 อัปเดต 2026-12-13 (weekly): LNG -4.7% KMI -6.6% PTTEP -1.1% PTT -1.0% Brent -7.5% · [กาตาร์ฟื้น LNG ไม่ทันถึง 2029](https://oilprice.com/Energy/Natural-Gas/Qatar-LNG-Squeeze-to-Extend-into-2029.html) · [ท่อก๊าซสหรัฐลงทุนพุ่ง](https://oilprice.com/Energy/Natural-Gas/US-Gas-Pipeline-Boom-Fuels-Billions-in-New-Investment.html) (หนุน KMI) · ความเสี่ยงใหม่: น้ำมันเข้าโหมดล้นปี 2027 + หยุดยิงยูเครนช่วงเทศกาล หุ้นยังลงตามน้ำมัน
 
-## ชิปหน่วยความจำ (เริ่มเจอ 2026-10-08 · ล่าสุด 2026-12-13)
+## ชิปหน่วยความจำ (เริ่มเจอ 2026-10-08 · ล่าสุด 2026-12-15)
 ทำไม: AI ดูดหน่วยความจำ RAM ขาดและแพง ผู้ผลิตกำไรสถิติ
 หลักฐานจากข่าว: [Samsung กำไรสถิติ](https://www.cnbc.com/2026/10/08/samsung-q3-earnings.html) · [Intel/AMD กลับไป DDR4 เพราะ RAM แพง](https://www.theverge.com/games/1009140/ram-shortage-intel-amd-ddr4-comeback) · [Micron ร่วงจากข่าว OpenAI](https://www.marketwatch.com/story/micron-nvidia-and-ai-chip-stocks-fall-as-report-on-openais-revenue-causes-undue-concern-2a2bcf53) · 2026-11-29: ชิปจีนขึ้นวันเดียวสูงสุดเป็นประวัติการณ์ MU +7.6% [CNBC](https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html)
 | หุ้น | ตลาด | เกี่ยวยังไง | ที่มา |
@@ -127,6 +127,7 @@ MYR ชื่อย่อจริงคือ MYRG แก้ใน theme_stocks
 อัปเดต 2026-12-09 (2day): 7 ธ.ค. MU -6.73% SNDK -11.35% · 8 ธ.ค. MU -1.09% SNDK -0.56% งบ Micron สัปดาห์หน้าเป็นตัวชี้ [MarketWatch](https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3)
 อัปเดต 2026-12-13 (2day): 11 ธ.ค. MU +6.62% SNDK +0.19% SK Hynix -8.12% Samsung -5.89% งบ Micron/Oracle ใกล้ออก [IBD](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUFMVVZWRWMzc2FHdk96NDV3cFFETUVrM0tQbGlucVdYbFdVWjNlTktXak1ib3Z5S3dFbUt6UnNydTQtd2ZzWF9mZ2V4RHJLalhjNDBYMGZpQVFtUjB0cXlLdEFUbUJ3eGw4X1ZoVHJBRGkwNHl0Zk5wOWxpX25aUS1yTVc3OFhZQ0lQQmVsMDlXUjVSVXFENE04VG1kb3FUT0NaaU5SVk5wMmlTS2NuZ29zYzU?oc=5)
 อัปเดต 2026-12-13 (weekly): MU +4.1% แต่ SNDK -16.5% SK Hynix -7.0% Samsung -6.8% (SMH -3.1%) · [Samsung ซื้อ Modexus $14.5B ขยายระบบเย็น data center หุ้นลง](https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html) · [นักวิเคราะห์: Micron เตรียมซื้อหุ้นคืนครั้งใหญ่](https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf) · งบ Micron สัปดาห์หน้าคือตัวตัดสิน
+อัปเดต 2026-12-15 (2day): 14 ธ.ค. SK Hynix +2.23% Samsung -0.23% · รองบ Micron พฤหัส 17 ธ.ค. [MarketWatch](https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc) · ข่าวว่า Nvidia ลดเป้ารายได้ปี 2027 (ยังไม่ยืนยัน) [CNBC](https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html)
 
 ## โรงกลั่น/ดีเซลขาด (เริ่มเจอ 2026-10-14 · ล่าสุด 2026-12-13)
 ทำไม: ดีเซลตึงถึง 2027 ส่วนต่างราคาดีเซลกับน้ำมันดิบกว้าง รัฐเร่งกำลังกลั่น
