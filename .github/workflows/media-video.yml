@@ -40,6 +40,9 @@ jobs:
         if: hashFiles('assets/anchor.jpg') != ''
         continue-on-error: true
         run: |
+          # The runner ships a packages.microsoft.com apt source that now answers 403 and breaks apt-get update
+          # (and "playwright install --with-deps"). Nothing here needs it.
+          sudo rm -f $(grep -rl packages.microsoft.com /etc/apt/sources.list /etc/apt/sources.list.d/ 2>/dev/null) || true
           sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
           git clone --depth 1 https://github.com/Rudrabha/Wav2Lip "$RUNNER_TEMP/Wav2Lip"
           cd "$RUNNER_TEMP/Wav2Lip"
@@ -66,6 +69,9 @@ jobs:
 
       - name: Install
         run: |
+          # The runner ships a packages.microsoft.com apt source that now answers 403 and breaks apt-get update
+          # (and "playwright install --with-deps"). Nothing here needs it.
+          sudo rm -f $(grep -rl packages.microsoft.com /etc/apt/sources.list /etc/apt/sources.list.d/ 2>/dev/null) || true
           sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
           pip install -r requirements.txt playwright numpy edge-tts gTTS "opencv-python-headless<5"
           python -m playwright install --with-deps chromium
