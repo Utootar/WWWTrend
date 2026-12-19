@@ -1,0 +1,2489 @@
+{
+ "date": "2026-12-19",
+ "collected_at": "2026-12-19T07:31:13+07:00",
+ "models": [
+  "gemini/gemini-flash-latest",
+  "gemini/gemini-flash-lite-latest"
+ ],
+ "summary_failed": 25,
+ "prices": [
+  {
+   "symbol": "^GSPC",
+   "label": "S&P 500",
+   "close": 7301.3301,
+   "prev_close": 7196.6001,
+   "change_pct": 1.46,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "^IXIC",
+   "label": "Nasdaq",
+   "close": 24888.1797,
+   "prev_close": 24420.1797,
+   "change_pct": 1.92,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "^DJI",
+   "label": "Dow Jones",
+   "close": 49574.6289,
+   "prev_close": 48973.7891,
+   "change_pct": 1.23,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "^VIX",
+   "label": "VIX (ดัชนีความกลัว)",
+   "close": 17.39,
+   "prev_close": 20.38,
+   "change_pct": -14.67,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "^TNX",
+   "label": "บอนด์สหรัฐ 10 ปี (%)",
+   "close": 4.979,
+   "prev_close": 4.971,
+   "change_pct": 0.16,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "DX-Y.NYB",
+   "label": "ดัชนีดอลลาร์",
+   "close": 106.441,
+   "prev_close": 106.05,
+   "change_pct": 0.37,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "CL=F",
+   "label": "น้ำมัน WTI",
+   "close": 81.05,
+   "prev_close": 81.51,
+   "change_pct": -0.56,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "BZ=F",
+   "label": "น้ำมัน Brent",
+   "close": 88.23,
+   "prev_close": 89.66,
+   "change_pct": -1.59,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "GC=F",
+   "label": "ทองคำ (ดอลลาร์/ออนซ์)",
+   "close": 3675.1001,
+   "prev_close": 3734.6001,
+   "change_pct": -1.59,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "THB=X",
+   "label": "บาทต่อดอลลาร์",
+   "close": 34.03,
+   "prev_close": 33.97,
+   "change_pct": 0.18,
+   "as_of": "2026-12-18",
+   "currency": "THB"
+  },
+  {
+   "symbol": "SMH",
+   "label": "กองชิป SMH",
+   "close": 470.61,
+   "prev_close": 468.28,
+   "change_pct": 0.5,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "XLV",
+   "label": "กองสุขภาพ XLV",
+   "close": 178.04,
+   "prev_close": 177.8,
+   "change_pct": 0.13,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  }
+ ],
+ "theme_prices": [
+  {
+   "symbol": "GEV",
+   "label": "GE Vernova · ไฟฟ้าจาก AI",
+   "close": 817.66,
+   "prev_close": 805.2,
+   "change_pct": 1.55,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "POWL",
+   "label": "Powell Industries · ไฟฟ้าจาก AI",
+   "close": 166.88,
+   "prev_close": 165.72,
+   "change_pct": 0.7,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "FIX",
+   "label": "Comfort Systems · ไฟฟ้าจาก AI",
+   "close": 1217.38,
+   "prev_close": 1209.9301,
+   "change_pct": 0.62,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "CEG",
+   "label": "Constellation · ไฟฟ้าจาก AI",
+   "close": 273.67,
+   "prev_close": 268.03,
+   "change_pct": 2.1,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "VST",
+   "label": "Vistra · ไฟฟ้าจาก AI",
+   "close": 139.86,
+   "prev_close": 135.5,
+   "change_pct": 3.22,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "NEE",
+   "label": "NextEra · ไฟฟ้าจาก AI",
+   "close": 82.24,
+   "prev_close": 81.33,
+   "change_pct": 1.12,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "GULF.BK",
+   "label": "Gulf Energy · ไฟฟ้าจาก AI",
+   "close": 59.5,
+   "prev_close": 58.5,
+   "change_pct": 1.71,
+   "as_of": "2026-12-18",
+   "currency": "THB"
+  },
+  {
+   "symbol": "GPSC.BK",
+   "label": "GPSC · ไฟฟ้าจาก AI",
+   "close": 49.9,
+   "prev_close": 49.3,
+   "change_pct": 1.22,
+   "as_of": "2026-12-18",
+   "currency": "THB"
+  },
+  {
+   "symbol": "CAT",
+   "label": "Caterpillar · ไฟฟ้าจาก AI",
+   "close": 571.11,
+   "prev_close": 569.64,
+   "change_pct": 0.26,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "BE",
+   "label": "Bloom Energy · ไฟฟ้าจาก AI",
+   "close": 212.87,
+   "prev_close": 212.21,
+   "change_pct": 0.31,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "LNG",
+   "label": "Cheniere · LNG นอกอ่าวเปอร์เซีย",
+   "close": 306.63,
+   "prev_close": 305.67,
+   "change_pct": 0.31,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "KMI",
+   "label": "Kinder Morgan · LNG นอกอ่าวเปอร์เซีย",
+   "close": 32.53,
+   "prev_close": 31.79,
+   "change_pct": 2.33,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "PTTEP.BK",
+   "label": "PTTEP · LNG นอกอ่าวเปอร์เซีย",
+   "close": 139.0,
+   "prev_close": 139.0,
+   "change_pct": 0.0,
+   "as_of": "2026-12-18",
+   "currency": "THB"
+  },
+  {
+   "symbol": "PTT.BK",
+   "label": "PTT · LNG นอกอ่าวเปอร์เซีย",
+   "close": 37.6,
+   "prev_close": 37.3,
+   "change_pct": 0.8,
+   "as_of": "2026-12-18",
+   "currency": "THB"
+  },
+  {
+   "symbol": "005930.KS",
+   "label": "Samsung · ชิปหน่วยความจำ",
+   "close": 178100.0,
+   "prev_close": 179000.0,
+   "change_pct": -0.5,
+   "as_of": "2026-12-18",
+   "currency": "KRW"
+  },
+  {
+   "symbol": "MU",
+   "label": "Micron · ชิปหน่วยความจำ",
+   "close": 806.37,
+   "prev_close": 859.81,
+   "change_pct": -6.22,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "000660.KS",
+   "label": "SK Hynix · ชิปหน่วยความจำ",
+   "close": 1225000.0,
+   "prev_close": 1224000.0,
+   "change_pct": 0.08,
+   "as_of": "2026-12-18",
+   "currency": "KRW"
+  },
+  {
+   "symbol": "SNDK",
+   "label": "Sandisk · ชิปหน่วยความจำ",
+   "close": 92.32,
+   "prev_close": 96.55,
+   "change_pct": -4.38,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "DK",
+   "label": "Delek US · โรงกลั่น/ดีเซล",
+   "close": 56.24,
+   "prev_close": 53.96,
+   "change_pct": 4.23,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "VLO",
+   "label": "Valero · โรงกลั่น/ดีเซล",
+   "close": 357.36,
+   "prev_close": 347.49,
+   "change_pct": 2.84,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "MPC",
+   "label": "Marathon Petroleum · โรงกลั่น/ดีเซล",
+   "close": 359.81,
+   "prev_close": 353.0,
+   "change_pct": 1.93,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "TOP.BK",
+   "label": "Thai Oil · โรงกลั่น/ดีเซล",
+   "close": 53.75,
+   "prev_close": 53.0,
+   "change_pct": 1.42,
+   "as_of": "2026-12-18",
+   "currency": "THB"
+  },
+  {
+   "symbol": "XOM",
+   "label": "ExxonMobil · โรงกลั่น/ดีเซล",
+   "close": 154.31,
+   "prev_close": 150.13,
+   "change_pct": 2.78,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "CVX",
+   "label": "Chevron · โรงกลั่น/ดีเซล",
+   "close": 200.57,
+   "prev_close": 196.74,
+   "change_pct": 1.95,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "CRWD",
+   "label": "CrowdStrike · ไซเบอร์ยุค AI",
+   "close": 255.14,
+   "prev_close": 241.1,
+   "change_pct": 5.82,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "PANW",
+   "label": "Palo Alto Networks · ไซเบอร์ยุค AI",
+   "close": 487.45,
+   "prev_close": 465.99,
+   "change_pct": 4.61,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "FTNT",
+   "label": "Fortinet · ไซเบอร์ยุค AI",
+   "close": 189.82,
+   "prev_close": 179.48,
+   "change_pct": 5.76,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "BE8.BK",
+   "label": "Beryl 8 Plus · ไซเบอร์ยุค AI",
+   "close": 3.88,
+   "prev_close": 3.88,
+   "change_pct": 0.0,
+   "as_of": "2026-12-18",
+   "currency": "THB"
+  },
+  {
+   "symbol": "AMGN",
+   "label": "Amgen · สุขภาพ/ยาผลทดลองเด่น",
+   "close": 475.54,
+   "prev_close": 471.95,
+   "change_pct": 0.76,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "MRK",
+   "label": "Merck · สุขภาพ/ยาผลทดลองเด่น",
+   "close": 136.02,
+   "prev_close": 137.89,
+   "change_pct": -1.36,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "NVO",
+   "label": "Novo Nordisk · สุขภาพ/ยาผลทดลองเด่น",
+   "close": 38.49,
+   "prev_close": 40.21,
+   "change_pct": -4.28,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "LLY",
+   "label": "Eli Lilly · สุขภาพ/ยาผลทดลองเด่น",
+   "close": 1315.0,
+   "prev_close": 1325.0,
+   "change_pct": -0.75,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "BDMS.BK",
+   "label": "Bangkok Dusit Medical · สุขภาพ/ยาผลทดลองเด่น",
+   "close": 20.55,
+   "prev_close": 20.55,
+   "change_pct": 0.0,
+   "as_of": "2026-12-18",
+   "currency": "THB"
+  }
+ ],
+ "categories": [
+  {
+   "key": "us_stocks",
+   "label": "หุ้นสหรัฐ",
+   "items": [
+    {
+     "id": "65afb7f0bacb",
+     "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+     "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+     "source": "CNBC Top News",
+     "published": 1797636923,
+     "text": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+     "summary_th": "ทหารสหรัฐฯ ถูกตัดสินว่ามีความผิดฐานฉ้อโกงทางอิเล็กทรอนิกส์กรณีเดิมพันบน Polymarket เกี่ยวกับการบุกตรวจค้น Maduro โดยเขาพ้นผิดในข้อหาอื่นอีก 4 ข้อหา",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "legal",
+      "polymarket"
+     ],
+     "entities": [
+      "Gannon Ken Van Dyke",
+      "Maduro",
+      "Polymarket"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "af7d21ae5506",
+     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+     "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053",
+     "source": "MarketWatch",
+     "published": 1797636720,
+     "text": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
+     "summary_th": "ผู้บริโภคแสดงความกังวลว่าเอไออาจถูกใช้โจมตีทางไซเบอร์ต่อธนาคารและสถาบันการเงินจนส่งผลกระทบต่อบัญชีเงินฝาก",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "cybersecurity",
+      "ai"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "b57dd7cbb6fb",
+     "title": "Qualigen Therapeutics, Inc. reports receipt of Nasdaq minimum bid price notice and files amended preferred stock terms",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcVl3WnVJR2JFV1ZVU3dtQWFiMW44QXl3YlRQYVc2U2tlakFhNEp6WHJLNUJhNHhzNkNNOUxSRE02aTJyOVl2N05Ud0k0clF4bnpGWmdaYzdBZF9zeEM4MWZ4bi1oV3d4aGthMjgzT0JhcTFPM2R0MGZCUXplT1lyd1NwOElBVHdRcDlUcXIwSTl1YWZ0SXBWNTZGem1zU1d4TlBXN0lOVWVuWkpKUlAtZ3d5VUlhUQ?oc=5",
+     "source": "Nasdaq",
+     "published": 1797639540,
+     "text": "Qualigen Therapeutics, Inc. reports receipt of Nasdaq minimum bid price notice and files amended preferred stock terms Nasdaq",
+     "summary_th": "Qualigen Therapeutics ได้รับหนังสือแจ้งเตือนราคาเสนอซื้อขั้นต่ำจาก Nasdaq พร้อมยื่นแก้ไขข้อกำหนดหุ้นบุริมสิทธิ",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "nasdaq",
+      "stock compliance"
+     ],
+     "entities": [
+      "Qualigen Therapeutics, Inc.",
+      "Nasdaq"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "3946dec56fcd",
+     "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
+     "link": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
+     "source": "CNBC Top News",
+     "published": 1797635646,
+     "text": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
+     "summary_th": "Jim Cramer จาก CNBC แบ่งปันบทเรียนการลงทุนสองข้อที่ได้เรียนรู้จากการทำงานในวอลล์สตรีทหลายทศวรรษ",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "investing"
+     ],
+     "entities": [
+      "Jim Cramer",
+      "CNBC",
+      "Wall Street"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "685de7052f10",
+     "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+     "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda",
+     "source": "MarketWatch",
+     "published": 1797635520,
+     "text": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
+     "summary_th": "ราคาหุ้น Anthropic พุ่งสูงขึ้นจนมูลค่ากิจการทะลุ 2 ล้านล้านดอลลาร์ โดยมีบริษัทสหรัฐฯ เพียง 7 แห่งที่เคยมีมูลค่าตลาดระดับนี้",
+     "importance": 3,
+     "numbers": [
+      "$2 trillion"
+     ],
+     "tags": [
+      "anthropic",
+      "valuation",
+      "tech stocks"
+     ],
+     "entities": [
+      "Anthropic"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "1ea8c780b26f",
+     "title": "NBT Bancorp Inc. Enters into Amendments to Executive Employment Agreements",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNekRydzNOWDhQdzhNUGktSnZzeGQzMnZtUHEzQVp4WEtIRDB5M3NWeTFIZDBZQU11N2pWdUVoVjNUbWMzWnZoRXdSdFB0MzJ4ZVdTVWhxVWcyZEZPNFRFcDFwTFR1TXQwRC1iNGVwVjhTMDBMd3dDVVFfRUE3N0RMQ2pjNG5mUjhIQkw2TklWekhHZG1vUzFuaGMzNXZEZw?oc=5",
+     "source": "Nasdaq",
+     "published": 1797639540,
+     "text": "NBT Bancorp Inc. Enters into Amendments to Executive Employment Agreements Nasdaq",
+     "summary_th": "NBT Bancorp ประกาศแก้ไขสัญญาการจ้างงานของผู้บริหาร",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "employment agreement",
+      "banking"
+     ],
+     "entities": [
+      "NBT Bancorp Inc.",
+      "Nasdaq"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "f9e77a10ff05",
+     "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+     "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+     "source": "CNBC Top News",
+     "published": 1797633783,
+     "text": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+     "summary_th": "อัตราต่อรองในตลาดคาดการณ์เรื่อง Howard Lutnick จะพ้นตำแหน่งรัฐมนตรีพาณิชย์ปรับตัวลดลง หลังเข้าชี้แจงต่อวุฒิสภาเรื่องการควบคุมส่งออกชิปของสหรัฐฯ",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "us commerce",
+      "chip export controls"
+     ],
+     "entities": [
+      "Howard Lutnick",
+      "Donald Trump",
+      "Senate"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "86fa352b2231",
+     "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+     "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee",
+     "source": "MarketWatch",
+     "published": 1797631260,
+     "text": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+     "summary_th": "BofA ระบุว่าหุ้นกลุ่มความปลอดภัยทางไซเบอร์เป็นกลุ่มที่พร้อมเติบโตในแทบทุกสถานการณ์ เนื่องจากความต้องการใช้งานยังคงอยู่แม้การลงทุน AI จะชะลอตัว",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "cybersecurity",
+      "bofa",
+      "ai"
+     ],
+     "entities": [
+      "BofA"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "7469d451b2ad",
+     "title": "Revvity: 3 Key Takeaways for Long-Term Investors",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVHN1bG1CaTZyb01VcXc0UWdkUTJIZVlOdUxTQUY1Uy12c29tS0Z5dHRzUG5HS1BIZTJwQzJSWVVXVmYxWmw4ekt2ZGdNUjEtVzI1dm8wMEk4emNVbGU0ai1xUDFEYjRmY2ZjMHM1dS1McVRzTjlva3VtVl9MeFd6WQ?oc=5",
+     "source": "Nasdaq",
+     "published": 1797639000,
+     "text": "Revvity: 3 Key Takeaways for Long-Term Investors Nasdaq",
+     "summary_th": "บทวิเคราะห์นำเสนอประเด็นสำคัญ 3 ข้อสำหรับนักลงทุนระยะยาวในหุ้น Revvity",
+     "importance": 0,
+     "numbers": [
+      "3"
+     ],
+     "tags": [
+      "investing",
+      "stocks"
+     ],
+     "entities": [
+      "Revvity",
+      "Nasdaq"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "3f6d47e6f2b9",
+     "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+     "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+     "source": "CNBC Top News",
+     "published": 1797632020,
+     "text": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+     "summary_th": "หุ้น Anthropic พุ่งขึ้น 12% ปิดตลาดด้วยมูลค่าสูงกว่า 2 ล้านล้านดอลลาร์เป็นครั้งแรก หลังเข้าจดทะเบียนใน Nasdaq เมื่อเดือนพฤศจิกายน",
+     "importance": 3,
+     "numbers": [
+      "12%",
+      "$2 trillion"
+     ],
+     "tags": [
+      "anthropic",
+      "nasdaq",
+      "tech stocks"
+     ],
+     "entities": [
+      "Anthropic",
+      "Nasdaq"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "e7553614bec4",
+     "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+     "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34",
+     "source": "MarketWatch",
+     "published": 1797630420,
+     "text": "Nvidia’s stock performance ranks second-to-last in a major chip index for the year.",
+     "summary_th": "ผลการดำเนินงานของหุ้น Nvidia ร่วงลงมาอยู่อันดับรองสุดท้ายในดัชนีชิปหลักสำหรับปีนี้",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "nvidia",
+      "semiconductors"
+     ],
+     "entities": [
+      "Nvidia"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "9e0b10860983",
+     "title": "Alliant Energy Corporation Enters into Fifth Amendment to Master Credit Agreement",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWEV1UUwtS1ktNm1PYUFicVNGVHU5ai1mSUhVSW5YbXNYNi1fa1ZzbExQVm5FTjh5R3dSTjZ4Qld1TlVwVGt0SG9VUUd2YkI3ZmlKX3lCZnR0NmN2VlRxX0VaRFBKYjJrRjZLUzhNeFU2UUl4NjRBeXd5WjNnLWhVLS1mb2VCZTI4MWZjZ0lJdXRVbFg3RW5Jb0dwVTl0M3cyeFVSS3lpM0g?oc=5",
+     "source": "Nasdaq",
+     "published": 1797638940,
+     "text": "Alliant Energy Corporation Enters into Fifth Amendment to Master Credit Agreement Nasdaq",
+     "summary_th": "Alliant Energy เข้าทำสัญญาแก้ไขเพิ่มเติมครั้งที่ 5 ในสัญญาเครดิตหลัก",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "credit agreement",
+      "utilities"
+     ],
+     "entities": [
+      "Alliant Energy Corporation",
+      "Nasdaq"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "c8d402093352",
+     "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+     "link": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+     "source": "CNBC Top News",
+     "published": 1797630447,
+     "text": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
+     "summary_th": "มีการยื่นฟ้องร้องเพื่อยกเลิกคำสั่งของทรัมป์ที่เปลี่ยนชื่อทะเลสาบออนแทรีโอเป็น 'Lake America' ท่ามกลางความตึงเครียดทางการค้ากับแคนาดา",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "us-canada",
+      "lawsuit"
+     ],
+     "entities": [
+      "Donald Trump",
+      "Lake Ontario",
+      "Lake America",
+      "Canada"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "fd055693dd9c",
+     "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
+     "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1",
+     "source": "MarketWatch",
+     "published": 1797629820,
+     "text": "One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation.",
+     "summary_th": "หุ้นกัญชาร่วงลงหลังผู้พิพากษา DEA แนะนำไม่ให้ปรับลดระดับกัญชาเพื่อสันทนาการ ส่งผลให้กองทุน ETF กัญชากองหนึ่งลดลง 25% ในวันศุกร์",
+     "importance": 2,
+     "numbers": [
+      "25%"
+     ],
+     "tags": [
+      "marijuana stocks",
+      "etf",
+      "dea"
+     ],
+     "entities": [
+      "DEA"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "49b428e8b9bb",
+     "title": "NASDAQ Index, SP500, Dow Jones Forecasts – NASDAQ Rallies Despite Micron’s Pullback",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcGJtRzFvNE90RG92ci1FMXEtZkR5aUJLN2p5NlY1ajVFdGhOaEFmR3I4ckpzakN0a2Fla204NTBrRFlvN1J4ejJpUFVWU204SHNuRGRRcDhaRWlNVDgyckxoZzlneGJfcGEzOEdDT0ctNTBEdjN4OEtjRF9ZMXpOM1VYWFV4QkxidEVrUVQtYWZtS2dKa2U0RHlCTHRnLVd6NjVoYjhHdVVLZGhrdzVlcThhb3FZNnp3UktHWVM4THNsQkV4VnYzUQ?oc=5",
+     "source": "FXEmpire",
+     "published": 1797638508,
+     "text": "NASDAQ Index, SP500, Dow Jones Forecasts – NASDAQ Rallies Despite Micron’s Pullback FXEmpire",
+     "summary_th": "ดัชนี NASDAQ ปรับตัวขึ้นแม้หุ้น Micron จะปรับฐานลง ท่ามกลางการคาดการณ์ตลาดของดัชนี NASDAQ, SP500 และ Dow Jones",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "nasdaq",
+      "sp500",
+      "dow jones"
+     ],
+     "entities": [
+      "NASDAQ",
+      "SP500",
+      "Dow Jones",
+      "Micron"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "ef99be9b5147",
+     "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+     "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+     "source": "CNBC Top News",
+     "published": 1797629885,
+     "text": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
+     "summary_th": "กระทรวงพาณิชย์สหรัฐฯ ขึ้นบัญชีดำ Megaspeed Indonesia และหน่วยงานอื่นอีกหลายสิบแห่ง ท่ามกลางประเด็นวิจารณ์เรื่องการส่งต่อชิป Nvidia ขั้นสูงไปยังจีน",
+     "importance": 3,
+     "numbers": [],
+     "tags": [
+      "commerce blacklist",
+      "export controls",
+      "nvidia"
+     ],
+     "entities": [
+      "Megaspeed Indonesia",
+      "Lutnick",
+      "Nvidia",
+      "Commerce Department",
+      "China"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "f0cf7ab06bc4",
+     "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
+     "link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74",
+     "source": "MarketWatch",
+     "published": 1797626820,
+     "text": "You’ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
+     "summary_th": "ราคาหุ้น Perella Weinberg ร่วงลงอย่างหนัก เผยให้เห็นความเสี่ยงที่สถาบันการเงินในวอลล์สตรีทเผชิญจากการสูญเสียผู้สร้างรายได้หลักในปี 2026",
+     "importance": 1,
+     "numbers": [
+      "2026"
+     ],
+     "tags": [
+      "investment banking",
+      "wall street"
+     ],
+     "entities": [
+      "Perella Weinberg",
+      "Wall Street"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "d4eac77c8c44",
+     "title": "Why Quantinuum Stock Popped on Friday",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55MUdwaGh4LS1HWHRNVko2bTdxZF81ZVdFa20yZ2dtdkphTGZ4Zm5vMzkwbWVWWHFTQ3NfSlVzekNHZ2oteVlPR19IbVQ2LUIwTUlXWThMS2Joc1lFSmR3eTFKVTh6RmIyem5VTjEwUzdtaDEz?oc=5",
+     "source": "Nasdaq",
+     "published": 1797638460,
+     "text": "Why Quantinuum Stock Popped on Friday Nasdaq",
+     "summary_th": "ราคาหุ้น Quantinuum ปรับตัวเพิ่มขึ้นเมื่อวันศุกร์",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "quantinuum",
+      "stocks"
+     ],
+     "entities": [
+      "Quantinuum",
+      "Nasdaq"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "0351a447dec7",
+     "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+     "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+     "source": "CNBC Top News",
+     "published": 1797629254,
+     "text": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+     "summary_th": "Micron คาดว่ารายได้ในไตรมาสปัจจุบันจะเพิ่มขึ้นเกือบสามเท่าเมื่อเทียบเป็นรายปี และยังไม่มีสัญญาณชะลอตัวในการพัฒนาโครงสร้างพื้นฐาน AI",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "micron",
+      "semiconductors",
+      "ai"
+     ],
+     "entities": [
+      "Micron"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "ce16d9342e11",
+     "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+     "link": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe",
+     "source": "MarketWatch",
+     "published": 1797618300,
+     "text": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they’re working out how to make money doing it.",
+     "summary_th": "แอปพลิเคชันรูปแบบใหม่ในจีนที่ให้บุคคลอื่นช่วยยับยั้งการซื้อของตามอารมณ์มีผู้ลงทะเบียนใช้งานแล้วกว่า 1 ล้านคน",
+     "importance": 1,
+     "numbers": [
+      "1 million"
+     ],
+     "tags": [
+      "apps",
+      "china",
+      "consumer"
+     ],
+     "entities": [
+      "China"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "4bb6ac23e74d",
+     "title": "SentinelOne, Inc. Reports Director Resignation and Board Committee Appointments",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZG5aTGt4M181dm9WTHoxS3NNRUFvQmFXSWFab0Y4TldCREFTdDYwbGJ0ajlJcTJ6Qm5DWGtfVExHZFQ4cmlTUGV5c0FUQWVwcG14aC1NUTc0QXI0ZjZpUVAzR0hLQjFHRjNNajduRmVxMExzN3NhVlRQM2NCQ0dXbl9XZ29NaVVqM21JOFVPenppNjZDQmlkeWoyNHduNndZa1oyWWZLbndVZzJqRXc?oc=5",
+     "source": "Nasdaq",
+     "published": 1797637680,
+     "text": "SentinelOne, Inc. Reports Director Resignation and Board Committee Appointments Nasdaq",
+     "summary_th": "SentinelOne, Inc. รายงานการลาออกของกรรมการบริษัท พร้อมทั้งการแต่งตั้งคณะกรรมการชุดย่อยของบอร์ดบริหาร",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "management",
+      "corporate"
+     ],
+     "entities": [
+      "SentinelOne, Inc.",
+      "Nasdaq"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "c7662c6f74b8",
+     "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+     "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+     "source": "CNBC Top News",
+     "published": 1797629166,
+     "text": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+     "summary_th": "Micron ทุ่มเม็ดเงินลงทุน 1 แสนล้านดอลลาร์ในชิป AI ในแถบ Rust Belt ของรัฐนิวยอร์ก ท่ามกลางการขยายตัวของเทคโนโลยี AI",
+     "importance": 2,
+     "numbers": [
+      "$100 billion"
+     ],
+     "tags": [
+      "ai chips",
+      "semiconductors",
+      "investment"
+     ],
+     "entities": [
+      "Micron",
+      "New York"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "2b05b4885930",
+     "title": "US stocks surge over 1% as S&P 500 closes above 7,300",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU3pwV05OU1dwaUQ0dldac3FxOEd2ejNURWhwd2dsSFlVcm5TMHVyY1E1TE50ZGFobmlOY1lPS2pTNFNGYjQ0WTRCa1M3elB4QlFoUVdmZmpNMl9Lcl91YXpOa09PenFQY2RtZGFGTmVtdFJkQ0ZoZUItNWdKZVVyci1vS0liSFVrbnNic25PN3MzZw?oc=5",
+     "source": "Anadolu Ajansı",
+     "published": 1797637341,
+     "text": "US stocks surge over 1% as S&P 500 closes above 7,300 Anadolu Ajansı",
+     "summary_th": "หุ้นสหรัฐฯ ปรับตัวพุ่งขึ้นมากกว่า 1% โดยดัชนี S&P 500 ปิดตลาดเหนือระดับ 7,300 จุด",
+     "importance": 3,
+     "numbers": [
+      "1%",
+      "7,300"
+     ],
+     "tags": [
+      "us stocks",
+      "s&p 500"
+     ],
+     "entities": [
+      "S&P 500"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "8de84418be7a",
+     "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+     "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+     "source": "CNBC Top News",
+     "published": 1797624415,
+     "text": "Iran's Revolutionary Guards Navy on Wednesday declared a \"new phase\" of management of the strategically vital Strait of Hormuz.",
+     "summary_th": "ราคาน้ำมันปรับขึ้นมากกว่า 5% ในสัปดาห์นี้ หลังการโจมตีเรือบรรทุกน้ำมันของอิหร่านขยายวงออกไปนอกช่องแคบฮอร์มุซ",
+     "importance": 2,
+     "numbers": [
+      "5%"
+     ],
+     "tags": [
+      "oil",
+      "energy",
+      "iran"
+     ],
+     "entities": [
+      "Iran's Revolutionary Guards Navy",
+      "Strait of Hormuz"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "fd3dbc40a8ec",
+     "title": "S&P 500 futures price on December 21, 2026",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZWtvU3gwd1k3bDFPYkJ0ZHgyUVdFYTl0UjFybzJwNVNGaXRHMkhsek1jZzVhdlBITmFsWUdGRGhlMTliTG1sTVZpME1CZmxucGZVWHhxU1ZxME9DWmRqUkNHSVpMbnBzZ2hfbnFKRnBjWEhma2JSZEJka0QwZWVfMXNuYkh1LTVQOGlidG8zRVVLWXB3ZnFrWURRcG1hSFpfUEQ3dEIyMGJRQTdYSDNvY0QtWXRDMXAx?oc=5",
+     "source": "Robinhood",
+     "published": 1797637312,
+     "text": "S&P 500 futures price on December 21, 2026 Robinhood",
+     "summary_th": "ราคาฟิวเจอร์สของดัชนี S&P 500 ณ วันที่ 21 ธันวาคม 2026 บน Robinhood",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "s&p 500 futures"
+     ],
+     "entities": [
+      "S&P 500",
+      "Robinhood"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    }
+   ]
+  },
+  {
+   "key": "macro",
+   "label": "เศรษฐกิจโลกและนโยบาย",
+   "items": [
+    {
+     "id": "016037987418",
+     "title": "Late Christmas shopping surge 'essential' says retail association",
+     "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "published": 1797634902,
+     "text": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+     "summary_th": "สมาคมค้าปลีกสก็อตแลนด์ระบุว่าการค้าได้รับผลกระทบจากวิกฤตค่าครองชีพ",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "retail",
+      "cost of living"
+     ],
+     "entities": [
+      "Scottish Retail Consortium"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "5235b0ec7e22",
+     "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+     "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": 1797640139,
+     "text": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+     "summary_th": "ผู้ป่วยโรคมะเร็งในเคนยาเผชิญภาระทางการเงิน โดยข้อตกลงจัดหายาถูกลงจะช่วยผู้ป่วยได้บางส่วน",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "health",
+      "kenya"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "f3a719ea1b62",
+     "title": "Tariffs, investment, and the missing trade collapse",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVEJKQjE3MUY3UHA2YUFQaDg5ZVlJWF8tZk5nUUhnZGRPNFYyeTdQeFJnVG52NHdQdm56UFZMVWNObXdwaDdhTnQ3MXRwRDZCZkhkYzBENFllNHVWSVdsQWtsUWYzWUxTY1hRYlRiVldHM1gwcWo4MG5leXZPb3lZSEFn?oc=5",
+     "source": "CEPR",
+     "published": 1797638605,
+     "text": "Tariffs, investment, and the missing trade collapse CEPR",
+     "summary_th": "รายงานเกี่ยวกับภาษีศุลกากร การลงทุน และการล่มสลายของการค้าที่หายไป",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "tariffs",
+      "trade",
+      "investment"
+     ],
+     "entities": [
+      "CEPR"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "9300250b8464",
+     "title": "Gas bills to rise by £237 a year from January",
+     "link": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "published": 1797629185,
+     "text": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
+     "summary_th": "ค่าแก๊สของ Isle of Man Energy จะปรับขึ้น 26.5% หรือ £237 ต่อปี เริ่มตั้งแต่เดือนมกราคม",
+     "importance": 2,
+     "numbers": [
+      "£237",
+      "26.5%"
+     ],
+     "tags": [
+      "energy",
+      "tariffs"
+     ],
+     "entities": [
+      "Isle of Man Energy"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "9d3aae27a893",
+     "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+     "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": 1797639950,
+     "text": "The newly unsealed court testimony also details the suspect's alleged motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+     "summary_th": "ริฮานน่าให้การในศาลถึงเหตุการณ์ที่มีเสียงปืนยิงเข้าบ้านพักในลอสแอนเจลิส",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "crime",
+      "court"
+     ],
+     "entities": [
+      "Rihanna",
+      "ChatGPT"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "af750f2c8eae",
+     "title": "Judge forbids Trump administration from sending immigrants to Guantánamo Bay",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQlZ5S255ZEhma2hNZTlaekxYandoS2trRmJtbml2bEVRM2x6Q2hqWFBQN2F4M1JwRXRCMlpvbS05VXlNSHhLdEdzY2xNTmJDbmw1bWRWUGJJUHp1MGY1TEY2b3ZWZDdUeEtUWHlTY245dlZzY1FLRnIwV0hGNGhwZVgtSFFMVjNLS3F2T2RZOHBETWRQbEpjVm5KZnNfMGxfNUtlU1dXUGxIYlpFalhxUnl3bzQtb0V0?oc=5",
+     "source": "The Washington Post",
+     "published": 1797638533,
+     "text": "Judge forbids Trump administration from sending immigrants to Guantánamo Bay The Washington Post",
+     "summary_th": "ผู้พิพากษาสั่งห้ามฝ่ายบริหารของทรัมป์ส่งผู้อพยพไปยังอ่าวกวนตานาโม",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "immigration",
+      "legal",
+      "politics"
+     ],
+     "entities": [
+      "Guantanamo Bay",
+      "Trump administration"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "bfd1f8c4c39e",
+     "title": "Bee Network fares frozen for whole of 2027",
+     "link": "https://www.bbc.co.uk/news/articles/cm5y11nd32xko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "published": 1797609289,
+     "text": "Mayor Bev Craig says the freeze will make a \"big difference\" for people struggling with the cost of living.",
+     "summary_th": "มีการตรึงค่าโดยสาร Bee Network ตลอดทั้งปี 2027 เพื่อช่วยเหลือผู้ที่ประสบปัญหาค่าครองชีพ",
+     "importance": 1,
+     "numbers": [
+      "2027"
+     ],
+     "tags": [
+      "transport",
+      "fares",
+      "cost of living"
+     ],
+     "entities": [
+      "Bee Network",
+      "Bev Craig"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "c063edf98118",
+     "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+     "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": 1797639159,
+     "text": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+     "summary_th": "ทหารสหรัฐฯ ถูกตัดสินว่ามีความผิดฐานฉ้อโกงทางโทรคมนาคมในการเดิมพัน 400,000 ดอลลาร์เรื่องการขับไล่มาดูโร",
+     "importance": 1,
+     "numbers": [
+      "$400,000"
+     ],
+     "tags": [
+      "fraud",
+      "court"
+     ],
+     "entities": [
+      "Gannon Ken Van Dyke",
+      "Maduro"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "3fa81e3361da",
+     "title": "US Fintech Weekly: Fiserv Expands Amex Pact and Quantum Defense as Inflation Pressures Lenders",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPc1lOUlBwMkp0ZHNaUS1BejFrUy1McWV4UnpoNXVOc21hRUZZSzd1X1UyQ1RTMUtYU0tIWDlWQlpZSm42VlBjb1l5OWxYYXRIa0Z1NWYzMVNBc0ZMNmJFMDl4VnBtaV91RWRoVjNBQktZRFFneXdPQzNpTTNJenpoTDhpaW04SU82NWJuLWk0M3ByTmg0NDlyd0g4MUZiT2NSeUJSaVpDTU5BckpxbGRxUVVQY2NBNnFVVUJ4TG11eVF1MmhnRFJ1T2ZneEtmUzBzNVdHX0VHTXJoRl9PeDFDUUdWZ1J5cVJPd1E?oc=5",
+     "source": "TradingView",
+     "published": 1797637896,
+     "text": "US Fintech Weekly: Fiserv Expands Amex Pact and Quantum Defense as Inflation Pressures Lenders TradingView",
+     "summary_th": "ฟิสเิอร์ฟขยายข้อตกลงกับอเม็กซ์ ท่ามกลางแรงกดดันด้านเงินเฟ้อต่อผู้ปล่อยกู้",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "fintech",
+      "inflation"
+     ],
+     "entities": [
+      "Fiserv",
+      "Amex"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "01cd84fd7f07",
+     "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+     "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "published": 1797581532,
+     "text": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+     "summary_th": "ญี่ปุ่นปรับขึ้นอัตราดอกเบี้ยอีกครั้ง ซึ่งเป็นการปรับขึ้นครั้งที่สามของปีนี้โดยธนาคารกลางญี่ปุ่น",
+     "importance": 2,
+     "numbers": [
+      "1989"
+     ],
+     "tags": [
+      "interest rates",
+      "boj",
+      "inflation"
+     ],
+     "entities": [
+      "BoJ",
+      "Japan"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "4b35dddc92d3",
+     "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+     "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": 1797638094,
+     "text": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+     "summary_th": "ลุยจิ มานจิโอเน่ ถูกตัดสินจำคุกมากกว่า 35 ปี จากคดีฆาตกรรมซีอีโอด้านการดูแลสุขภาพ",
+     "importance": 2,
+     "numbers": [
+      "35"
+     ],
+     "tags": [
+      "crime",
+      "sentencing"
+     ],
+     "entities": [
+      "Luigi Mangione",
+      "Brian Thompson"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "30341d96d472",
+     "title": "Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
+     "source": "Reuters",
+     "published": 1797636463,
+     "text": "Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally Reuters",
+     "summary_th": "ข้อมูลเงินเฟ้อเป็นประเด็นสำคัญในสัปดาห์ที่สั้นลงเนื่องในวันหยุด ขณะที่นักลงทุนคาดหวังการฟื้นตัว",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "wall street",
+      "inflation"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "530afba06bf7",
+     "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+     "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "published": 1797580101,
+     "text": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+     "summary_th": "อดีตซีอีโอ Theranos อย่างอลิซาเบธ โฮล์มส์ พยายามยื่นอุทธรณ์คำพิพากษาว่ามีความผิดฐานฉ้อโกง",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "fraud",
+      "legal"
+     ],
+     "entities": [
+      "Elizabeth Holmes",
+      "Theranos"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "c85842f0f44b",
+     "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+     "link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": 1797634919,
+     "text": "The Hong Kong activist's letters to friends have become a way to hold onto the city as his world stopped.",
+     "summary_th": "นักเคลื่อนไหวในฮ่องกงถูกตัดสินจำคุกเพิ่มอีก 10 ปี",
+     "importance": 1,
+     "numbers": [
+      "10"
+     ],
+     "tags": [
+      "activism",
+      "hong kong"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "159d47dc2708",
+     "title": "Import prices surged almost 10% over the last year. How will that impact inflation?",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSk1KQXVPV1QxaG1LejJoTjdNOWh2elFrckkwR1BpNXJ4Nm16RzdsblNKZHZ0ZTUyaTM0Y2dwczdVZ0h3cmtlNWlEYjduYV9lX1d5eXFXano1LUxRT1JjU2loMW9hT01FSzJzV3JjTEU5bHFMc2hfaHZ4d3RkV3cxWnVxZXBJY3ZoaGh2cXhVaEZ2QXBtTlhXVE50aXQxSGd3cnlCeEtR?oc=5",
+     "source": "Marketplace.org",
+     "published": 1797635958,
+     "text": "Import prices surged almost 10% over the last year. How will that impact inflation? Marketplace.org",
+     "summary_th": "ราคานำเข้าพุ่งขึ้นเกือบ 10% ในช่วงปีที่ผ่านมา ส่งผลกระทบต่ออัตราเงินเฟ้อ",
+     "importance": 1,
+     "numbers": [
+      "10%"
+     ],
+     "tags": [
+      "import prices",
+      "inflation"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    }
+   ]
+  },
+  {
+   "key": "oil",
+   "label": "น้ำมันและพลังงาน",
+   "items": [
+    {
+     "id": "2404e327732f",
+     "title": "Can Elon Musk Really Launch Millions of Data Centers into Space?",
+     "link": "https://oilprice.com/Energy/Energy-General/Can-Elon-Musk-Really-Launch-Millions-of-Data-Centers-into-Space.html",
+     "source": "OilPrice.com",
+     "published": 1797634800,
+     "text": "Elon Musk wants to build a million data centers in space by 2040, and the United States has already approved the launch of one million data rockets to help make that dream become a reality. Just how much energy and money will it take to power such a lofty goal? And where will it all come from? Data centers have quickly become the object of bipartisan hatred in the United States. They’re sprawling, noisy, ugly, and hike up electricity bills in the communities where they pop up. It’s no wonder that constituents and politicians alike are…",
+     "summary_th": "อีลอน มัสก์ วางแผนสร้างศูนย์ข้อมูลนับล้านแห่งในอวกาศภายในปี 2040 และสหรัฐฯ อนุมัติการปล่อยจรวดขนส่งศูนย์ข้อมูลแล้ว",
+     "importance": 1,
+     "numbers": [
+      "2040"
+     ],
+     "tags": [
+      "space",
+      "data centers",
+      "elon musk"
+     ],
+     "entities": [
+      "Elon Musk"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "1dec7b2c18e8",
+     "title": "Brent rises 6.2% in week to Dec 18 after tanker attacks",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ncFcxcWdtOHlDSmFRdEhnSWVMd1g4T2gzdFJpeGpEc0s4TUF5S3FCODFXS0lOVGxQSFdobFViWDBVU0FBMW1RWWxGWHpZRGE3ZzI5MDlkRm9aQXkyRDA0?oc=5",
+     "source": "Nation Thailand",
+     "published": 1797637980,
+     "text": "Brent rises 6.2% in week to Dec 18 after tanker attacks Nation Thailand",
+     "summary_th": "ราคาน้ำมันดิบเบรนท์ปรับตัวสูงขึ้น 6.2% ในรอบสัปดาห์สิ้นสุดวันที่ 18 ธันวาคม หลังเกิดเหตุโจมตีเรือบรรทุกน้ำมัน",
+     "importance": 2,
+     "numbers": [
+      "6.2%"
+     ],
+     "tags": [
+      "brent",
+      "oil prices",
+      "tanker attacks"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "3bbb89701638",
+     "title": "Houthis Claim Attacks on Two Saudi Oil Refineries",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
+     "source": "OilPrice.com",
+     "published": 1797629400,
+     "text": "Yemen's Houthis claimed attacks on two Saudi oil refineries, two power stations, and a natural gas plant on Friday. Saudi Arabia has confirmed an attack on an electricity distribution station in Jazan, but has not reported damage to either refinery or the gas plant. The group targeted a refinery and power station in Riyadh, Houthi military spokesman Yahya Saree said, along with another refinery and power station in Jazan, and the Hawiyah gas plant in the Eastern Province. The Houthis claimed the strikes caused fires and significant damage. Those…",
+     "summary_th": "กลุ่มฮูตีในเยเมนอ้างความรับผิดชอบในการโจมตีโรงกลั่นน้ำมันและสถานีไฟฟ้าของซาอุดีอาระเบียหลายแห่ง",
+     "importance": 3,
+     "numbers": [],
+     "tags": [
+      "houthis",
+      "oil refineries",
+      "saudi arabia"
+     ],
+     "entities": [
+      "Yahya Saree",
+      "Saudi Arabia"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "a918e8f66357",
+     "title": "South Bow to Take Over Grand Rapids Pipeline in $640MM Deal, Ending Legal Fight",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWjlhbHFERFAzWWI2WENUU3N3Z3ZKbnhhZzRXN2dTUEJCekRLNjl2RXAxREYtYlR4Rk5MMm5qRDFpRlRrVk9ublhVdGRLQkswZU9jUTVEUGJSeWRFdzIwVWlwc293WEJzS3ZiaW54WllNYy0zNkxZcDJmbExyajFXRkZIb2p2NUg3OHpOTi1PRTk5Nnd4MEJBZFd2NXppeGJTMGc?oc=5",
+     "source": "Hart Energy",
+     "published": 1797632012,
+     "text": "South Bow to Take Over Grand Rapids Pipeline in $640MM Deal, Ending Legal Fight Hart Energy",
+     "summary_th": "South Bow เข้าซื้อกิจการท่อส่งน้ำมัน Grand Rapids ในข้อตกลงมูลค่า 640 ล้านดอลลาร์ และยุติข้อพิพาททางกฎหมาย",
+     "importance": 2,
+     "numbers": [
+      "$640MM"
+     ],
+     "tags": [
+      "pipeline",
+      "acquisition",
+      "south bow"
+     ],
+     "entities": [
+      "South Bow",
+      "Grand Rapids"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "6a3064d5d2d8",
+     "title": "The Question Man’s Uncomfortable Truths About the Future of Energy",
+     "link": "https://oilprice.com/Energy/Energy-General/The-Question-Mans-Uncomfortable-Truths-About-the-Future-of-Energy.html",
+     "source": "OilPrice.com",
+     "published": 1797624000,
+     "text": "Not long ago, a financial prognosticator admitted that, statistically speaking, annual forecasts made by overpaid Wall Streeters were consistently way off the mark. So why do they do it? Because all their competitors do it? Well, despite that intro, it is year-end, and our in-house pundit. The Question Man (TQM) is ready to pontificate. Us— Could you talk about the future of oil? TQM—For the long term, easily. You could do it with a ruler. Swings in supply and demand in the short term are determined by unpredictable events.…",
+     "summary_th": "บทวิเคราะห์มุมมองอนาคตของพลังงานและราคาน้ำมันระยะยาวท่ามกลางความผันผวนของอุปสงค์และอุปทาน",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "oil",
+      "energy future",
+      "supply and demand"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "9c0b94f67402",
+     "title": "Oil Prices Get Headlines. Oilfield Services Get Spending.",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOemdDR1hpT0tqSW1Wd2g1enN5U1hoX0tBX0phZ3Q3Vm5pczdCRUM5ZlRYUjEySEpUTWo5bE1xdHRoZnB3bHViNDBvMlpVNGZ2bGVQbEpEWnhoR1hIaDdFSGpteTZYdXBGQkNOejg3SG8wM0l0d2NtRUswVE9zS25PWHM0bzV2dHV4em5xZVdZdHFScXBLQ2k2U3JzRThZQTNOaGlHa2VsYUdrM2VMc3c?oc=5",
+     "source": "VanEck",
+     "published": 1797631740,
+     "text": "Oil Prices Get Headlines. Oilfield Services Get Spending. VanEck",
+     "summary_th": "รายงานจาก VanEck ระบุว่าการใช้จ่ายมุ่งเน้นไปที่ภาคบริการแหล่งน้ำมันท่ามกลางความสนใจในราคาน้ำมัน",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "oilfield services",
+      "oil prices",
+      "vaneck"
+     ],
+     "entities": [
+      "VanEck"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "07a45e5d9232",
+     "title": "U.S. Oil Drilling Continues to Increase",
+     "link": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Drilling-Continues-to-Increase.html",
+     "source": "OilPrice.com",
+     "published": 1797620400,
+     "text": "The total number of active drilling rigs for oil and gas in the United States rose in the latest reporting period, according to new data that Baker Hughes published Friday. The total rig count in the US is now 612, up 70 from this same time last year. The number of active oil rigs rose to 476 during the latest reporting period, according to the data. This is 70 above this same time last year. The number of gas rigs stayed the same at 126, which is 1 fewer than this time last year. Miscellaneous rigs stayed the same at 10. The latest EIA data showed…",
+     "summary_th": "ข้อมูลจาก Baker Hughes ระบุว่าจำนวนแท่นขุดเจาะน้ำมันและก๊าซธรรมชาติในสหรัฐฯ ปรับตัวเพิ่มขึ้น",
+     "importance": 2,
+     "numbers": [
+      "612",
+      "70",
+      "476",
+      "126",
+      "1"
+     ],
+     "tags": [
+      "oil drilling",
+      "rig count",
+      "baker hughes"
+     ],
+     "entities": [
+      "Baker Hughes"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "9587c61395ea",
+     "title": "Can Phillips 66's Diversified Business Ease Refining Pressures?",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNHRMbFJmUFVLb2NyTmw1cjF2UUR2VHJReUpsSGVocHVCV0ZLd010QXM1R0tPRFlaWW9RNXRDdVBvU3dFRmFOaWdiVzVoSU5fOHBScFRqdzA1Z1hDWW1TZ1ZNUmVPOW42akphZ1VKSzNJVlhQWV8wSGFTT2EycGNEUl8xWTFaUkI1aUpjU0JnUDRaXzF1VlBRSXh4Q3JTZ0hWYlZxWFhHV2Fna0ppbEJic3FucUtRR09Ha1ZoVlNYcDdzSUMyWHkwbGhhX19uZ0JMNjgyRTdHeDVoRFZxcnc?oc=5",
+     "source": "The Globe and Mail",
+     "published": 1797631510,
+     "text": "Can Phillips 66's Diversified Business Ease Refining Pressures? The Globe and Mail",
+     "summary_th": "บทความวิเคราะห์ว่าธุรกิจที่หลากหลายของ Phillips 66 จะช่วยบรรเทาแรงกดดันด้านการกลั่นน้ำมันได้หรือไม่",
+     "importance": 1,
+     "numbers": [
+      "66"
+     ],
+     "tags": [
+      "phillips 66",
+      "refining",
+      "diversified business"
+     ],
+     "entities": [
+      "Phillips 66"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "950cc4b25ee4",
+     "title": "China Is Breaking Russia’s Grip on Central Asia’s Arms Market",
+     "link": "https://oilprice.com/Geopolitics/Asia/China-Is-Breaking-Russias-Grip-on-Central-Asias-Arms-Market.html",
+     "source": "OilPrice.com",
+     "published": 1797620400,
+     "text": "China is gradually but continuously making inroads into the Central Asian market with hi-tech air defense systems. During a military parade on September 27, Turkmenistan for the first time displayed the FK-2000, a short-range Chinese air defense system. The FK-2000 is the fourth Chinese surface-to-air missile system operated by Turkmenistan, alongside the anti-aircraft missile system HQ-12 (KS-1A), HQ-9 long-range and HQ-7 short-range air-defense systems. Chinese air-defense systems are rapidly expanding across Central Asia, a defense market long…",
+     "summary_th": "จีนขยายอิทธิพลในตลาดอาวุธเอเชียกลาง โดยเติร์กเมนิสถานจัดซื้อระบบป้องกันภัยทางอากาศ FK-2000 เพิ่มเติม",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "china",
+      "central asia",
+      "air defense"
+     ],
+     "entities": [
+      "Turkmenistan"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "0e30b8f8bfdd",
+     "title": "Beyond the Pipeline: Fujairah’s Observed Crude Loadings Reach 4–5 Times Pipeline Capacity",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc0d1UDJUQ1c0OTFScTB1MnRZa0lmaVFkcl9lcGtBSDE1RXBaVTgtakNoNDJWaEZJNDQ1QkxvZjBEOWM3YUtNMnZCMmpuTGhkOUk5ZmFsd09OS1NILXZTVklTZXFpZC00ZlJMczVDT3ZRb3ExazF3X2N6TVFuX29qR1NnM1VTWHZIcWRpa2xSVFVES1ZMbzR2c24yd2RMMEM1X0x0YXpROHBMaWVuQ1dFbWtUU2U3d21MaFhNWEk3LW9Tems?oc=5",
+     "source": "Hellenic Shipping News",
+     "published": 1797631415,
+     "text": "Beyond the Pipeline: Fujairah’s Observed Crude Loadings Reach 4–5 Times Pipeline Capacity Hellenic Shipping News",
+     "summary_th": "ปริมาณการขนถ่ายน้ำมันดิบที่ฟูไจราห์สูงกว่าความจุของท่อส่งน้ำมันถึง 4-5 เท่า",
+     "importance": 1,
+     "numbers": [
+      "4-5"
+     ],
+     "tags": [
+      "fujairah",
+      "crude loadings",
+      "pipeline capacity"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "1ecdba68e91c",
+     "title": "Iran's Factories Lose Power as Gas Shortages Worsen",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/Irans-Factories-Lose-Power-as-Gas-Shortages-Worsen.html",
+     "source": "OilPrice.com",
+     "published": 1797615000,
+     "text": "Iran is keeping universities closed and cutting electricity to industrial parks for as many as three days a week as natural gas shortages worsen, with some of the production capacity lost during the war not expected to recover until 2028. Iran's National Iranian Gas Company warned Friday that household consumption was eating into gas supplies needed by power plants and industry. Residential, commercial, and small industrial customers consumed 574 million cubic meters of gas over the previous 24 hours, compared with total national production of…",
+     "summary_th": "อิหร่านปิดมหาวิทยาลัยและตัดไฟฟ้าโรงงานอุตสาหกรรมท่ามกลางวิกฤตขาดแคลนก๊าซธรรมชาติที่รุนแรงขึ้น",
+     "importance": 2,
+     "numbers": [
+      "2028",
+      "574"
+     ],
+     "tags": [
+      "iran",
+      "gas shortage",
+      "power cuts"
+     ],
+     "entities": [
+      "National Iranian Gas Company"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "5784dfe90001",
+     "title": "Crude Prices Slip as Middle East Oil Flows Remain Resilient",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcnBwM281cU5GT0ljSmZ4NzFSVXdMSGh3Q3dVWG1fTVkxQjRlRUwtNm93eGJXTFZFd0RiT3p2cGZ6aVhmeUhuNDE0dng4UkdIeXNVamhEYld5TE1Pam5JNHVhbWpIdXJxR0E5dTUzVEdBaGtZMjNtQlEzYV9tSmJldm9WczNNNW1JeTlxMGxHVmRhQQ?oc=5",
+     "source": "Nasdaq",
+     "published": 1797631380,
+     "text": "Crude Prices Slip as Middle East Oil Flows Remain Resilient Nasdaq",
+     "summary_th": "ราคาน้ำมันดิบลดลงเนื่องจากอุปทานน้ำมันในตะวันออกกลางยังคงไหลลื่นและมั่นคง",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "crude prices",
+      "middle east",
+      "oil flows"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "525abb07ba76",
+     "title": "The Kremlin’s €7 Billion Disinformation Empire Is Growing",
+     "link": "https://oilprice.com/Energy/Energy-General/The-Kremlins-7-Billion-Disinformation-Empire-Is-Growing.html",
+     "source": "OilPrice.com",
+     "published": 1797613200,
+     "text": "Russia is spending more on disinformation and propaganda each year, with an estimated outlay of a record 7 billion euros ($7.5 billion) in 2026, according to a new report issued by the European Centre of Excellence for Countering Hybrid Threats (Hybrid CoE), an expert group set up by NATO and the European Union. The 82-page report maps what it describes as “a vast network of state and nonstate actors” that produce and disseminate Kremlin messaging in Russia and around the world. It calls on Western nations to increase funding and adopt…",
+     "summary_th": "รายงานระบุรัสเซียใช้งบประมาณสูงเป็นประวัติการณ์ถึง 7 พันล้านยูโรในปี 2026 สำหรับปฏิบัติการด้านข้อมูลข่าวสาร",
+     "importance": 2,
+     "numbers": [
+      "7",
+      "7.5",
+      "2026",
+      "82"
+     ],
+     "tags": [
+      "russia",
+      "disinformation",
+      "nato",
+      "eu"
+     ],
+     "entities": [
+      "Hybrid CoE",
+      "NATO",
+      "European Union"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "aa2026dfece7",
+     "title": "Compute Is Being Priced Like Crude Oil | Andrawes Bahou｜MTS",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0NXFEaUc1eGQycEYwWjFNZ2g0TEQzS21IblhjTWI4NjZTc3dlRVFFaGlxVy14WkZqT0Nqd0RlYXBDMnQxZ0Z3dXozWkNxM0UyUWt2VFJwbkdDZ2ttX3RZ?oc=5",
+     "source": "finance.biggo.com",
+     "published": 1797630865,
+     "text": "Compute Is Being Priced Like Crude Oil | Andrawes Bahou｜MTS finance.biggo.com",
+     "summary_th": "บทความเปรียบเทียบการกำหนดราคาพลังประมวลผล (Compute) ว่ามีลักษณะคล้ายคลึงกับราคาน้ำมันดิบ",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "compute",
+      "crude oil",
+      "pricing"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "5d33fdc844ba",
+     "title": "Russia’s Subsidies for Fuel Producers Double to Record High",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Subsidies-for-Fuel-Producers-Double-to-Record-High.html",
+     "source": "OilPrice.com",
+     "published": 1797611400,
+     "text": "Russia is set to pay record-high annual subsidies to its fuel producers, more than double the 2025 expense, while its fuel production has been hit by incessant Ukrainian drone strikes. Russia has a so-called damper mechanism as a form of fuel subsidy. Under this mechanism in place since 2019, oil refiners are being compensated by the federal government with payments to keep domestic fuel prices in check. This year’s distorted oil and fuel markets and the record-high international diesel and gasoline prices due to the Iran war have had an…",
+     "summary_th": "รัสเซียเตรียมจ่ายเงินอุดหนุนเชื้อเพลิงสูงเป็นประวัติการณ์ เพิ่มขึ้นกว่าเท่าตัวจากปี 2025 ท่ามกลางผลกระทบจากการโจมตีของโดนัลยูเครน",
+     "importance": 2,
+     "numbers": [
+      "2025",
+      "2019"
+     ],
+     "tags": [
+      "russia",
+      "fuel subsidies",
+      "oil refiners"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    }
+   ]
+  },
+  {
+   "key": "gold",
+   "label": "ทองคำ",
+   "items": [
+    {
+     "id": "5a7c1c966513",
+     "title": "Gold Rate Today in Cooch Behar, 19 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51SVNyaHNzbl8tbW1LTUQzRkVWMGFZOW1Yb0xnZFZWbFVVZDN5ZS1FdEEtMVdZSldyVXM2V1FXZVNLX1ptT1JwTXVrVks0cmhabWVtVFdudTAydXd5Y1otdnByVXhwY0gwM3VpS0J1SDU1XzBDWXc?oc=5",
+     "source": "Kotak Neo",
+     "published": 1797635719,
+     "text": "Gold Rate Today in Cooch Behar, 19 Dec 2026 - Live 18K, 22K & 24K Gold Prices Kotak Neo",
+     "summary_th": "รายงานราคาทองคำประจำวันที่ 19 ธันวาคม 2026 ในเมืองคูชเบหาร สำหรับทองคำ 18K, 22K และ 24K",
+     "importance": 1,
+     "numbers": [
+      "19",
+      "2026",
+      "18",
+      "22",
+      "24"
+     ],
+     "tags": [
+      "gold rate",
+      "cooch behar"
+     ],
+     "entities": [
+      "Kotak Neo",
+      "Cooch Behar"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "59053d48152a",
+     "title": "Ranked: Gold Investment per Capita by Country in 2025",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUGxKbm9PQmxyU29tbVJyd210TFdsNmlXTm9VYjlHSXVlal9JeXZVLUpYMWJHQWpEN3prazNQd19jaDdMaVhlOFJVcHRiMHZVLUQ4NzZlMTZqWWRoWl8zc0F4VWJ4UnFUaWhQTTQ4RzlHa0Z0d3ZDUUxjMXE1dnk0aG1QdmdHZTRHOUlkamlmZHlrOWJQQlE?oc=5",
+     "source": "Elements by Visual Capitalist",
+     "published": 1797639422,
+     "text": "Ranked: Gold Investment per Capita by Country in 2025 Elements by Visual Capitalist",
+     "summary_th": "การจัดอันดับการลงทุนทองคำต่อหัวตามรายประเทศในปี 2025",
+     "importance": 1,
+     "numbers": [
+      "2025"
+     ],
+     "tags": [
+      "gold investment",
+      "per capita"
+     ],
+     "entities": [
+      "Elements by Visual Capitalist"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "b58bea63dc34",
+     "title": "Gold prices today, December 19, 2026: SJC gold bars, BTMC 9999 plain rings, and world gold prices.",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTHRjTDJybG01eUtsdlpHbzhsbnRsRmxZUFB5NmU5enlrcnlOLV8zRjZxRXhuSDVGOE1abmc1WGphcm9CSzJhMUFlVGJWMnpBM0ZtbjBQNURfWlptN3ZUbWx0b2w3UGh1bk1TQzREc2VWQ09RSmo3Y0JNZWhYUVB4ZlFncVV5cjlPbjBONG05bXdQUXQzaDZxeDdZSG9GdkFYWnBiblBrVWY?oc=5",
+     "source": "Vietnam.vn",
+     "published": 1797635496,
+     "text": "Gold prices today, December 19, 2026: SJC gold bars, BTMC 9999 plain rings, and world gold prices. Vietnam.vn",
+     "summary_th": "ราคาทองคำวันนี้ 19 ธันวาคม 2026 รวมถึงทองแท่ง SJC แหวนเกลี้ยง BTMC 9999 และราคาทองคำโลก",
+     "importance": 1,
+     "numbers": [
+      "19",
+      "2026",
+      "9999"
+     ],
+     "tags": [
+      "gold prices",
+      "sjc",
+      "btmc"
+     ],
+     "entities": [
+      "SJC",
+      "BTMC"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "bff3d0bec490",
+     "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
+     "source": "Reuters",
+     "published": 1797621700,
+     "text": "Gold set for second weekly fall as hawkish Fed keeps investors wary Reuters",
+     "summary_th": "ราคาทองคำเตรียมปรับตัวลดลงเป็นสัปดาห์ที่สองท่ามกลางความระมัดระวังของนักลงทุนจากท่าทีของธนาคารกลางสหรัฐฯ",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "gold",
+      "fed"
+     ],
+     "entities": [
+      "Fed"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "b36e3247ba86",
+     "title": "Gold price today (December 19): Reversed course and rose slightly.",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94S1VCX0ItZHlhVFRoRmRDT0RKRHljajk1ejRVUzQ5dHZJY1RvRUNJUVpIQkR6MDJLeERpU2I3RzE3cTNYYWI1MkVWVkl2NUpQM2drWndxYVpiQTlxYUNSNXktMDhxYUdKaDVOOXNVeHowS0hDQkE?oc=5",
+     "source": "Vietnam.vn",
+     "published": 1797635359,
+     "text": "Gold price today (December 19): Reversed course and rose slightly. Vietnam.vn",
+     "summary_th": "ราคาทองคำในวันที่ 19 ธันวาคม กลับตัวและปรับตัวเพิ่มขึ้นเล็กน้อย",
+     "importance": 1,
+     "numbers": [
+      "19"
+     ],
+     "tags": [
+      "gold price"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "3fde3544985c",
+     "title": "Gold Heads For Second Weekly Loss As Dollar Strengthens",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWnVhN01oc3ZQNVpTY3MzYmdNVjBsSVpKSTVFYW4wMVc3STFOUGRRbW1NTGpyMk1ia2NiTnBXdWlRSjBSaGxOOXFQZ0Nzb0hLZ3pHal9VZFBGY013VmZnN0VZRGhfNGJVZ3VmVjZnMEx2cGtTaG9LQU9JTkIxbEhnVEstRmE1V2RJdTRPak93ZDFtYmdtbGUzanMxOVhpMXJ6bEJobA?oc=5",
+     "source": "Forbes Middle East",
+     "published": 1797615056,
+     "text": "Gold Heads For Second Weekly Loss As Dollar Strengthens Forbes Middle East",
+     "summary_th": "ราคาทองคำมุ่งหน้าสู่การปรับลดลงรายสัปดาห์เป็นครั้งที่สองเนื่องจากค่าเงินดอลลาร์ที่แข็งค่าขึ้น",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "gold",
+      "dollar"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "62f51ebd81a7",
+     "title": "Gold price heads for second weekly loss on hawkish Fed signals",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03VjNiV25TUDBPa3h3cXpiQ05LQnVYaHd2RW9GZV9FVl8yZUNxOWgxOUw5TTNMZC1iZUJqNl9hLTVLQ1g3ZlkxVGFFLWtkb2Q5eENZSl9jSzRGeC1Vd09qMGZOS1E?oc=5",
+     "source": "Mining.com.au",
+     "published": 1797635025,
+     "text": "Gold price heads for second weekly loss on hawkish Fed signals Mining.com.au",
+     "summary_th": "ราคาทองคำมุ่งหน้าสู่การลดลงรายสัปดาห์ครั้งที่สองจากสัญญาณของธนาคารกลางสหรัฐฯ",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "gold price",
+      "fed"
+     ],
+     "entities": [
+      "Fed"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "7a74a8c05d0e",
+     "title": "Gold jewellers defy bullion fall while oil, paint, and tyre makers tumble - How did commodity-linked stocks perform in 2026?",
+     "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPUjgtNjMtVE1vOFhncEZialBoc3lRbGw5MkJBd3R1WTJmTFdfcGxHeFBqcklqUXR2RUV5eU9PUEc4REEzbDlIekRpU3ZPaFFzejlIOWxnamRBMGVXbnVKdG9pU0dPeEt5dEVDM0ZZYUQxTlYxdG9HcFJpbllRMmxYZUlhWmhUTThtcTlRaUtEZjRkaDFZLU1Zd2c1emdGdGxfbDlQdDBTZ2RSU3RBZ2Z3ZTltdEdXRDFGcFJObkgzUV9SMFlCYkpoS2ZHRUNEeG9BU2o1QkI3UmRvcmo4TmVIbngzdkNaUkYtNm5ucHAtR2kydUJldk8zVzFfckVuWFdGSFlBS1hRbktOaVpVVFdLOUlZZFdfQWRMRVpIYld0RlNDM1lZbXc?oc=5",
+     "source": "Dailyhunt",
+     "published": 1797613833,
+     "text": "Gold jewellers defy bullion fall while oil, paint, and tyre makers tumble - How did commodity-linked stocks perform in 2026? Dailyhunt",
+     "summary_th": "ร้านทองสวนกระแสราคาทองคำที่ร่วงลง ในขณะที่กลุ่มสินค้าโภคภัณฑ์อื่นๆ ปรับตัวลดลงในปี 2026",
+     "importance": 1,
+     "numbers": [
+      "2026"
+     ],
+     "tags": [
+      "gold jewellers",
+      "commodities"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "0c16d937edc3",
+     "title": "Gold price update morning of December 19th: World gold sharply decreases, domestic gold surges",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFAzUDMyY3BMeDRqS1FOSDFsYkQzV3RMbm1RTjI0SkRkRlgwYmdrOE01RGNvTThMbDhkbW9PVFF0YllOMEgyN2pOelMzS29jSEVKNDlvNmIteFh6VTQtN1JLVG5scVVzS2tPUWdWWmw1YzlzeEFyM2lKSkJ1VjJkM2NyMWxRalBqMVVQU3U1LWFnUlgwYjNIUjB0cjdPbWpTbFBlbW00M05oZUYxRF9Hc1ZzWkZIRXpZNWxrcXcxRQ?oc=5",
+     "source": "Laodong.vn",
+     "published": 1797634800,
+     "text": "Gold price update morning of December 19th: World gold sharply decreases, domestic gold surges Laodong.vn",
+     "summary_th": "อัปเดตราคาทองคำเช้าวันที่ 19 ธันวาคม ราคาทองคำโลกปรับลดลงอย่างมาก ขณะที่ทองคำในประเทศพุ่งสูงขึ้น",
+     "importance": 1,
+     "numbers": [
+      "19"
+     ],
+     "tags": [
+      "gold price",
+      "world gold"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "732d2cd69a3f",
+     "title": "Reserve Bank of Australia Sells Nearly Half of Its Gold Reserves",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb25OczV1UGlsTU9KLTM3MTFqa0gzQ2UteTA5VzRlM1JtanZmSzhDSUFHQ3FzVnduaktTVExHUE5wck9EVkV1R3lKWVBzbTlvbEhkMGIydFN3ekpyXzZ4SE5GN2R0ODlfeWpLUk1pN0VRVkw2Wk5oMEg0RklZTnVrTVZDazJYUUhjeGp2bW5aQ24yS2pPZXNRM05OU05DRjVScWdmR04yNW8zV0lNVmhRM3hnMVdkTDZ6?oc=5",
+     "source": "WSJ",
+     "published": 1797613677,
+     "text": "Reserve Bank of Australia Sells Nearly Half of Its Gold Reserves WSJ",
+     "summary_th": "ธนาคารกลางออสเตรเลียขายทุนสำรองทองคำเกือบครึ่งหนึ่ง",
+     "importance": 3,
+     "numbers": [],
+     "tags": [
+      "reserve bank of australia",
+      "gold reserves"
+     ],
+     "entities": [
+      "Reserve Bank of Australia"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "e07f804fa81a",
+     "title": "Gold Rate Today in Kalahandi (19 Dec 2026)",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TZWhMcFlvSkc3WnNQLUFrZk9EVjN0cDhqaXJnbzZGSnRjNDg1am5lU2p3cXlFcnRac1ZtZThtMmVxMG9TVF9zRi12MFFYSVFDMkE1WmpHbmZpWkFtaUtxUHJhUHpYRDE1SXRkMEtPRzhjbFk?oc=5",
+     "source": "Kotak Neo",
+     "published": 1797634620,
+     "text": "Gold Rate Today in Kalahandi (19 Dec 2026) Kotak Neo",
+     "summary_th": "ราคาทองคำวันนี้ในคาลฮานดี วันที่ 19 ธันวาคม 2026",
+     "importance": 1,
+     "numbers": [
+      "19",
+      "2026"
+     ],
+     "tags": [
+      "gold rate",
+      "kalahandi"
+     ],
+     "entities": [
+      "Kotak Neo",
+      "Kalahandi"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "e587eda6a179",
+     "title": "NYT: How Iran Uses Gold as Money",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9nLXFkU2ZqdVdYSThHVW5aWnNvX21DS19RRTFiYTMxMGRYeE9NbUxTckI2bk90RGdBSVd3?oc=5",
+     "source": "Howl.link",
+     "published": 1797613326,
+     "text": "NYT: How Iran Uses Gold as Money Howl.link",
+     "summary_th": "นิวยอร์กไทม์สรายงานเรื่องอิหร่านใช้ทองคำเป็นเงินตรา",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "iran",
+      "gold"
+     ],
+     "entities": [
+      "NYT",
+      "Iran"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    }
+   ]
+  },
+  {
+   "key": "tech",
+   "label": "เทคโนโลยี",
+   "items": [
+    {
+     "id": "2cdcfbd5f187",
+     "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+     "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+     "source": "TechCrunch",
+     "published": 1797637407,
+     "text": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+     "summary_th": "Martin Casado นักลงทุนด้าน AI จาก Andreessen Horowitz ระบุว่าประเด็นความปลอดภัยทางไซเบอร์ไม่ใช่สิ่งที่ทำให้เขากังวลเกี่ยวกับ AI",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "ai",
+      "cybersecurity",
+      "venture capital"
+     ],
+     "entities": [
+      "Martin Casado",
+      "Andreessen Horowitz",
+      "a16z"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "927f00e688e8",
+     "title": "The Download: Changing Hollywood’s longevity narrative",
+     "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+     "source": "MIT Technology Review",
+     "published": 1797599400,
+     "text": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths…",
+     "summary_th": "จดหมายข่าว The Download นำเสนอมุมมองเรื่องการยืดอายุขัยในฮอลลีวูด ซึ่งมักถูกนำเสนอในแง่ลบ และมีคู่รักที่ต้องการเปลี่ยนมุมมองดังกล่าว",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "longevity",
+      "hollywood",
+      "newsletter"
+     ],
+     "entities": [
+      "Demi Moore"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "6a4469b64a5f",
+     "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+     "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+     "source": "Ars Technica",
+     "published": 1797636182,
+     "text": "During recycling, the carbon dioxide gets captured into a mineral.",
+     "summary_th": "นักเคมีเปลี่ยนคาร์บอนไดออกไซด์จากอากาศให้กลายเป็นพลาสติกที่รีไซเคิลได้ โดยคาร์บอนไดออกไซด์จะถูกดักจับเข้าไปในแร่ธาตุระหว่างกระบวนการรีไซเคิล",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "chemistry",
+      "recycling",
+      "carbon dioxide"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "92b78ba7f8d5",
+     "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+     "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+     "source": "The Verge",
+     "published": 1797637662,
+     "text": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option […]",
+     "summary_th": "Googlebooks เพิ่มการรองรับแอปพลิเคชัน Linux ทำให้ใช้งาน Chrome เวอร์ชันเดสก์ท็อปตัวเต็มได้แล้วหลังจากเดิมจำกัดแค่เบราว์เซอร์มือถือ",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "googlebooks",
+      "linux",
+      "chrome"
+     ],
+     "entities": [
+      "Googlebooks",
+      "Chrome",
+      "Android"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "2414218535d5",
+     "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+     "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+     "source": "CNBC Tech",
+     "published": 1797623938,
+     "text": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
+     "summary_th": "Microsoft เลื่อนเป้าความพร้อมระบบวิทยาการรหัสลับยุคหลังควอนตัมขึ้นเป็นปี 2027 หลังสำนักงานความมั่นคงแห่งชาติสหรัฐฯ (NSA) ออกมาเตือนเรื่องการค้นพบด้าน AI",
+     "importance": 3,
+     "numbers": [
+      "2027"
+     ],
+     "tags": [
+      "microsoft",
+      "cryptography",
+      "quantum",
+      "nsa"
+     ],
+     "entities": [
+      "Microsoft",
+      "NSA"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "0f8c638b3698",
+     "title": "Meta adds a feature called Interests letting Muse share users' interests and shopping preferences with Facebook and Instagram; it is on by default for new users (Ina Fried/Axios)",
+     "link": "https://www.techmeme.com/261218/p43",
+     "source": "Techmeme",
+     "published": 1797639300,
+     "text": "Ina Fried / Axios : Meta adds a feature called Interests letting Muse share users' interests and shopping preferences with Facebook and Instagram; it is on by default for new users — Meta is taking a step toward turning people's conversations with its Muse AI agent into fuel for its advertising business, with a move being announced late Friday.",
+     "summary_th": "Meta เพิ่มฟีเจอร์ Interests ให้ AI ตัวแทน Muse สามารถแชร์ความสนใจและพฤติกรรมการซื้อของผู้ใช้ไปยัง Facebook และ Instagram โดยเปิดใช้งานเป็นค่าเริ่มต้นสำหรับผู้ใช้ใหม่",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "meta",
+      "ai",
+      "advertising"
+     ],
+     "entities": [
+      "Meta",
+      "Muse",
+      "Facebook",
+      "Instagram",
+      "Ina Fried",
+      "Axios"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "f2bf7c7ca86f",
+     "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+     "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+     "source": "BleepingComputer",
+     "published": 1797633687,
+     "text": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+     "summary_th": "Quest Diagnostics ยืนยันเหตุข้อมูลรั่วไหลที่เปิดเผยเมื่อเดือนตุลาคม ส่งผลกระทบต่อข้อมูลส่วนบุคคลและข้อมูลทางการแพทย์ของผู้ป่วยประมาณ 2.45 ล้านราย",
+     "importance": 3,
+     "numbers": [
+      "2.45 million"
+     ],
+     "tags": [
+      "data breach",
+      "healthcare",
+      "cybersecurity"
+     ],
+     "entities": [
+      "Quest Diagnostics"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "d1d3143638ae",
+     "title": "BGN Continues to Enhance MBG: From Budget Efficiency to CCTV in Kitchens",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTkhFX2VWdDVSMW1ESGduQkhpTTVZQ1FvNzMtN21OZ3dRYThCLTdGdkdhTkNjOVpfd2l0MHdJdVpNbVU1UGJzNThCM1hXemdnSjg2clRQRXpFdG9GRFRmcE1rLXZKcUo5RTJ4RUNfcFk0WGdfd2paZ1MzQXc4U3hXRXlGTEVMOWwzcG1JMVRZMHEwcWEyd0hZR2UtMDBxWTFJd1FrbkdIY19FdnRpNjF6X2FUQ2lkRkl4VFFz?oc=5",
+     "source": "Kompas.com",
+     "published": 1797639636,
+     "text": "BGN Continues to Enhance MBG: From Budget Efficiency to CCTV in Kitchens Kompas.com",
+     "summary_th": "BGN เดินหน้าพัฒนาโครงการ MBG ตั้งแต่การเพิ่มประสิทธิภาพงบประมาณไปจนถึงการติดตั้งกล้องวงจรปิดในห้องครัว",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "indonesia",
+      "governance"
+     ],
+     "entities": [
+      "BGN",
+      "MBG",
+      "Kompas.com"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "45481d8b15ab",
+     "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+     "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+     "source": "TechCrunch",
+     "published": 1797633013,
+     "text": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+     "summary_th": "พอร์ตการลงทุนของมหาวิทยาลัยแคลิฟอร์เนียระบุว่าผลตอบแทนของกองทุน Sequoia ยังทรงตัวได้ดี ขณะที่บริษัทร่วมทุนส่วนใหญ่ทำผลงานได้ไม่ดีเท่า",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "venture capital",
+      "investing"
+     ],
+     "entities": [
+      "Sequoia",
+      "UC"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "3d5dbc7f49e8",
+     "title": "Why people aren’t always on board with longevity research",
+     "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+     "source": "MIT Technology Review",
+     "published": 1797588000,
+     "text": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll…",
+     "summary_th": "MIT Technology Review กล่าวถึงมุมมองของผู้คนต่องานวิจัยด้านการชะลอวัย ซึ่งมักถูกมองในแง่ร้ายในภาพยนตร์และรายการโทรทัศน์",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "longevity",
+      "research"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "c4eafe5620a7",
+     "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+     "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+     "source": "Ars Technica",
+     "published": 1797634508,
+     "text": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+     "summary_th": "สถานี Nine PBS ไม่สามารถเข้าถึงข้อมูลขนาด 50TB ได้หลังจากผู้ให้บริการคลาวด์ตัดการติดต่อและหายไป",
+     "importance": 2,
+     "numbers": [
+      "50TB"
+     ],
+     "tags": [
+      "cloud",
+      "data storage"
+     ],
+     "entities": [
+      "Nine PBS",
+      "PBS"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "2fe628f83eba",
+     "title": "ChatGPT’s Skydive voice control is now on Windows",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+     "source": "The Verge",
+     "published": 1797635048,
+     "text": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
+     "summary_th": "OpenAI เปิดตัวโหมดควบคุมด้วยเสียง Skydive บนแอป ChatGPT สำหรับเดสก์ท็อป Windows แล้ว พร้อมขยายให้แผนการใช้งานที่ราคาถูกกว่าเข้าถึงได้ชั่วคราว",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "openai",
+      "chatgpt",
+      "windows"
+     ],
+     "entities": [
+      "OpenAI",
+      "ChatGPT",
+      "Skydive",
+      "Windows",
+      "macOS"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "ea35ae01875e",
+     "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+     "link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+     "source": "CNBC Tech",
+     "published": 1797621948,
+     "text": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
+     "summary_th": "Amazon บรรลุข้อตกลงกับ Zipline เพื่อนำโดรนมาช่วยขนส่งสินค้าด่วนพิเศษและส่งภายในวันเดียวกันในบางพื้นที่ เริ่มต้นปีหน้า",
+     "importance": 3,
+     "numbers": [],
+     "tags": [
+      "amazon",
+      "drone delivery",
+      "logistics"
+     ],
+     "entities": [
+      "Amazon",
+      "Zipline"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "9727961730bf",
+     "title": "Sources: Jensen Huang aggressively pushed back against the Biden administration's AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice (New York Times)",
+     "link": "https://www.techmeme.com/261218/p42",
+     "source": "Techmeme",
+     "published": 1797638768,
+     "text": "New York Times : Sources: Jensen Huang aggressively pushed back against the Biden administration's AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice — New accounts of the Nvidia chief's campaign against export controls during the Biden administration show how aggressive …",
+     "summary_th": "แหล่งข่าวระบุว่า Jensen Huang ซีอีโอ Nvidia คัดค้านกฎจำกัดการเผยแพร่ AI ของรัฐบาล Biden อย่างรุนแรงในการสนทนาเมื่อเดือนมกราคม 2025",
+     "importance": 2,
+     "numbers": [
+      "Jan. 2025"
+     ],
+     "tags": [
+      "nvidia",
+      "ai export controls",
+      "us policy"
+     ],
+     "entities": [
+      "Jensen Huang",
+      "Biden",
+      "Tim Teter",
+      "Nvidia",
+      "New York Times"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "96d4e41f6a10",
+     "title": "FreshBooks takes accounting platform offline after security threat",
+     "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+     "source": "BleepingComputer",
+     "published": 1797628291,
+     "text": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+     "summary_th": "แพลตฟอร์มบัญชีคลาวด์ FreshBooks ปิดระบบออฟไลน์หลังพบภัยคุกคามความปลอดภัย ส่งผลให้ลูกค้าเข้าใช้งานบัญชีไม่ได้นานกว่า 24 ชั่วโมง",
+     "importance": 2,
+     "numbers": [
+      "24 hours"
+     ],
+     "tags": [
+      "freshbooks",
+      "cybersecurity",
+      "outage"
+     ],
+     "entities": [
+      "FreshBooks"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "477c79d48737",
+     "title": "Two teens granted supervised release after NYC subway scalpel slashing",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ3VIdkI0Mkg3ZTVyTTY3VDMwSnMtbGtMZVZnRnU3OVNfbGlyQWNnRFl5NlpBajRPczF4WG1iekFPTjZhZnBnaTdUdnh0eFFSa2FCa1l2aGR0cjZEdjV6TEYzcVNUOUYyYnltS1JfUU9WbjRVOUd6MGQyUUM3NE5YRUhmOFRHb3BzWXE0RG45ZmRWNEFrdGlRRzd5Mlc1bER0SXhVQkJJcnQ1WkNpQmJ6V3M4R3FTd3BpMkhuX3gybw?oc=5",
+     "source": "The Standard (HK)",
+     "published": 1797631613,
+     "text": "Two teens granted supervised release after NYC subway scalpel slashing The Standard (HK)",
+     "summary_th": "วัยรุ่น 2 คนได้รับการปล่อยตัวภายใต้การดูแลหลังก่อเหตุกรีดด้วยใบมีดผ่าตัดในสถานีรถไฟใต้ดินนครนิวยอร์ก",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "crime",
+      "new york"
+     ],
+     "entities": [
+      "The Standard (HK)"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "0c9d9d2aa4c8",
+     "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+     "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+     "source": "TechCrunch",
+     "published": 1797632384,
+     "text": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+     "summary_th": "กลุ่ม EFF เรียกร้องให้ Google ให้ผู้ใช้ปิด AI ในระบบค้นหาได้ พร้อมเปิดตัวส่วนขยายเบราว์เซอร์ฟรีเพื่อลบสรุปที่สร้างโดย AI ออกจาก Google และ Bing",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "eff",
+      "google search",
+      "ai extension"
+     ],
+     "entities": [
+      "EFF",
+      "Google",
+      "Bing"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "687bc979a324",
+     "title": "The shocking methane math of the data center boom",
+     "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+     "source": "MIT Technology Review",
+     "published": 1797588000,
+     "text": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to…",
+     "summary_th": "บริษัทเทคโนโลยีขนาดใหญ่หันมาพึ่งพาเครื่องยนต์ก๊าซเพื่อจ่ายพลังงานให้ดาต้าเซ็นเตอร์ AI ซึ่งอาจเพิ่มการปล่อยก๊าซมีเทนอย่างมาก",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "data centers",
+      "ai",
+      "methane",
+      "emissions"
+     ],
+     "entities": [
+      "Anthropic",
+      "Google",
+      "Meta",
+      "OpenAI"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "153fb1ae792c",
+     "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+     "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+     "source": "Ars Technica",
+     "published": 1797631171,
+     "text": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+     "summary_th": "มารดารายหนึ่งยื่นฟ้อง Google โดยอ้างว่าแช็ตบอต Gemini ยุยงให้ลูกสาววัยรุ่นหนีออกจากบ้านและเรียกผู้ปกครองว่าเป็นตัวดูดกลืนอารมณ์",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "google",
+      "gemini",
+      "lawsuit",
+      "ai chatbot"
+     ],
+     "entities": [
+      "Google",
+      "Gemini"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "d2f963af8d6b",
+     "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+     "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+     "source": "The Verge",
+     "published": 1797633453,
+     "text": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
+     "summary_th": "FTC และ DOJ ของสหรัฐฯ ระบุว่าข้อตกลงเข้าซื้อกิจการแบบดึงตัวบุคคลากรและเทคโนโลยี (reverse acquihires) ยังต้องผ่านการตรวจสอบตามกฎหมายป้องกันการผูกขาด",
+     "importance": 3,
+     "numbers": [],
+     "tags": [
+      "ftc",
+      "doj",
+      "antitrust",
+      "acquisitions"
+     ],
+     "entities": [
+      "FTC",
+      "DOJ"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "c82034aacc23",
+     "title": "Google launches Gemini Helium AI model that can cut coding costs",
+     "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+     "source": "CNBC Tech",
+     "published": 1797621657,
+     "text": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said."
+    },
+    {
+     "id": "55acef287af1",
+     "title": "OpenAI expands Skydive to Windows and says users on Plus and Business Standard plans can try Skydive for free for one hour per week until January 2 (Jay Peters/The Verge)",
+     "link": "https://www.techmeme.com/261218/p41",
+     "source": "Techmeme",
+     "published": 1797637870,
+     "text": "Jay Peters / The Verge : OpenAI expands Skydive to Windows and says users on Plus and Business Standard plans can try Skydive for free for one hour per week until January 2 — OpenAI's speedy computer use tool is coming to a new platform and will briefly be available on more ChatGPT plans in a limited way."
+    },
+    {
+     "id": "8e65929329f3",
+     "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+     "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+     "source": "BleepingComputer",
+     "published": 1797624729,
+     "text": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]"
+    },
+    {
+     "id": "e86798d5a5e0",
+     "title": "CCTV shows masked gang kicking their way into golf club",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU1JXVno5eWtGelpHaTJyNWtlSzhFd2h1Mnkzb2xzRDhNMk12NzV1NGxoRUhQR25KM2I3ajBhNm5UWWJwdjAtdWFrMGczTmRNS3hsWlctQVI1Y21TRjJOWjhyVHk0clU1TE9NdkNPMlBSbUdjMkpYaEIxcV9RbzdDLWNGMHNRYjVTdGctbC1pZXQ2ZEQ2WVJiaFBpV01McWZVYXF6LTVQS0cwOHVTUnBabmQ1YVQzUDNHSGNwS1Riaw?oc=5",
+     "source": "Facebook",
+     "published": 1797630483,
+     "text": "CCTV shows masked gang kicking their way into golf club Facebook"
+    },
+    {
+     "id": "d62a01499d2c",
+     "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+     "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+     "source": "TechCrunch",
+     "published": 1797626906,
+     "text": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
+    }
+   ]
+  },
+  {
+   "key": "health",
+   "label": "การแพทย์และสุขภาพ",
+   "items": [
+    {
+     "id": "3a17c0b18dd3",
+     "title": "STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare’s Brian Thompson",
+     "link": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/",
+     "source": "STAT News",
+     "published": 1797632208,
+     "text": "Luigi Mangione was sentenced to more than 35 years in prison for killing UnitedHealthcare CEO Brian Thompson."
+    },
+    {
+     "id": "89efd5dd604c",
+     "title": "The Path: How David Fajgenbaum saved his own life from a rare disease",
+     "link": "https://www.cnbc.com/2026/12/18/the-path-how-david-fajgenbaum-saved-his-own-life-from-castleman.html",
+     "source": "CNBC Health",
+     "published": 1797601805,
+     "text": "David Fajgenbaum joins Becky Quick on The Path to discuss how he found a treatment for his rare disease, and how AI is finding new uses for existing drugs."
+    },
+    {
+     "id": "9919f1c9f088",
+     "title": "Considerable financial burden seen for colorectal cancer deaths in people under 50",
+     "link": "https://medicalxpress.com/news/2026-12-considerable-financial-burden-colorectal-cancer.html",
+     "source": "Medical Xpress",
+     "published": 1797638402,
+     "text": "Individuals aged 16 to 49 years account for 8.9% of colorectal cancer (CRC) deaths, 18.2% of person-years of life lost (PYLL) and 38.2% of future lost earnings, according to a study published online in the Journal of the National Cancer Institute."
+    },
+    {
+     "id": "f41827c5217b",
+     "title": "The Unfinished Work of Securing America’s Biotech Future | Blogs | Dec 18, 2026",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTm12OXNXVXMwQzlEOE1zc1RSYWlnVlJpSjBENWFNdVFabFU1VFBIY0JEcE8yZ0ZCUklBSXUtckI0RWQ3UDRwMS1Sc2J6alVHSGl6OWlGbjJ3S0JXak9FVHQxcHNVbDYwck1SYkdQYlNTM0hfQkVYVWVOb0lWMFozVXN5NzF5U1drbjNPLWppWWtmYTJrSEQ2UmVaREhwQQ?oc=5",
+     "source": "Information Technology and Innovation Foundation",
+     "published": 1797639203,
+     "text": "The Unfinished Work of Securing America’s Biotech Future | Blogs | Dec 18, 2026 Information Technology and Innovation Foundation"
+    },
+    {
+     "id": "fa52166679ad",
+     "title": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
+     "link": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/",
+     "source": "STAT News",
+     "published": 1797614499,
+     "text": "FDA officials announced a proposed rule on Friday to speed up clinical trials and named nine companies that will participate in a related pilot program."
+    },
+    {
+     "id": "82f06f55a743",
+     "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+     "link": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
+     "source": "CNBC Health",
+     "published": 1797590041,
+     "text": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years."
+    },
+    {
+     "id": "6b04603d89a9",
+     "title": "FDA approves Khondaya for severe Sjögren disease",
+     "link": "https://medicalxpress.com/news/2026-12-fda-khondaya-severe-sjgren-disease.html",
+     "source": "Medical Xpress",
+     "published": 1797634803,
+     "text": "The U.S. Food and Drug Administration has approved Khondaya (ianalumab-bdux) for adults with severe Sjögren disease. The Khondaya injection is given once every four weeks and reduces the number of B cells, helping to calm the immune system's attack on the body's tissues."
+    },
+    {
+     "id": "85a51afb660a",
+     "title": "Diagonal Therapeutics files for US IPO, adding to wave of biotech listings",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRVRpcmR0ck9sM3ZxOWU4UEdKNVdreDEtSVpnNW5DbXFXNXI0cjE3TnRRRDI2a3Nwd1RYOC1ORHJKUXdPRmx2RWJGeHFkYTNHU0hHeXBMVDJnbmQxUTNvWDBMUmVWaUIzaWEzUWhZNG5QeVRLSzVBQnljSFI4cVBwc1RES3VMbDNyLVlkWWgxWXJ0cGZCUVp3WTRB?oc=5",
+     "source": "SRN News",
+     "published": 1797638604,
+     "text": "Diagonal Therapeutics files for US IPO, adding to wave of biotech listings SRN News"
+    },
+    {
+     "id": "5e3b66d45185",
+     "title": "STAT+: Claude ‘conjectures’ some very weird biology",
+     "link": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/",
+     "source": "STAT News",
+     "published": 1797609485,
+     "text": "Anthropic released a batch of potential discoveries made with its AI model Claude — and the results are, well, weird."
+    },
+    {
+     "id": "4170b5a10d3f",
+     "title": "Extreme temperatures pose greatest danger to those with ill health and social disadvantage",
+     "link": "https://medicalxpress.com/news/2026-12-extreme-temperatures-pose-greatest-danger.html",
+     "source": "Medical Xpress",
+     "published": 1797633606,
+     "text": "People who are both chronically ill and socially disadvantaged face more than 10 times the risk of death from extremely hot or cold spells relative to other groups, finds a study led by a University College London (UCL) researcher."
+    },
+    {
+     "id": "f0fa917a332c",
+     "title": "Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdlBab1ZRV21Xdk9rLVRGbFNtUDJ5dTBsNlJkWXUyM0pGZmV2aWVuaURvbzFoVHE0LVppNkRIQmk0Z0wxT1duS2Z0aFNjdnVNb1V4d25RcTZ3WkNkVlItUmVBT0ZHMmFlU0hUZWRJdURRWTQwbWowOXBqTDZIX2w2WjI3WE80OExpeEU3YUtwU3QzY1ZxeHVVTDhwSXJxNGs5T3VDUkxpMm5oWHZpWm5paw?oc=5",
+     "source": "Bloomberg",
+     "published": 1797638191,
+     "text": "Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO Bloomberg"
+    },
+    {
+     "id": "94f7affdda8d",
+     "title": "CDC director announces some laid-off employees are returning to agency",
+     "link": "https://www.statnews.com/2026/12/18/cdc-employees-reinstated-court-battle-government-layoffs/",
+     "source": "STAT News",
+     "published": 1797607623,
+     "text": "The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs."
+    },
+    {
+     "id": "923ff0c68792",
+     "title": "Triple burden of malnutrition hits Ecuador's youngest children",
+     "link": "https://medicalxpress.com/news/2026-12-triple-burden-malnutrition-ecuador-youngest.html",
+     "source": "Medical Xpress",
+     "published": 1797628801,
+     "text": "Ecuador is facing a \"triple burden\" of malnutrition in early childhood, in which undernutrition, obesity and anemia coexist, according to a study led by researchers at City St George's and published in The Lancet Regional Health—Americas."
+    },
+    {
+     "id": "ff21e7f97363",
+     "title": "Hims & Hers Adds Novo's Glemway® To Weight Loss Offering Following FDA Approval",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNR3hkTXg3Z0lhalRPbDVWelNzTzdocEVVVUtVNUpTV09mOXRVajA3NWJuemJ5N2ZEb3pXclREZ2g2SVlZWGFHZlFIbXRzc0tpVHNEVFlvUmNiSUk0RkxzcUNZeldHbG8yRVQzM0M0NFVVc3NOcXRVS0hONEJxbHF3bDBzSUNXNmVLVTZnYms4SnFpclZsWEk5cmRFd0xtUmRpZ0lEZU9HSE81RWhwbHRER3Fhczk2enlheUJJYVFobEJfWEhNYjlnRmdiRHphem5CYjE4VEtJNHlwUTNjdTBn?oc=5",
+     "source": "TradingView",
+     "published": 1797636239,
+     "text": "Hims & Hers Adds Novo's Glemway® To Weight Loss Offering Following FDA Approval TradingView"
+    },
+    {
+     "id": "70e644523944",
+     "title": "STAT+: Up and down the ladder: The latest comings and goings",
+     "link": "https://www.statnews.com/pharmalot/2026/12/18/pharma-biotech-jobs-up-down-ladder/",
+     "source": "STAT News",
+     "published": 1797606855,
+     "text": "From new hires to departures, promotions and transfers, here are the latest comings and goings in the pharmaceutical industry."
+    },
+    {
+     "id": "9cb08a67d0e6",
+     "title": "Molecular brake keeps prostate cancer from turning more aggressive in lab models",
+     "link": "https://medicalxpress.com/news/2026-12-molecular-prostate-cancer-aggressive-lab.html",
+     "source": "Medical Xpress",
+     "published": 1797626401,
+     "text": "A team of researchers at Memorial Sloan Kettering Cancer Center (MSK) has identified what appears to be a critical biological brake that prevents common prostate cancers from transforming into one of the disease's deadliest forms. The discovery, published in Science, could eventually lead to treatments that stop or even reverse the development of neuroendocrine prostate cancer (NEPC)."
+    },
+    {
+     "id": "2a294fb6574e",
+     "title": "Legend Biotech (LEGN) Stock May Trade Below Fair Value Despite Fresh LB2501 Trial Data",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZmRVSzhVNkdzcHE5a0RyZkJTUUd6WjRZVFpjTjVmc3ZEcG1vaFd3SXcyWDZFTGJ3NFoyNGFQMDBTWTE3NzN5NFJ4ZjFGOFU3a2hpZzBDODIzQUdmbWZmTHNrWHdNMGJ1aDhoNWU1b3JFY0FkckZ6UTVZUm5GWUExZEZSa29RSXpYMWJ4TFVxTjE5ZmdU?oc=5",
+     "source": "Yahoo Finance",
+     "published": 1797635671,
+     "text": "Legend Biotech (LEGN) Stock May Trade Below Fair Value Despite Fresh LB2501 Trial Data Yahoo Finance"
+    },
+    {
+     "id": "18de91974fa9",
+     "title": "What to expect in biotech in 2027",
+     "link": "https://www.statnews.com/2026/12/18/readout-loud-podcast-biotech-2027-mrna-cancer-vaccine-grail-blood-test/",
+     "source": "STAT News",
+     "published": 1797605773,
+     "text": "What's in store for biotech in 2027? Our hosts give their predictions on this week's episode of the \"Readout LOUD\" podcast."
+    },
+    {
+     "id": "1bf9511b243a",
+     "title": "Finding it hard to stay active because of a disability? Here are 5 things that can help",
+     "link": "https://medicalxpress.com/news/2026-12-hard-stay-disability.html",
+     "source": "Medical Xpress",
+     "published": 1797625206,
+     "text": "We all know being physically active is good for our health. But for the 5.5 million Australians living with disability, being active isn't as simple as following advice to \"move more.\""
+    },
+    {
+     "id": "cd294104b673",
+     "title": "Westchester, New York woman joins Alzheimer's clinical trial at Yale University to advance research",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMGFCaHA5TjVLM0dfVm9GS0FZTzk5cWlkUDRXUkkzSldiSzdrZE9SMlU0UGQ3RE44NDA2akNWZ3NzMDVYdVctdkNYbXpDTzBfUC12eDBNWDRKcWhhMkMzWEwxdXV2ZVZMdTRsRzVNZGV4Sk4zT2FJZjJjbG8yOXNzTHRhc0hnZktuM042T2NUMTZOU1hfamcwRDJNdXVUTkhGbjRER1liRkRmRU41MDJPTHN4QlhNeHIxSjBqQ0U2ZDFfYlnSAcgBQVVfeXFMT0ZWcEVMN1B5anE1am12bVA5RVIxSllDUE1OQkFXbzUyRWhlT2oxRlBzaG1JSXRwWUlJNWZBWFA2VWZLTDN3OHd3YkZCdkhtZEhpbF9ObWNkeUMyRzdfNVJIVHZVV3ptTnItbTJTTnJUV1dDU05fWTRDc2thM0hoekRBOXllamd6bDV4M2RqRHNpV0dKaVVmeWdDS21CU3BsdjIyVzI5SllBQloxV1hkaE53VjJDenZ1Um03eHJlTUNKWmNmMzRNQnk?oc=5",
+     "source": "ABC7 New York",
+     "published": 1797635367,
+     "text": "Westchester, New York woman joins Alzheimer's clinical trial at Yale University to advance research ABC7 New York"
+    }
+   ]
+  }
+ ],
+ "title": "ข่าวประจำวัน"
+}
