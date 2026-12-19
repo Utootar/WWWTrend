@@ -1,0 +1,1673 @@
+{
+ "date": "2026-12-20",
+ "collected_at": "2026-12-20T06:53:35+07:00",
+ "models": [
+  "gemini/gemini-flash-latest",
+  "gemini/gemini-flash-lite-latest"
+ ],
+ "summary_failed": 87,
+ "prices": [
+  {
+   "symbol": "^GSPC",
+   "label": "S&P 500",
+   "close": 7301.3301,
+   "prev_close": 7196.6001,
+   "change_pct": 1.46,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "^IXIC",
+   "label": "Nasdaq",
+   "close": 24888.1797,
+   "prev_close": 24420.1797,
+   "change_pct": 1.92,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "^DJI",
+   "label": "Dow Jones",
+   "close": 49574.6289,
+   "prev_close": 48973.7891,
+   "change_pct": 1.23,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "^VIX",
+   "label": "VIX (ดัชนีความกลัว)",
+   "close": 17.39,
+   "prev_close": 20.38,
+   "change_pct": -14.67,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "^TNX",
+   "label": "บอนด์สหรัฐ 10 ปี (%)",
+   "close": 4.979,
+   "prev_close": 4.971,
+   "change_pct": 0.16,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "DX-Y.NYB",
+   "label": "ดัชนีดอลลาร์",
+   "close": 106.29,
+   "prev_close": 106.05,
+   "change_pct": 0.23,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "CL=F",
+   "label": "น้ำมัน WTI",
+   "close": 81.25,
+   "prev_close": 81.51,
+   "change_pct": -0.32,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "BZ=F",
+   "label": "น้ำมัน Brent",
+   "close": 90.02,
+   "prev_close": 89.66,
+   "change_pct": 0.4,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "GC=F",
+   "label": "ทองคำ (ดอลลาร์/ออนซ์)",
+   "close": 3677.8999,
+   "prev_close": 3734.6001,
+   "change_pct": -1.52,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "THB=X",
+   "label": "บาทต่อดอลลาร์",
+   "close": 34.19,
+   "prev_close": 34.03,
+   "change_pct": 0.47,
+   "as_of": "2026-12-19",
+   "currency": "THB"
+  },
+  {
+   "symbol": "SMH",
+   "label": "กองชิป SMH",
+   "close": 470.61,
+   "prev_close": 468.28,
+   "change_pct": 0.5,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "XLV",
+   "label": "กองสุขภาพ XLV",
+   "close": 178.04,
+   "prev_close": 177.8,
+   "change_pct": 0.13,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  }
+ ],
+ "theme_prices": [
+  {
+   "symbol": "GEV",
+   "label": "GE Vernova · ไฟฟ้าจาก AI",
+   "close": 817.66,
+   "prev_close": 805.2,
+   "change_pct": 1.55,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "POWL",
+   "label": "Powell Industries · ไฟฟ้าจาก AI",
+   "close": 166.88,
+   "prev_close": 165.72,
+   "change_pct": 0.7,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "FIX",
+   "label": "Comfort Systems · ไฟฟ้าจาก AI",
+   "close": 1217.38,
+   "prev_close": 1209.9301,
+   "change_pct": 0.62,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "CEG",
+   "label": "Constellation · ไฟฟ้าจาก AI",
+   "close": 273.67,
+   "prev_close": 268.03,
+   "change_pct": 2.1,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "VST",
+   "label": "Vistra · ไฟฟ้าจาก AI",
+   "close": 139.86,
+   "prev_close": 135.5,
+   "change_pct": 3.22,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "NEE",
+   "label": "NextEra · ไฟฟ้าจาก AI",
+   "close": 82.24,
+   "prev_close": 81.33,
+   "change_pct": 1.12,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "GULF.BK",
+   "label": "Gulf Energy · ไฟฟ้าจาก AI",
+   "close": 59.5,
+   "prev_close": 58.5,
+   "change_pct": 1.71,
+   "as_of": "2026-12-18",
+   "currency": "THB"
+  },
+  {
+   "symbol": "GPSC.BK",
+   "label": "GPSC · ไฟฟ้าจาก AI",
+   "close": 49.9,
+   "prev_close": 49.3,
+   "change_pct": 1.22,
+   "as_of": "2026-12-18",
+   "currency": "THB"
+  },
+  {
+   "symbol": "CAT",
+   "label": "Caterpillar · ไฟฟ้าจาก AI",
+   "close": 571.11,
+   "prev_close": 569.64,
+   "change_pct": 0.26,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "BE",
+   "label": "Bloom Energy · ไฟฟ้าจาก AI",
+   "close": 212.87,
+   "prev_close": 212.21,
+   "change_pct": 0.31,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "LNG",
+   "label": "Cheniere · LNG นอกอ่าวเปอร์เซีย",
+   "close": 306.63,
+   "prev_close": 305.67,
+   "change_pct": 0.31,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "KMI",
+   "label": "Kinder Morgan · LNG นอกอ่าวเปอร์เซีย",
+   "close": 32.53,
+   "prev_close": 31.79,
+   "change_pct": 2.33,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "PTTEP.BK",
+   "label": "PTTEP · LNG นอกอ่าวเปอร์เซีย",
+   "close": 139.0,
+   "prev_close": 139.0,
+   "change_pct": 0.0,
+   "as_of": "2026-12-18",
+   "currency": "THB"
+  },
+  {
+   "symbol": "PTT.BK",
+   "label": "PTT · LNG นอกอ่าวเปอร์เซีย",
+   "close": 37.6,
+   "prev_close": 37.3,
+   "change_pct": 0.8,
+   "as_of": "2026-12-18",
+   "currency": "THB"
+  },
+  {
+   "symbol": "005930.KS",
+   "label": "Samsung · ชิปหน่วยความจำ",
+   "close": 178100.0,
+   "prev_close": 179000.0,
+   "change_pct": -0.5,
+   "as_of": "2026-12-18",
+   "currency": "KRW"
+  },
+  {
+   "symbol": "MU",
+   "label": "Micron · ชิปหน่วยความจำ",
+   "close": 806.37,
+   "prev_close": 859.81,
+   "change_pct": -6.22,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "000660.KS",
+   "label": "SK Hynix · ชิปหน่วยความจำ",
+   "close": 1225000.0,
+   "prev_close": 1224000.0,
+   "change_pct": 0.08,
+   "as_of": "2026-12-18",
+   "currency": "KRW"
+  },
+  {
+   "symbol": "SNDK",
+   "label": "Sandisk · ชิปหน่วยความจำ",
+   "close": 92.32,
+   "prev_close": 96.55,
+   "change_pct": -4.38,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "DK",
+   "label": "Delek US · โรงกลั่น/ดีเซล",
+   "close": 56.24,
+   "prev_close": 53.96,
+   "change_pct": 4.23,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "VLO",
+   "label": "Valero · โรงกลั่น/ดีเซล",
+   "close": 357.36,
+   "prev_close": 347.49,
+   "change_pct": 2.84,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "MPC",
+   "label": "Marathon Petroleum · โรงกลั่น/ดีเซล",
+   "close": 359.81,
+   "prev_close": 353.0,
+   "change_pct": 1.93,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "TOP.BK",
+   "label": "Thai Oil · โรงกลั่น/ดีเซล",
+   "close": 53.75,
+   "prev_close": 53.0,
+   "change_pct": 1.42,
+   "as_of": "2026-12-18",
+   "currency": "THB"
+  },
+  {
+   "symbol": "XOM",
+   "label": "ExxonMobil · โรงกลั่น/ดีเซล",
+   "close": 154.31,
+   "prev_close": 150.13,
+   "change_pct": 2.78,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "CVX",
+   "label": "Chevron · โรงกลั่น/ดีเซล",
+   "close": 200.57,
+   "prev_close": 196.74,
+   "change_pct": 1.95,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "CRWD",
+   "label": "CrowdStrike · ไซเบอร์ยุค AI",
+   "close": 255.14,
+   "prev_close": 241.1,
+   "change_pct": 5.82,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "PANW",
+   "label": "Palo Alto Networks · ไซเบอร์ยุค AI",
+   "close": 487.45,
+   "prev_close": 465.99,
+   "change_pct": 4.61,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "FTNT",
+   "label": "Fortinet · ไซเบอร์ยุค AI",
+   "close": 189.82,
+   "prev_close": 179.48,
+   "change_pct": 5.76,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "BE8.BK",
+   "label": "Beryl 8 Plus · ไซเบอร์ยุค AI",
+   "close": 3.88,
+   "prev_close": 3.88,
+   "change_pct": 0.0,
+   "as_of": "2026-12-18",
+   "currency": "THB"
+  },
+  {
+   "symbol": "AMGN",
+   "label": "Amgen · สุขภาพ/ยาผลทดลองเด่น",
+   "close": 475.54,
+   "prev_close": 471.95,
+   "change_pct": 0.76,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "MRK",
+   "label": "Merck · สุขภาพ/ยาผลทดลองเด่น",
+   "close": 136.02,
+   "prev_close": 137.89,
+   "change_pct": -1.36,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "NVO",
+   "label": "Novo Nordisk · สุขภาพ/ยาผลทดลองเด่น",
+   "close": 38.49,
+   "prev_close": 40.21,
+   "change_pct": -4.28,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "LLY",
+   "label": "Eli Lilly · สุขภาพ/ยาผลทดลองเด่น",
+   "close": 1315.0,
+   "prev_close": 1325.0,
+   "change_pct": -0.75,
+   "as_of": "2026-12-18",
+   "currency": "USD"
+  },
+  {
+   "symbol": "BDMS.BK",
+   "label": "Bangkok Dusit Medical · สุขภาพ/ยาผลทดลองเด่น",
+   "close": 20.55,
+   "prev_close": 20.55,
+   "change_pct": 0.0,
+   "as_of": "2026-12-18",
+   "currency": "THB"
+  }
+ ],
+ "categories": [
+  {
+   "key": "us_stocks",
+   "label": "หุ้นสหรัฐ",
+   "items": [
+    {
+     "id": "d57ec31f1f5f",
+     "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+     "link": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+     "source": "CNBC Top News",
+     "published": 1797704398,
+     "text": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+     "summary_th": "ความผันผวนของตลาดหุ้นวอลล์สตรีทเมื่อสัปดาห์ก่อนเน้นย้ำถึงความสำคัญของการถือเงินสด",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "wall street",
+      "stocks",
+      "market volatility"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "97250eaad793",
+     "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+     "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8",
+     "source": "MarketWatch",
+     "published": 1797717600,
+     "text": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+     "summary_th": "พ่อแม่ขายบ้านราคา $850,000 ให้พี่ชายที่ไม่มีเงินในราคาลดพิเศษ",
+     "importance": 0,
+     "numbers": [
+      "$850,000"
+     ],
+     "tags": [
+      "real estate",
+      "family finance"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "e4395923dfa8",
+     "title": "S&P 500 Is Trading Below Its 10-Year Average Valuation After the AI Selloff",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcXU5OTc4Y21CaW5Wd0xmQVJUTzRpdG1rMExXQUtaVVlYLXlRNjN2cHhpZXFfeHhkNG55OWQwSVJpLUU0T09oUUpBeEpESDVjVW1sSDVHMUhWZXctQVQzVmtDdTJlNlh5emNpRUdwRS1fanR3UGNzWWJ2TUFfQ25WMzZWVEhMOUJxSVdEeWJVejQyWllRX2FoSnMyR1NKMFZDckJaWFFpUE1sM2c?oc=5",
+     "source": "Coinpaper",
+     "published": 1797723596,
+     "text": "S&P 500 Is Trading Below Its 10-Year Average Valuation After the AI Selloff Coinpaper",
+     "summary_th": "ดัชนี S&P 500 ซื้อขายต่ำกว่าค่าเฉลี่ย 10 ปีหลังจากการเทขายหุ้น AI",
+     "importance": 2,
+     "numbers": [
+      "10"
+     ],
+     "tags": [
+      "s&p 500",
+      "ai",
+      "valuation"
+     ],
+     "entities": [
+      "S&P 500"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "1a42bb5a1bec",
+     "title": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
+     "link": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
+     "source": "CNBC Top News",
+     "published": 1797694201,
+     "text": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.",
+     "summary_th": "ผู้เชี่ยวชาญให้คำแนะนำวิธีรับมือเมื่อรู้สึกแปลกๆ กับความสำเร็จในการทำงานของเพื่อน",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "career",
+      "friendship"
+     ],
+     "entities": [
+      "Anna Goldfarb"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "67ab91bb4984",
+     "title": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
+     "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736",
+     "source": "MarketWatch",
+     "published": 1797693180,
+     "text": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here’s why we’re returning to retro devices and analog everything.",
+     "summary_th": "นักช้อป Gen Z จำนวน 78% ต้องการของขวัญย้อนยุคแบบไม่มีหน้าจอในช่วงวันหยุดนี้",
+     "importance": 1,
+     "numbers": [
+      "78%"
+     ],
+     "tags": [
+      "retail",
+      "gen z",
+      "retro tech"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "d93185d43e57",
+     "title": "Ouster: 3 Key Takeaways for Long-Term Investors",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EUVJVb2lTSWlVYmlSNjdnb1hOU29aUmZtRGM5TmFUT1FPQjJ2aVRJLVpYVF8zdU10UVU1c2hydjJqSi1fcldnWE94NzkwYnJEUlN0NXBubUs2NkhZVm51SktmWmVTMVF3cEpVa0FQbWtkQ29lQm5vX2JnTEZpajA?oc=5",
+     "source": "Nasdaq",
+     "published": 1797722100,
+     "text": "Ouster: 3 Key Takeaways for Long-Term Investors Nasdaq",
+     "summary_th": "บทวิเคราะห์ 3 ประเด็นสำคัญสำหรับนักลงทุนระยะยาวในหุ้น Ouster",
+     "importance": 1,
+     "numbers": [
+      "3"
+     ],
+     "tags": [
+      "ouster",
+      "investing"
+     ],
+     "entities": [
+      "Ouster"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "7b0a5bf4cf0c",
+     "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+     "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+     "source": "CNBC Top News",
+     "published": 1797690601,
+     "text": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
+     "summary_th": "สภาคองเกรสสหรัฐฯ อาจพิจารณาปรับปรุงระบบการออมเพื่อการเกษียณผ่านร่างกฎหมาย 'Secure 3.0'",
+     "importance": 2,
+     "numbers": [
+      "3.0"
+     ],
+     "tags": [
+      "congress",
+      "retirement savings",
+      "policy"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "351febfe8c4b",
+     "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
+     "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24",
+     "source": "MarketWatch",
+     "published": 1797692400,
+     "text": "How to prepare your kids for those pervasive consumer installment loans.",
+     "summary_th": "บริการซื้อก่อนจ่ายทีหลังเป็นความเสี่ยงสำหรับวัยรุ่นที่กำลังเรียนรู้เรื่องการเงิน",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "bnpl",
+      "personal finance",
+      "teens"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "f009c28dac7f",
+     "title": "3 Key Takeaways Investors Should Know About York Space Systems Stock",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNk5uVkwwRjZfamF6Q1NHNVl3VnJZVndQMFh3QmVlNGQyVDV5NkNDR3JKdlA1ZURXVE14OWdzNm9mRE4yX3Bycmh4bkZPOFl6RG1raHlLVWxSQ0huU1d6TEFmRGxYN0xTYjdiWWpKRVktRFNDWDNHY00zR1F0U1VnZ0NBT2lBZWtTel9aYVJqTldsakNCUU1CZ0kwTmZyTmJwblE?oc=5",
+     "source": "Nasdaq",
+     "published": 1797721920,
+     "text": "3 Key Takeaways Investors Should Know About York Space Systems Stock Nasdaq",
+     "summary_th": "3 ประเด็นสำคัญที่นักลงทุนควรรู้เกี่ยวกับหุ้น York Space Systems",
+     "importance": 1,
+     "numbers": [
+      "3"
+     ],
+     "tags": [
+      "york space systems",
+      "stocks"
+     ],
+     "entities": [
+      "York Space Systems"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "146c98eb1850",
+     "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+     "link": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
+     "source": "CNBC Top News",
+     "published": 1797685802,
+     "text": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.",
+     "summary_th": "กลุ่ม Gen Z ที่กำลังจะอายุครบ 30 ปีสะท้อนมุมมองเกี่ยวกับการเติบโตเป็นผู้ใหญ่",
+     "importance": 0,
+     "numbers": [
+      "30",
+      "500"
+     ],
+     "tags": [
+      "gen z",
+      "adulthood"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "051ae4b5241f",
+     "title": "Better AI Stock for 2027: Nvidia vs. Anthropic",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WUmUyNnZTMHE0aHd4aXJFZ2gwbmNCT0tBN3o5cUdKRTc5a0gtcDZ3NE1kSkxnNkZkbDBWTER0VE44dEFUSHRMYjhTOVZ5aHNmSGM2dlhDci1EaUFOcVh3c0hTTmxpcVZ2cjc5SUhsOUZTVy1DQ0Q5eF9xVlk?oc=5",
+     "source": "Nasdaq",
+     "published": 1797721500,
+     "text": "Better AI Stock for 2027: Nvidia vs. Anthropic Nasdaq",
+     "summary_th": "เปรียบเทียบหุ้น AI ระหว่าง Nvidia และ Anthropic สำหรับปี 2027",
+     "importance": 1,
+     "numbers": [
+      "2027"
+     ],
+     "tags": [
+      "ai",
+      "nvidia",
+      "anthropic"
+     ],
+     "entities": [
+      "Nvidia",
+      "Anthropic"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "ddbb48b3adeb",
+     "title": "SSR Mining: 3 Key Takeaways for Long-Term Investors",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakNDTkUwRVUzUU0yY3B1YXlYbEJhQk5JOWRINXJocExtdG5wTXZOOW9kc2ZiYncwa1N6QmVYaEtGZUhjdS1ZUTFnT2J3aHZiWTZnYzdvV3MzeTF2eUJXLW9HRTVwSEJnTDRiT2gxS1hGb0FRRi14TVljeFJNRGxkTkU2TDg?oc=5",
+     "source": "Nasdaq",
+     "published": 1797720600,
+     "text": "SSR Mining: 3 Key Takeaways for Long-Term Investors Nasdaq",
+     "summary_th": "3 ประเด็นสำคัญสำหรับนักลงทุนระยะยาวในหุ้น SSR Mining",
+     "importance": 1,
+     "numbers": [
+      "3"
+     ],
+     "tags": [
+      "ssr mining",
+      "investing"
+     ],
+     "entities": [
+      "SSR Mining"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "d4141a36f039",
+     "title": "Recursion Pharmaceuticals: 3 Key Takeaways for Long-Term Investors",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaVMtc1J2VGNYelBYZkM2cURhdEpxVEdqeWxtSWxKLTRLc21hdWgyVUhHMXpPSjNOY3VVaFJ3N0NyTUVJWjNLM2dTMXY1UGNoVktrTS1sbmNLRGFFTXV2UHZoT3V0cEZveGJzR1RHR09PZHdna2FaaW1nSGtRbEtjVFNUclM1enNZWmlhVTI2QVlrNklZRmhUQQ?oc=5",
+     "source": "Nasdaq",
+     "published": 1797717300,
+     "text": "Recursion Pharmaceuticals: 3 Key Takeaways for Long-Term Investors Nasdaq",
+     "summary_th": "3 ประเด็นสำคัญสำหรับนักลงทุนระยะยาวในหุ้น Recursion Pharmaceuticals",
+     "importance": 1,
+     "numbers": [
+      "3"
+     ],
+     "tags": [
+      "recursion pharmaceuticals",
+      "investing"
+     ],
+     "entities": [
+      "Recursion Pharmaceuticals"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "a6ccfe2fb09a",
+     "title": "Nasdaq 100 Forecast: NDX rebounds despite hawkish Fed expectations & AI concerns",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeUtEaExYOVJmTHNSY0puOHBMcWNzZDkwQTFVT1M1b0drS3pEMUhwQWhYV1VuVnBCbUs3RVJHZ3lxMnpYM1dWZExjRHU5RVJkOF9wRUp4eWQ0ZXVEZnpHM2dzWDlsOTBCcGpBUktvUGg4WnBKOERQS0Z5NXdubjdKMWJEU1JDZzY4UGxjTXh1bTliRktDSFJyRkNPa0hSdXRkQlg3NW1zeGo2TTEyVVZsUHdUVG4wSHY0cHZQcGVxTFhlQU5UYXln?oc=5",
+     "source": "Forex.com",
+     "published": 1797716690,
+     "text": "Nasdaq 100 Forecast: NDX rebounds despite hawkish Fed expectations & AI concerns Forex.com",
+     "summary_th": "ดัชนี Nasdaq 100 ฟื้นตัวขึ้นแม้จะมีความกังวลเรื่อง AI และความคาดหวังนโยบายการเงินที่เข้มงวดจาก Fed",
+     "importance": 2,
+     "numbers": [
+      "100"
+     ],
+     "tags": [
+      "nasdaq 100",
+      "fed",
+      "ai"
+     ],
+     "entities": [
+      "Nasdaq",
+      "Fed"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "5ad8028ad06d",
+     "title": "Warren Buffett Said in 1999 That the Stock Market Was Unlikely to Repeat Its Previous 17 Years. History Says He Was Right.",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVWhIU1lrai1aRl9VUW5VaUZvZFFibENyejU5R3A2OFB5VVpKRnl2MVlHOTNVb2oyS2lacmhVVWZkWUotcFJrZ2NlZy1oandZYTJCUkNFV0Iyc3hxZ3RpUVdCMngzMkFHY1dEdkNpZDd1cXNOM3hyc09ZdWJsSjJZd1FGVldOeUFoNzl3QnVwUWFMXzZBZ0lWMnV6d2tMTE1mTGpuUkJtLTFOOWxaZEMtc3cwb2RoSmlyaElMYXBwZ05keG5ZTGhZcHNRZHVUdno0MDlHajRpazd4ZGJYSHdINTVpZmh4eXFHZm02NE1ibXpzLThFX2c?oc=5",
+     "source": "The Motley Fool",
+     "published": 1797716281,
+     "text": "Warren Buffett Said in 1999 That the Stock Market Was Unlikely to Repeat Its Previous 17 Years. History Says He Was Right. The Motley Fool",
+     "summary_th": "ย้อนรอยคำกล่าวของ Warren Buffett ในปี 1999 เกี่ยวกับผลตอบแทนของตลาดหุ้น",
+     "importance": 1,
+     "numbers": [
+      "1999",
+      "17"
+     ],
+     "tags": [
+      "warren buffett",
+      "stock market"
+     ],
+     "entities": [
+      "Warren Buffett"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "085d1d9dbef2",
+     "title": "Williams Companies: 3 Key Takeaways for Long-Term Investors",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcGFibFQwTUpXX0lMOEJtS1NzbGxoRndpdjhqRV9welN2LW03S3E5bDg0LUQ1MHhkRE9oSFlpeUMwdzVkQmpJczVBaThDcjFWd2JyVkdOa2RWSW1yeWdha3pVVGg4MEpaNGNZM3J2X0xwc3JqczdTYTJIblZFcjMwSER5WkpDRnhlTGVwUFhnbw?oc=5",
+     "source": "Nasdaq",
+     "published": 1797716100,
+     "text": "Williams Companies: 3 Key Takeaways for Long-Term Investors Nasdaq",
+     "summary_th": "3 ประเด็นสำคัญสำหรับนักลงทุนระยะยาวในหุ้น Williams Companies",
+     "importance": 1,
+     "numbers": [
+      "3"
+     ],
+     "tags": [
+      "williams companies",
+      "investing"
+     ],
+     "entities": [
+      "Williams Companies"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "3d50e9f4b7aa",
+     "title": "Global X Nasdaq-100 Income Edge ETF (EDGQ) ETF Price and Holdings",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQclVQLUdfdVd4VE5TR3RoRVFTYy1KQml0ZVdySVY4T01mSi1LaXB3NGpUbm1XTGJ6bVhTY0FuQ2pBM3h2M0RsUHp0MDltOVl6MlMxRUt4R3A4UjZFVzJYUVRjeVVhVW9abHhSRUdWdUs4TEhaY21lQk94Y3hjekJQa2JHZEJsSVdFV2RQdXo5Z19iQ3EyQnozQw?oc=5",
+     "source": "Business Insider",
+     "published": 1797714772,
+     "text": "Global X Nasdaq-100 Income Edge ETF (EDGQ) ETF Price and Holdings Business Insider",
+     "summary_th": "ข้อมูลราคาและสินทรัพย์ของกองทุน Global X Nasdaq-100 Income Edge ETF",
+     "importance": 1,
+     "numbers": [
+      "100"
+     ],
+     "tags": [
+      "etf",
+      "nasdaq-100"
+     ],
+     "entities": [
+      "Global X"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "539bdf6087cb",
+     "title": "Archrock: 3 Key Takeaways for Long-Term Investors",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQUtiZWhPM1NrTlFfclpBcWY2dTBvLUdPbmFGOUpHV0M4NTJMQ3p1TTFlNFc0dURadU5ZN2RmUV9qbDRMNEZiR1RjSEd3XzNETGsweG8zNWdMb1B4ZzlOcVNEbXhQbGdjTEI2dDFMWHBRMzNrN2YwNGEwM29aSjdEOEx3?oc=5",
+     "source": "Nasdaq",
+     "published": 1797714000,
+     "text": "Archrock: 3 Key Takeaways for Long-Term Investors Nasdaq",
+     "summary_th": "3 ประเด็นสำคัญสำหรับนักลงทุนระยะยาวในหุ้น Archrock",
+     "importance": 1,
+     "numbers": [
+      "3"
+     ],
+     "tags": [
+      "archrock",
+      "investing"
+     ],
+     "entities": [
+      "Archrock"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "d08cb5f34847",
+     "title": "Seahawks star QB rises in Fox Sports' latest QB stock market update",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMjNOUDF0cEtYOVdMTzdFbjhLX3FkWlZ4TGxjNjlmQWpVUEp0S05fd3NsbE1aQjEyaHBHVGdnQmdtWWVzUjhkUWtqT2I0TW56bVpHd1FSdkR6NnI3bGNTekJKRllZSy1Nc29XWVl3RDEyakdDLTVRSks0aURTa21sdmlGR3RrV0Y4M2hWT0N0ai1CbkN3UV9GVDRSSk1aV0lGYkVybEc2TUhFckNmRXU2TjI3MHlJZzdyZzdxWVJHWjBzMlAwMEMzNzRwTTNMRE9sazRoY1hxT2JxOVV3ZVd5VHBZVl96Zw?oc=5",
+     "source": "Seahawks Wire",
+     "published": 1797712800,
+     "text": "Seahawks star QB rises in Fox Sports' latest QB stock market update Seahawks Wire",
+     "summary_th": "ควอเตอร์แบ็คดาวรุ่งของทีม Seahawks ขยับอันดับสูงขึ้นในการจัดอันดับอัปเดตตลาดหุ้นควอเตอร์แบ็คของ Fox Sports",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "nfl",
+      "seahawks",
+      "quarterback"
+     ],
+     "entities": [
+      "Seahawks",
+      "Fox Sports"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "db4025e99b49",
+     "title": "If the Stock Market Crashes in 2027, These Are the First 4 Stocks I'd Buy.",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa3NGZmItVGV3SXVlMTQxYjd5UUdRUWZQUGpCcFJQbFVELURTQnFnOXlleENIQTBuNW5OVGJuQUZIRExrRDF1cGJFSVo3S1o3MFJteFZoVFNQTG8tLWFTdUdMamJHdk1OZVpNMGJIUDFNYnBRUTBZeVZsUlYwY2VWcUhJelNmZmVPRHVvRGhnT2xFYVBDMnlj?oc=5",
+     "source": "Nasdaq",
+     "published": 1797712620,
+     "text": "If the Stock Market Crashes in 2027, These Are the First 4 Stocks I'd Buy. Nasdaq",
+     "summary_th": "รายชื่อ 4 หุ้นแรกที่จะเข้าซื้อหากตลาดหุ้นเกิดการล่มในปี 2027",
+     "importance": 1,
+     "numbers": [
+      "2027",
+      "4"
+     ],
+     "tags": [
+      "stock market",
+      "crash",
+      "stocks"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "6a1b33015922",
+     "title": "Astera: 3 Key Takeaways for Long-Term Investors",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3WWtDRDNHZm9BRGtHTU1sV0l1dERwMnRKc2N6NlNsQzFudmhCZUVoWWJ3Zm1Ub0ZHS1cyQ0ZhemJLR21CZDgtRTd1SmxNUFhFVVpMRDFNdkRFYnpfMnl4eHpuMm9RbDBFalZNLS1namRzc01obUtzTjNSd0RIdnc?oc=5",
+     "source": "Nasdaq",
+     "published": 1797712200,
+     "text": "Astera: 3 Key Takeaways for Long-Term Investors Nasdaq",
+     "summary_th": "3 ประเด็นสำคัญเกี่ยวกับ Astera สำหรับนักลงทุนระยะยาว",
+     "importance": 0,
+     "numbers": [
+      "3"
+     ],
+     "tags": [
+      "stocks",
+      "investing"
+     ],
+     "entities": [
+      "Astera"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "f24b22d33f8f",
+     "title": "Ivanhoe Electric Makes Arizona Copper Discovery Its 2027 Exploration Focus",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQckIwOHF4NWswWkNqSHFNenlpMjRqelcxdHU5WW1VajFiVUVwdlFSdlNZNmNvM0VITl9ITFVIY0dfb3VvT2Y5dW55alFJLTMyblljT01EeWg3cFpjdk45VFhTUkNCMi1GblRPbHRYeWl5TEdGVklqeG5rQU4wRFJERXQzQTZ5Z1A4WW0ybTE3Y2hYZmZtLW91MFA3NFJockZObE0xTEFsLTc4QQ?oc=5",
+     "source": "Nasdaq",
+     "published": 1797711120,
+     "text": "Ivanhoe Electric Makes Arizona Copper Discovery Its 2027 Exploration Focus Nasdaq",
+     "summary_th": "Ivanhoe Electric กำหนดให้การค้นพบทองแดงในรัฐแอริโซนาเป็นเป้าหมายหลักในการสำรวจสำหรับปี 2027",
+     "importance": 1,
+     "numbers": [
+      "2027"
+     ],
+     "tags": [
+      "mining",
+      "copper",
+      "exploration"
+     ],
+     "entities": [
+      "Ivanhoe Electric",
+      "Arizona"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "d19a6dea40b0",
+     "title": "3 Key Insights Investors Should Know About Rank One Computing Stock",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObzFlZkZvR3VEd2ZoQUFJMUhENmJ5ZV9qTXVSdUxlS0dLaGQ2Vks0V25ua2VDam5zN2kzb3VGVUNmNG9zemYxOFg0UFNaLUVXSjJrbkRRaC1YNHh1RFhOWGw4Mlg2ekRsYWh2bFdjY1gxNU9oVTk0WXloZXZSaG14R19hUDRGdUFvZF9KMTQzMnRnc09lbzUwRmhEM1BRWU5U?oc=5",
+     "source": "Nasdaq",
+     "published": 1797710460,
+     "text": "3 Key Insights Investors Should Know About Rank One Computing Stock Nasdaq",
+     "summary_th": "3 ข้อมูลเชิงลึกสำคัญที่นักลงทุนควรทราบเกี่ยวกับหุ้นของ Rank One Computing",
+     "importance": 0,
+     "numbers": [
+      "3"
+     ],
+     "tags": [
+      "stocks",
+      "investing"
+     ],
+     "entities": [
+      "Rank One Computing"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "1ce6265f6607",
+     "title": "Why Jabil Stock Surged 34.3% This Week",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zQTg2SXNBY0RmcG1qbHZxczk4MWMzX0RuMTVXSTA5SFMwZUE5YzRFQW51YUhwTGx2TlZheFd0QTRnMkFsSXo1Ynl1ZFRYNVNuV0c4TDdlRFdtU2QxTWNJQmVCbjI5QVpPZW5xZ1NkSjY?oc=5",
+     "source": "Nasdaq",
+     "published": 1797709980,
+     "text": "Why Jabil Stock Surged 34.3% This Week Nasdaq",
+     "summary_th": "สาเหตุที่หุ้นของ Jabil พุ่งขึ้น 34.3% ในสัปดาห์นี้",
+     "importance": 1,
+     "numbers": [
+      "34.3%"
+     ],
+     "tags": [
+      "stocks",
+      "stock surge"
+     ],
+     "entities": [
+      "Jabil"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "4a4b4483c949",
+     "title": "Finance of America: 3 Key Takeaways for Long-Term Investors",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRzFtQUtEdVpfdVowdk9aWVNYQ1dsM19FUVRQWE5mVmViSDNIcWZSZUJYYU1KNEtoV2lQeUtoM1VHMHNZZklKMUk5ZnhjZzk1U2NaT1RLMzFWbERhb0stODQ2UVpFc1NVLWlDUVRaLWtzaTdmRmN6a3diREV0Y1RCTVppUjRPRklNNXFJ?oc=5",
+     "source": "Nasdaq",
+     "published": 1797709200,
+     "text": "Finance of America: 3 Key Takeaways for Long-Term Investors Nasdaq",
+     "summary_th": "3 ประเด็นสำคัญเกี่ยวกับ Finance of America สำหรับนักลงทุนระยะยาว",
+     "importance": 0,
+     "numbers": [
+      "3"
+     ],
+     "tags": [
+      "stocks",
+      "investing"
+     ],
+     "entities": [
+      "Finance of America"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    }
+   ]
+  },
+  {
+   "key": "macro",
+   "label": "เศรษฐกิจโลกและนโยบาย",
+   "items": [
+    {
+     "id": "85b987025d77",
+     "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+     "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": 1797721529,
+     "text": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures."
+    },
+    {
+     "id": "8850b676232b",
+     "title": "France tightens security as inflation protests continue before Christmas",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaTZSXzk0bzlIRFE3RXlHQmFYeTlFeGdRbFZjUG5uZUVibEp5bUJvclU3TV9PQ2FVNm9SemNFQks1WklfYTdpNDhzRWdwb1pmcmdjOF9zbFRqNlRnNDBwcGh0Q2Y0bmlhYnVCTHE4QnVVX0Y0U21MN1l1TnNyY1VIMGxhaFp6SzVl0gGcAUFVX3lxTE5pSGluUE84eENwTk1MODZ1RnFnTUdiQ3pEV1FORF81UFdXUy1ELW9LT1BTWVRTNEVoSXdfSUhBUUJmZlpfeGptdGJlNUtFaWo3OUxvcTRVVVBvaXI5dVhKa3NCZDd4MDhLbG00OHRzS3lxT3Fkb1Y2MExlZDBKUkpYTjBDdXNPZ1loNUhyMFVVQWZ2OHQ1dVhBTzlEdQ?oc=5",
+     "source": "Chosunbiz",
+     "published": 1797719700,
+     "text": "France tightens security as inflation protests continue before Christmas Chosunbiz"
+    },
+    {
+     "id": "633d774ffe07",
+     "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+     "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": 1797712697,
+     "text": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife."
+    },
+    {
+     "id": "9b083640c284",
+     "title": "November Core PCE Inflation Forecast to Ease; Fed Outlook May Be Unchanged - News and Statistics",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeTV2MkVwR25nRlh6clk2Zk5TenF6NDNrekNYYVllNHBKUDdsZTdfMnRMeXVHLTh3dzlYcWVzeFNhTzdEQ0lzODYyUnZJMmNFdU53T3o2blZfOHF0Qk9QV0F3SnczbmpxblJWcDVmaHRoeXZNZ0lmbmhGOEtxZm5ISHNZVGhlMnVWOHBpTnowbDgxZ0ZKSDRhd19QN0lXWk1aNUxodGZPQVVhUQ?oc=5",
+     "source": "IndexBox",
+     "published": 1797718989,
+     "text": "November Core PCE Inflation Forecast to Ease; Fed Outlook May Be Unchanged - News and Statistics IndexBox"
+    },
+    {
+     "id": "bf895e4f045a",
+     "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+     "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": 1797707558,
+     "text": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies."
+    },
+    {
+     "id": "38ad63550cc9",
+     "title": "Commentary: Why is Singapore a target of US tariffs? Blame lazy thinking",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcHpDV1E1dTRobXZtZE9VUTlMNDRwY0FoLUdlaVNnR0djNmYzcjJjNS1xOURUTGgzaHMtcDZIZU54RHlpVU5iWnhoSDhKSTB1NXgzYlNuZ252UzBwVndmOXZ4MWJzQkZQVlJuMlFYMENONERxaU1Eb293bkNvWjNyaG1wVHBldFB6TmV2bjAxR2p1SHhwbXg4T0RFZlBMN0lXZHBta0Vn?oc=5",
+     "source": "CNA",
+     "published": 1797717600,
+     "text": "Commentary: Why is Singapore a target of US tariffs? Blame lazy thinking CNA"
+    },
+    {
+     "id": "e38d62729d66",
+     "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+     "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": 1797707240,
+     "text": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days."
+    },
+    {
+     "id": "eac05e3a575e",
+     "title": "Mandatory health insurance: Private hospitals risk financial crisis over poor tariffs, claims — HCPAN",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcThibWVBblAwdXdRTGhNdWhWc1RGbGtQNGF0amR3X0pxVlp0Q05xUWdXZV9hYnl6S01MM2ZEUmZ3dXhJNnJzVTBrX2xMOFJLeVZybW90cWlLbGt5X3VCeGJtQ1pwcXBVTFBRS0xOUi1fUkV5ZE9kRjIyTFlrU3hxNm9fYUhZb1RLRVFfcFgtbEtmQUJaMUZ1Z3l1S2N3VDdQMGlEZHhEaVN1MDlGUzh3WXA2M0dlSUxFTXJBTEloRFpPZXBhSU4zc3RfenhjZW_SAdQBQVVfeXFMTzVub1dYUlJiY09MYWk1RlA5RUpGSm5wcjVNSkg0cmd2Y3dnVUFrdWhidWlUUUdYYUhHY3BWS0lTT2xUbHBRbkszdEh0UnhyVHVHRy1HNTVaTExCMEVucGptQzhvMWxnZkpWVUdnMHBMbE5jZThVQlJVMXNvaVBRdU1STzBYUF9GdjJRWTdJY0NhbGNHVUNpZHEzbjYtemU0a0R3aXZwYWJzVjNXalFvZGdBUGJXZnZJRzViSTNYdnc2ZFVsb0pMNk1TZXZHWWhVdDAxQUw?oc=5",
+     "source": "Vanguard News",
+     "published": 1797714234,
+     "text": "Mandatory health insurance: Private hospitals risk financial crisis over poor tariffs, claims — HCPAN Vanguard News"
+    },
+    {
+     "id": "19d5fb45d90c",
+     "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+     "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": 1797700960,
+     "text": "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+    },
+    {
+     "id": "947b61dccd04",
+     "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEhmNDlQY1pEd2xBelRNYkxqSmFuTE91ZU9fVFFlcTNYd3FrNlkxaXNSd0Z4MFpPU3B2ZWlWb1RCcUtFUDBWbklKOVYxNHluVGVQMlR1REowVkxVNEkwZXU5aUNFU0Z6MFF4SExMdERYWUpTNHpUUHd1cG1IbTVodmMyLWxvMVU5emlxSm1CMDFSY1JoajZvTGFJQWJTTHhQWld1c0pJNlZsZ0NXS1E?oc=5",
+     "source": "Bloomberg.com",
+     "published": 1797714000,
+     "text": "Fed to Look Beyond Moderation in Preferred Inflation Gauge Bloomberg.com"
+    },
+    {
+     "id": "099878422194",
+     "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+     "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": 1797695999,
+     "text": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences."
+    },
+    {
+     "id": "272aafb4e0b4",
+     "title": "Korean stocks eye rebound as exports and US inflation data loom",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcjY5NnQ1VEpuMGJ3MVdqQ3hyaHV2TEQtQjdxaTN2cmhKMUxrd19jR19oOGtKemtNVzJpNV81QkI0QU5Cb3YwQ2QwZGhtVGd1S2k3anluUGZ2eVBMMFk2QWtiNXpyekRoQWtya2wyWUxZSlZLOW5VZ295blFCWUFSQ9IBlAFBVV95cUxQb0drRExFSkdEYW5FRFVqa1B1cDFMQ0wtWVZXRnZsY0YwTTFXcDJ2eUNGeWdYZlJWSEZ3X2xYb0MzczhQNk91S3p3TFNmUlVwMU03N3Zudzh3aGpnZzBMQVRFSmZIN0Zyd1hmLXZOZ1kzaWdRMnhWemRMOWp3cVpjenZucXZ1c0hIZ3hzVmtVbm1weHUy?oc=5",
+     "source": "Chosunbiz",
+     "published": 1797714000,
+     "text": "Korean stocks eye rebound as exports and US inflation data loom Chosunbiz"
+    },
+    {
+     "id": "060af2479c81",
+     "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+     "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": 1797685283,
+     "text": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\"."
+    },
+    {
+     "id": "7268037c31ca",
+     "title": "The Democrats’ plan to block Trump from January: “An end to tariffs and wars within 100 hours”",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPV2gxZWZMZmpoVFhtZE10M1lrOVU0dUJyc19zY2JxZTVTeUhfajhhUVoxVk84akVYSjVzLWdVMEo0ZW0yMjVVTnNicXg5aGkyYllfU21jV3JTTkE5MHJCNU5YeDZSby1HWE96RFEwVXF4d1ZWUERPM25SQkVOQzhWSUNVNVlyb0ZUUHd5dGt5UFFXUXhaZ1h6MG5FMW91Tm5SSnliYm1SVEQ2RzZvSnRjWUJTTWdwZnAyaDdkS2VvMXU5WFBlN0JseXdqUTRJTm9GaHZ2YkRLOXFXeWRnaWhYd2VESWtjbXVu?oc=5",
+     "source": "la Repubblica",
+     "published": 1797712184,
+     "text": "The Democrats’ plan to block Trump from January: “An end to tariffs and wars within 100 hours” la Repubblica"
+    },
+    {
+     "id": "95e8e3513bfd",
+     "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+     "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": 1797642838,
+     "text": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child."
+    }
+   ]
+  },
+  {
+   "key": "oil",
+   "label": "น้ำมันและพลังงาน",
+   "items": [
+    {
+     "id": "04cb29a9546c",
+     "title": "The AI Boom Is Fueling a New Copper Rush in Latin America",
+     "link": "https://oilprice.com/Energy/Energy-General/The-AI-Boom-Is-Fueling-a-New-Copper-Rush-in-Latin-America.html",
+     "source": "OilPrice.com",
+     "published": 1797717600,
+     "text": "Latin America’s copper reserves have attracted significant international investment in recent years as mining companies have raced to supply more copper to support the global green transition. Now, as the demand from data centre developers continues to grow, copper mining is expected to become even more competitive. The International Energy Agency (IEA) projects that, based on the current project pipeline, global copper supply could fall 25 per cent short of demand by 2035, with a key driver being the long lead time required to bring…"
+    },
+    {
+     "id": "1027b8947a71",
+     "title": "Iran says 4 tankers exploded in Strait of Hormuz amid maritime crackdown",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLWZmVUliR1k1MlFFcHZoeUJiVk9KM0YtUElDVjhUa044R0I1NDhFU2VqelVvYWdxNmlvWHdGaXJ2bEFDN0tiTHpUT1cxcTBZUVdjYmVQQVlQUG5qS0xiM0JuTTJnUUhFNEQyb2Q0WEZ1S2NSQUdJcGJFeHVIbDl3MGJFVUFEbmZS0gGcAUFVX3lxTE9pZ0pfYjRlQVg0OGRISHRYY0tPRVc2LTdFblZiakhTODVjSThVa2N0VF9zWFJ5WXFRNXRQNVVNVkxDWUNua0xtSG40amhKUnIwaFVWUkpVV2tsWWFOc3o2aTd4bkhZcjNia3V3NlFWVkV0TkJNVVp4by1wXzM5bnRrdE1IT0dzbXh1MlNTeGVsYUFpanZSU0dyYS1LYg?oc=5",
+     "source": "Chosunbiz",
+     "published": 1797721800,
+     "text": "Iran says 4 tankers exploded in Strait of Hormuz amid maritime crackdown Chosunbiz"
+    },
+    {
+     "id": "fe52dcf38c2a",
+     "title": "MIT Is Testing Additives That Could Stretch U.S. Uranium Fuel Further",
+     "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/MIT-Is-Testing-Additives-That-Could-Stretch-US-Uranium-Fuel-Further.html",
+     "source": "OilPrice.com",
+     "published": 1797710400,
+     "text": "The Trump administration’s goal to “produce lasting American dominance in the global nuclear energy market” faces a major catch-22. As the nuclear power sector grows, so too does its demand for enriched nuclear fuel – nearly all of which comes from overseas. Finding ways to reduce reliance on international supply chains – especially those depending on Russia and China – is paramount for the sector’s geopolitical independence and autonomy, whether by increasing domestic capacity for producing, processing,…"
+    },
+    {
+     "id": "7122a94c4754",
+     "title": "Crude-backed Loans, Shared Revenue Fuel FG’s Continuous Borrowing — Oyedele",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYzVLTHhCT3lPZHdmdHJEV3otcDV3LVNySDl0Y0FBMlN5RFhyTjNQaTN0OWF3R2w0MWNhT1Z0TlRiUjc5a0hGUFhxajBrNXZGMXJELWxXQUFISGktbTFua2dhd0FYZlF5WlNOeXA0RHJ6eDh3eXV4T2hmMXF4WUlUTWZjdWVmSkxPTV9WNTd4UkVCT0VXeS1uUmRn?oc=5",
+     "source": "LEADERSHIP Newspapers",
+     "published": 1797716024,
+     "text": "Crude-backed Loans, Shared Revenue Fuel FG’s Continuous Borrowing — Oyedele LEADERSHIP Newspapers"
+    },
+    {
+     "id": "b412c15b7078",
+     "title": "Sunlight Recycling Trick Could Dent China's Metals Grip",
+     "link": "https://oilprice.com/Energy/Energy-General/Sunlight-Recycling-Trick-Could-Dent-Chinas-Metals-Grip.html",
+     "source": "OilPrice.com",
+     "published": 1797703200,
+     "text": "E-waste is the fastest-growing solid waste stream on the planet. The amount of electronic waste that the world throws away every year is growing at a rate five times faster than the rate of recycling these materials. In 2022, the world threw a record 62 million metric tons of electronics into the trash, a staggering 82 percent increase compared to 2010 levels. And the problem is only going to keep growing. The United Nations 2024 Global E-Waste Monitor projects that global e-waste streams will grow another 32 percent by 2030 to reach 82 million…"
+    },
+    {
+     "id": "67717f0f9cea",
+     "title": "End of price speculation!",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PMElUNHVmcG9aZ1AxV2RVX3ZVQkFja1B6Xy1LLXZjT1g3MWVCTWc3MldqaGRIZDd6cTRYbGVpbnBHbXpuS1doZ01IMTFXUmV0ZXU5em9OZGpZd3FGbnBDYnVXYVNYekg0b2NwcDdaTQ?oc=5",
+     "source": "Arab Times Kuwait News",
+     "published": 1797711317,
+     "text": "End of price speculation! Arab Times Kuwait News"
+    },
+    {
+     "id": "1f050aa5e3da",
+     "title": "Australia’s Largest Untapped Gas Resource Faces a Funding Crunch",
+     "link": "https://oilprice.com/Energy/Energy-General/Australias-Largest-Untapped-Gas-Resource-Faces-a-Funding-Crunch.html",
+     "source": "OilPrice.com",
+     "published": 1797696000,
+     "text": "Woodside got its Australian North West Shelf (NWS) Project operating license extended until 2070 last year, which could allow it to process third-party gas, such as from the Browse Basin, if broader development proposals are approved. However, environmentalists are concerned over what this extension may mean for Australia’s long-term climate goals. Woodside started exporting LNG from NWS in 1989, and it has become a major fossil fuel asset in Australia. It consists of a network of offshore oil and gas infrastructure and an onshore processing…"
+    },
+    {
+     "id": "19a8403bc911",
+     "title": "CNA938 Rewind - Market Watch (15/9): Higher oil prices and high US$ a double whammy across Asia #SGToday",
+     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNaEFwMW1nOUlWUEI1T1BrS0pJNGU1OHdLUG1GQnhkeGxpTEFQSkdyUXQ4YTFlUGNMQ2lMQzRtdUM2R0dfczl6V09OdVI0cGVGUURxd3RJSFd6bGYySmd6eVZMbi1TYm9ITG40SXJGb2VpT3lzNjZqZVV1QXBoRVFsc0JNWFoybzhPSmY3U2Ywek05RVZHQjlFYm90UDhZUmxFTy1ib2hIdXRMX2xDdWJWdDdxb2poUkktS2hEem5yWUR4MUFNYUFGYWkwZGl4RWxicmtpcWFDbTA3YTdRY29xNHFzTnZjdTYydXhmbHJFWkozSXZ6cEdZc3kwWU44TE8zcnlVQmtB?oc=5",
+     "source": "CNA",
+     "published": 1797711260,
+     "text": "CNA938 Rewind - Market Watch (15/9): Higher oil prices and high US$ a double whammy across Asia #SGToday CNA"
+    },
+    {
+     "id": "a01cbcbe547e",
+     "title": "US Lifts Sanctions on 6 Companies, 9 Oil Tankers Accused of Smuggling Iranian Crude",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUTIxbnluLVJJTFpIdVRrWmhPTGhqXzRqU2VvUUkxRXJ2TVZTYXE5bHItR0JjX09HbXBBdktEd0xuX3owYTZnMHQ3ZWJFZnZRU2NEVGtpZ0NRMjJUWG02WFgxTnB0ZVRkbWdWdk9iOG1QMFE1TGJCeFdieVY3YXpMdktCMkxncHVGRGlITTJXTEJ0T3pYd3c2bXpQWXNrM1Bq?oc=5",
+     "source": "Sada Elbalad English",
+     "published": 1797709111,
+     "text": "US Lifts Sanctions on 6 Companies, 9 Oil Tankers Accused of Smuggling Iranian Crude Sada Elbalad English"
+    },
+    {
+     "id": "4b54867f1b20",
+     "title": "Crude futures settle mixed Oil prices settled mixed on Friday. The West Texas Intermediate (WTI) for January delivery lost 26 cents, or 0.32 percent, to settle at 81.25 U.S. dollars a barrel on the New York Mercantile Exchange. Brent crude for February delivery i",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdm1CZG1XUE9leTR4TnIzNXcxa3Rsb1AyOU5ZU213Y3VhdDd3Q3UzMVFSWDBQVjUtdHFJQ2pjZEk0UHhUWHd6U0lTa01keDE2NnN0UXZuWE11b2lHM3ZBR2d4Nml2OUtTUDhXeGNkWHlsSVdzMmVwS2llWHMxQTRKNTN6Z0dfOEFJWUJWQUpRb2dQU0E3SE9xSHZPWXYwOXBNUVFNQUJPN3huLUdLdU9SMU5HeUViYVB1OS1ZWFpNX3VqVEttTUE?oc=5",
+     "source": "LinkedIn",
+     "published": 1797707659,
+     "text": "Crude futures settle mixed Oil prices settled mixed on Friday. The West Texas Intermediate (WTI) for January delivery lost 26 cents, or 0.32 percent, to settle at 81.25 U.S. dollars a barrel on the New York Mercantile Exchange. Brent crude for February delivery i LinkedIn"
+    },
+    {
+     "id": "5351eef20fe5",
+     "title": "Gulf Crude Oil Shipments Rises To 25.2 Million Barrels Daily In Early December",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR0xXZUVZM1pFVjZQYloydjBzeGxldG1GcER0MXh6VTN0eUtJMHRoLVRlMlRlWGxnNWFjSWJ3OXJ5SjJLVkFuR09wUmF2VnczZGhuZGFlTmM2eFRfTGtIMk41WG1FOFlSS08wdmh4ZmN0MVZEaTI1dmpQemxnT3JHanRSR1dYbFdJRU9FYjhtQmVjRmxLeFdDTzQyelIzSEFULVJn?oc=5",
+     "source": "LEADERSHIP Newspapers",
+     "published": 1797706784,
+     "text": "Gulf Crude Oil Shipments Rises To 25.2 Million Barrels Daily In Early December LEADERSHIP Newspapers"
+    },
+    {
+     "id": "7cc79a5ac82f",
+     "title": "WATCH: Crude futures settle mixed",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQnFXcnkwOXZ4RjN6clRZX0YwWklheFdvUWM2dXlhM2dxRzZCeERKSVVVV1N6TjBRVEh5Qk85Y3VDcGZFX0U3cmEtVmhLQ1FBNERLa2kwb0xBLUg4VEZMMUFBVF9LMTlNYi04N0NibTFGQ2RORGZBRUl5WUsxV0xCVjRITmYzMVBJdjFaOWM4Y9IBlAFBVV95cUxOY21PQ2FLMU0tMUZ3Qk1IUXZ1dFc5OHpNRnVJdXlOUG5ORklfOVMwa0M2TWpmQ1pMSjRfN2tVSkZhdE5SbWlHZEYxeVRBcWp2M3dWeUxfb1BxNndaRzhOZ1pzQWpJdkIycUN2aXBEUlVLckFDdWNXSHdqWHphT2hqeGY2X2RYNm9LeGlBR09TWWkxcTF6?oc=5",
+     "source": "The Manila Times",
+     "published": 1797705540,
+     "text": "WATCH: Crude futures settle mixed The Manila Times"
+    },
+    {
+     "id": "16c69f644ba6",
+     "title": "Oil Price Forecast: Brent Surges 6% in a Week, but EIA Sees $77 in 2027",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmlZU1Z1OFZWXzhWek9lRXZlLVp5VDl5N0JqQUZzZ2xORGdnS04zSVJWaGExVEphX3dMQnB4NFlxLXhFUTlwS05LOFR0QTRPNHpXOGlrYTZ4Yjg3Zmt5bkdYYzJNMHh4WkJ1N3pBWHFfMkxpdEZiZkl5Y2REeE1tQ0ljWVZPWEVoZTBIOUlxR3V3aVFwMWNqZzZxSQ?oc=5",
+     "source": "Coinpaper",
+     "published": 1797701985,
+     "text": "Oil Price Forecast: Brent Surges 6% in a Week, but EIA Sees $77 in 2027 Coinpaper"
+    },
+    {
+     "id": "c4ecbca22dd7",
+     "title": "Higher oil prices seen in Haynes Boone Fall price deck",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM29ZQmJ6Y1lUZVBKUE8tWmFtY09JQjlUZ1duNkNZMTVDeTNzM1l3LUdiNEhYTTVlZ2JNeE5na2tWMUpHYWFsaC1pZUFlWmZ5eTNtLVRGazRNa2VvVzNUN2pIdVRVeU1ZRDdZRm01SzJqM3hLdm81TWxyTjFSbGZ5bVdwbktkWThSb25XRnF2bW5YcEEyYmpNZHBDNE9lelA5ZGc?oc=5",
+     "source": "Midland Reporter-Telegram",
+     "published": 1797699491,
+     "text": "Higher oil prices seen in Haynes Boone Fall price deck Midland Reporter-Telegram"
+    },
+    {
+     "id": "1d79e6772940",
+     "title": "Shell: Falling Oil Prices Are Masking A Stronger Business (Rating Upgrade) (NYSE:SHEL)",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMEFTQVh1dWo1YTlZX2NxWHpEcFZMNk52MnlmR2JERHpDVTFiajhKUUlrQ0t2QlpxWGdTd2VTQ3JmMHI3d21VX2YtWnNIbmp1Z25MTkZ3d25EdDdwdTE2dTFCN1d2MVNxOUxHNGRXZjBkd3hXb2loOE93eG5uNmo5T3FNWE1UNzloSVlhb01RMno3YVY3ejlLT1Y0WHZibnJjczZScmVKTnllWDFPSUNLVHpR?oc=5",
+     "source": "Seeking Alpha",
+     "published": 1797696424,
+     "text": "Shell: Falling Oil Prices Are Masking A Stronger Business (Rating Upgrade) (NYSE:SHEL) Seeking Alpha"
+    }
+   ]
+  },
+  {
+   "key": "gold",
+   "label": "ทองคำ",
+   "items": [
+    {
+     "id": "31fa418e5e32",
+     "title": "Gold price update morning of December 20th: Leaving the week's highest price threshold",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdzJLd3p1aHYxOHJFZ2Njd1V5WHVqRTRWdDlrS1dDYk9uM0xWdDNrOUJZUW9pT3RDWUZjbXdPa2Z4SDRMd191MjgteG9zWnQ2cC1Cdm1sWFZ4QmZuRnlVN2p0MUtrbnVBTE9xVWhVRTFENUhxX0tSdFJzTllfX3Y0cWp2LV9Oak5BZDNQZUZWMzZHaV9MbndwY3ZTdjVybVRkdEdwcjRnOW5CeFYteHRheGZiNmpLc00?oc=5",
+     "source": "Laodong.vn",
+     "published": 1797722160,
+     "text": "Gold price update morning of December 20th: Leaving the week's highest price threshold Laodong.vn"
+    },
+    {
+     "id": "bf49033b3967",
+     "title": "Gold set for second weekly fall",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Fdm5NNURrQUdfN3FBUGt3MFFTVTYxcmtacUxUbjNGb0RpRl82U0QtUTRrc08wblM1U1NyRW9FdW5tOFNjUW42RnZyZnUyc21GMXhRdi130gFWQVVfeXFMTkV2bk01RGtBR183cUFQa3cwUVNVNjFya1pxTFRuM0ZvRGlGXzZTRC1RNGtzTzBuUzVTU3JFb0V1bm04U2NRbjZGdnJmdTJzbUYxeFF2LXc?oc=5",
+     "source": "Business Recorder",
+     "published": 1797715158,
+     "text": "Gold set for second weekly fall Business Recorder"
+    },
+    {
+     "id": "789213017268",
+     "title": "Gold Rate Today in Greater Mumbai (20 Dec 2026)",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91WGI4YXppSGhINVBKa0Z5YTQ4TkdJbjZkR0NlVDFmRUp0clJQYU9DNkFDaU5Fclh4SjY2cTNyelpvcW80TExyeVZMM2RuVFprR2tiTVNJZXZ1YURaNTVHWFp1SnNjN00wOGU2bzB2Vi1pYlhVVUdmeDFn?oc=5",
+     "source": "Kotak Neo",
+     "published": 1797721761,
+     "text": "Gold Rate Today in Greater Mumbai (20 Dec 2026) Kotak Neo"
+    },
+    {
+     "id": "014d59ba634c",
+     "title": "Iran relies on gold for trade amid US sanctions",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZmd4RUtNM0tVc0NFUG1GLVAwTkxMZ1ZQQWE0QWx0aFNyOFUtUXBySVdiOTZqMXVxQWZPZllxbTBZUjhEVUZXa1otalFOblRfcXdodFczb0lVWkpCX3pmMHhCRnZXdGlGQks1NzlQUFc4Tm0weXFYbDZiQ1pDLTF0N0RKbTk4NGFa0gGcAUFVX3lxTE9MN2g5WUJ6d3JFcjdqbTdSblAtTi16dTgwel9YdG1fems1anN6bWdCZ2VPdmpqZ2ZlcVpsNE1hdy1lVFlvakN6MVh4WERIM0Y1TTNmd0pBLU9UQmxjNzcyWUU1d2p4X1JXV29EZGtRWTRZQnBqZlYxWVhmbVRiWlUycS0yMlNZYUxkSTRkWlFhbFpMZnFrek9HUTNYaw?oc=5",
+     "source": "Chosunbiz",
+     "published": 1797714000,
+     "text": "Iran relies on gold for trade amid US sanctions Chosunbiz"
+    },
+    {
+     "id": "9c8ff4956ef7",
+     "title": "Gold price update on the morning of December 20, 2026: SJC, plain 9999 DOJI BTMC Phu Quy rings.",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkozcndDR3U1azdnUGFYd2tRcXBzVTRjdFBIWWVPWnRUaWd6Qmk4NmZKUGp5am1BOVUwT01pa1BQTXoxSVc1OFZYREh3YVNib2VjUDBoSFg5ZmE0RlRfYVJDelV2MUNfNl9SSWNITGVIYjl6N2gyQmY4Ymxyc1BCcWpFVkNVa1N3bGRIWjZBajJ4cGlXZlJPdmJCaGg?oc=5",
+     "source": "Vietnam.vn",
+     "published": 1797719972,
+     "text": "Gold price update on the morning of December 20, 2026: SJC, plain 9999 DOJI BTMC Phu Quy rings. Vietnam.vn"
+    },
+    {
+     "id": "fdbed3ce87c5",
+     "title": "Gold Beat Treasuries on Price. At $3,450, the Crown Slips",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcXc4X2J5RG1kZy1lN1EtdTFYa29jdHhWeURpN3B4SW1XaG1UMjRCQzJYNzFFN3NROTJRZzhKRS0yTGJwd1RjZ0EwbG84S0tTMmRyXy1faUVPbVB1MFV2Zzc3bi1YTUNKU1dyOFl0Vl82T3p2VE9UWDR0WldsSGVPMks3VDc4Wi0zWDRLVzlGMHk4eDgyUjhZ?oc=5",
+     "source": "Modern Diplomacy",
+     "published": 1797708344,
+     "text": "Gold Beat Treasuries on Price. At $3,450, the Crown Slips Modern Diplomacy"
+    },
+    {
+     "id": "6c7694ef782e",
+     "title": "Gold prices today, December 20, 2026: SJC gold bars, BTMC 9999 plain rings, and world gold prices.",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRTlZcHk2QUZTTUcwa0tZQjFackx2QXZ0WlNMNTNMNVR0YmFuczZubGVZOTRPZS1pb1A5aG90UklaQTA1SmhvUnRydjNKdW9veEFrdkN1OElGU0NOQi1Hbm5IelNfckd1ZkpZWTVWSjhONmpzT3lEY1Y0VHBIdEwzeGRrNkVfU0RRblpRV0hrMjRuOVVzMVBsVmlQTThhZ0xHd2FmU3B5LWg?oc=5",
+     "source": "Vietnam.vn",
+     "published": 1797719550,
+     "text": "Gold prices today, December 20, 2026: SJC gold bars, BTMC 9999 plain rings, and world gold prices. Vietnam.vn"
+    },
+    {
+     "id": "40a865516796",
+     "title": "Gold Price Today, Dec 20, 2026: Spot Near $3,657 After Second Weekly Loss",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EbmNSaVd6YVJocGpTVEwwVlA4ZFNrR3FGdzUxMmpjdlRrbjhlcVVtU21uek5ycHF3Z1RyV0pXQUJXazU2TEl5cWZGZXpxSFViSS0wbGJjRDlVME5Gcjk3eHlpZ1EtbTV4OENCT1JYU00zamlCN0E?oc=5",
+     "source": "The Eastern Herald",
+     "published": 1797706380,
+     "text": "Gold Price Today, Dec 20, 2026: Spot Near $3,657 After Second Weekly Loss The Eastern Herald"
+    },
+    {
+     "id": "b26150c8a702",
+     "title": "Gold Rate Today in Lucknow (20 Dec 2026)",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02ZDhsUmNhMmRWeEhXdkVuLXNiQXdmUVhCNEYxVW5MWC1HMDdyaWJleXpUeVlmYi1xZXBZVkM4MXJVTUs3S19BQ0NqV2t6TzE3NnpGbGJMaUQ4S2FoU1Q2NkFMd2xjVF9LanJCcF9LQmE?oc=5",
+     "source": "Kotak Neo",
+     "published": 1797718114,
+     "text": "Gold Rate Today in Lucknow (20 Dec 2026) Kotak Neo"
+    },
+    {
+     "id": "f231ab94ef51",
+     "title": "Central bank gold reserves: sanctions risk and the dollar",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zVzhSSDVuNWhqUHhaeVhLckNIb3N2bm80eEtZSTAwODQ5X3V4Nm9nczVuZ2JXX2hjaTNrRlZ5QV9LbDg3bVczblFpLXh2Rk55dHB1cWV2NkloNEZsXy1nZmtadkRhT3VOenNhbnN0UGhpSnVWY08wMVFIZnk?oc=5",
+     "source": "CEO Magazyn",
+     "published": 1797705631,
+     "text": "Central bank gold reserves: sanctions risk and the dollar CEO Magazyn"
+    },
+    {
+     "id": "3eaffaee17e2",
+     "title": "Gold prices today, December 20, 2026: Prices of SJC, BTMC, BTMH, PNJ, DOJI gold, 9999 gold rings, and international gold.",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ1BLLTV0ODJxMGFvdnhDdUlVbzlUQ2ZxZ0l0ZlBTQy1FT0RqQVlXME9WdVpPLXRmc0dLbFZqcEhVZHRzX0VFX3JJaTkxLWNIRl8xNlFjYjVzbGRPNUtFQVJ6Vm5TU2xHYzBjbVg5ellINGhQV3g0TnZ3ODRYc3hiQUdlMHpJenVMLUZqVnFySXk2U0lqdUNjcFNQcDBLRGRxU3g3cWJ3NW1mdlVnOFFFaldaSENiZU40MnVDZHBfVGZ2c29LSXc?oc=5",
+     "source": "Báo Nghệ An",
+     "published": 1797717601,
+     "text": "Gold prices today, December 20, 2026: Prices of SJC, BTMC, BTMH, PNJ, DOJI gold, 9999 gold rings, and international gold. Báo Nghệ An"
+    },
+    {
+     "id": "fb667566459b",
+     "title": "Gold, Dollar and Yields: Egyptian Savers Weigh Their Options",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOWlJMXNzcEFUSTdETVhhckZ1UmxvZURObU9VN1JpbnJ6T3NPSENCeGdnZFVHbjdVMVpBUThWQURfV2N5SFY1anFSVV9WN1VSaVltYUh6ZjE3YU5CUGpteU4yZWdfa0NjV3llRnFSeXdXZHBiOVpOWnpKeGFQWTlXLQ?oc=5",
+     "source": "Sada Elbalad English",
+     "published": 1797697414,
+     "text": "Gold, Dollar and Yields: Egyptian Savers Weigh Their Options Sada Elbalad English"
+    }
+   ]
+  },
+  {
+   "key": "tech",
+   "label": "เทคโนโลยี",
+   "items": [
+    {
+     "id": "bf7e826993dd",
+     "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+     "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+     "source": "TechCrunch",
+     "published": 1797715602,
+     "text": "NYC passed a separate ban on December 12."
+    },
+    {
+     "id": "4f524aab29b9",
+     "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+     "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+     "source": "Ars Technica",
+     "published": 1797716790,
+     "text": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc"
+    },
+    {
+     "id": "996c5552ab10",
+     "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+     "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+     "source": "The Verge",
+     "published": 1797703200,
+     "text": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest […]"
+    },
+    {
+     "id": "d28a5b66f5ed",
+     "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+     "link": "https://news.ycombinator.com/item?id=50968901",
+     "source": "Hacker News",
+     "published": 1797707901,
+     "text": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services. This goes into a request queue that you can view. Previously, you could see who requested which service in this queue. Recently, LinkedIn made this list available for only premium users. However, you still get notifications with the name of the person and what service they requested from you. Once this person sends a request for a service, you no longer can contact them directly and need a premium subscription to do"
+    },
+    {
+     "id": "e76663afc898",
+     "title": "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)",
+     "link": "https://www.techmeme.com/261219/p14",
+     "source": "Techmeme",
+     "published": 1797714050,
+     "text": "Esther Fung / Wall Street Journal : Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 — They snap doorstep photos, help drivers navigate and warn of nearby dogs, all to shave seconds off deliveries during the holiday rush"
+    },
+    {
+     "id": "f595eb2636fc",
+     "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+     "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+     "source": "BleepingComputer",
+     "published": 1797693992,
+     "text": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]"
+    },
+    {
+     "id": "ef5c326378e6",
+     "title": "Noble Park, Melbourne: Man charged with murder of ex’s new partner",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQbjFCdlZEMHgtLXFWQlc2bzhDd2xLUEwxNFhDZm9ydWlqR1pZdzRhTGQwa0NIMHpydEJ5YXFwaEV4WVRscGtrY3V4LUZOaGxZeGV4UXVwcTB3aFppcDloMF9Db1pvUzlySHN2WmdfNG9UeTFCQnh5djdLQVZjSXZOSTAzZ2RxeTFDOVVrZU9xUTFrampVT016ZjlFR3dLeEZQd2dSUkFMQ252Wmd6YmItWFl2b280UXlXWC1aX0d5QUJ4OFZzSXRFdTQ5MEdsRmkxNDE2MWZ2YjRITi1mSUV4Z3JLUjRsQWxpRXgyTDRlcEd6YjhuYW5JTDFFaDc1VmtGQzNv?oc=5",
+     "source": "The Weekly Times",
+     "published": 1797715749,
+     "text": "Noble Park, Melbourne: Man charged with murder of ex’s new partner The Weekly Times"
+    },
+    {
+     "id": "ec58ed4a7e9c",
+     "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+     "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+     "source": "TechCrunch",
+     "published": 1797713008,
+     "text": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
+    },
+    {
+     "id": "bd91b46a2a11",
+     "title": "Foxfire is the key to this wooden necklace's green glow",
+     "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+     "source": "Ars Technica",
+     "published": 1797622803,
+     "text": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow."
+    },
+    {
+     "id": "55036d1e032c",
+     "title": "The Verge’s 2026 holiday gift guide for kids",
+     "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+     "source": "The Verge",
+     "published": 1797692400,
+     "text": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying […]"
+    },
+    {
+     "id": "dbac23fc743d",
+     "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+     "link": "https://news.ycombinator.com/item?id=50968353",
+     "source": "Hacker News",
+     "published": 1797704970,
+     "text": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and: > Details: [bio] There's no reas"
+    },
+    {
+     "id": "9379c572857a",
+     "title": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)",
+     "link": "https://www.techmeme.com/261219/p13",
+     "source": "Techmeme",
+     "published": 1797702900,
+     "text": "Amanda Caswell / The New Stack : Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain — Anthropic has released Rattle, a Rust-like programming language that incorporates formal verification into the build process …"
+    },
+    {
+     "id": "dd53c142f6d7",
+     "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+     "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+     "source": "BleepingComputer",
+     "published": 1797693454,
+     "text": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]"
+    },
+    {
+     "id": "992f5f9cd00c",
+     "title": "CCTV shows Jake Holder setting fire to asylum seeker hotel",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZm5TS2JNLXBTajhVLTVlZU9sdDhtWjBWSlZUaUpXVnZhMzkySGRFdEJNQTh2UmgwWUg0OHNXdFlacDdHWmt0SjhTaVB2TDVOVHhGTmR6TFdQUy1rWFpHeHFhdW5zR2tMb3lZWF9pOWx2Mmo2WkpwSE1odFlzYmRNOURTVldSWFBWeG5idVcyMWhRQ0dpamNMMHBkWDNVXzNm?oc=5",
+     "source": "Daily Express",
+     "published": 1797715639,
+     "text": "CCTV shows Jake Holder setting fire to asylum seeker hotel Daily Express"
+    },
+    {
+     "id": "a064e7997338",
+     "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+     "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+     "source": "TechCrunch",
+     "published": 1797710757,
+     "text": "Anthropic said, \"We expect this approach to be unpopular.\""
+    },
+    {
+     "id": "9e2add8012de",
+     "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+     "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+     "source": "Ars Technica",
+     "published": 1797619314,
+     "text": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it."
+    },
+    {
+     "id": "62ac0a4ffafc",
+     "title": "The year AI got better, and the backlash got worse",
+     "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+     "source": "The Verge",
+     "published": 1797692400,
+     "text": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]"
+    },
+    {
+     "id": "d608a5b0482f",
+     "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+     "link": "https://github.com/the-shop/mitnc",
+     "source": "Hacker News",
+     "published": 1797696891,
+     "text": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1567 # Comments: 393"
+    },
+    {
+     "id": "732d8a9a8d2b",
+     "title": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is (Nathan Lambert/Interconnects AI)",
+     "link": "https://www.techmeme.com/261219/p12",
+     "source": "Techmeme",
+     "published": 1797697201,
+     "text": "Nathan Lambert / Interconnects AI : Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is — Yesterday, Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an update, expanding on their safeguards on AI research."
+    },
+    {
+     "id": "2ab0dd2c588b",
+     "title": "CCTV Captures California UPS Driver's Reaction to a Customer's Surprise",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaUVvX0NwamQ1Z2ZWY1pWSk5XTU1OdEU2dTYza2RLS29kNjdsaHpQTU5GT0piRWY1b01fUkpGRGstNTdWN3l3S0NmajBRd3RrdjhqckdqLUF1ZVJ5bnhiZjJZdWJsRG0zTnBfMTRkMkM1SGp6cnJ2YnE0VkFOM092THpQTW1hekZ5bHN3ZGs1NXcyLUYt?oc=5",
+     "source": "Yahoo",
+     "published": 1797706851,
+     "text": "CCTV Captures California UPS Driver's Reaction to a Customer's Surprise Yahoo"
+    },
+    {
+     "id": "ff3b62ea322d",
+     "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+     "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+     "source": "TechCrunch",
+     "published": 1797703200,
+     "text": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store."
+    },
+    {
+     "id": "964c096dc983",
+     "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+     "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+     "source": "Ars Technica",
+     "published": 1797616772,
+     "text": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines."
+    },
+    {
+     "id": "b600dea6435c",
+     "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+     "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+     "source": "The Verge",
+     "published": 1797620472,
+     "text": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]"
+    },
+    {
+     "id": "c8674f293dc3",
+     "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+     "link": "https://twitter.com/mark_k/status/2134189805395120497",
+     "source": "Hacker News",
+     "published": 1797689184,
+     "text": "https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 1846 # Comments: 675"
+    },
+    {
+     "id": "040ae14a3e51",
+     "title": "Q&A with Axa CEO Thomas Buberl on AI's impact on his insurance company and the insurance industry, why using Chinese models may become \"unavoidable\", and more (Lee Harris/Financial Times)",
+     "link": "https://www.techmeme.com/261219/p11",
+     "source": "Techmeme",
+     "published": 1797694802,
+     "text": "Lee Harris / Financial Times : Q&A with Axa CEO Thomas Buberl on AI's impact on his insurance company and the insurance industry, why using Chinese models may become “unavoidable”, and more — Thomas Buberl signals openness to Chinese models and argues the technology could increase rather than reduce demand for workers"
+    }
+   ]
+  },
+  {
+   "key": "health",
+   "label": "การแพทย์และสุขภาพ",
+   "items": [
+    {
+     "id": "73a78e7c8f52",
+     "title": "Natural antibiotic tackles tuberculosis bacteria by hitting a newfound target",
+     "link": "https://medicalxpress.com/news/2026-12-natural-antibiotic-tackles-tuberculosis-bacteria.html",
+     "source": "Medical Xpress",
+     "published": 1797717605,
+     "text": "Tuberculosis is the deadliest bacterial infectious disease worldwide, and it is caused by mycobacteria. An international research team has discovered a promising natural antibiotic against this disease and deciphered its mechanism of action. The compound could provide a basis for the development of new drugs."
+    },
+    {
+     "id": "31b28cb6140b",
+     "title": "Krystal Biotech, Inc. (KRYS) Discusses HALITE-1 Results and Next Steps for KB111 in Hailey-Hailey Disease - Slideshow",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQT3ptSGVWVUZkVWdUNUhGdEVfUnZia2I5Um9lTmtoWGtuR0RHSW1pVi1STlQ0M3otNEk4T0ZCcnp5aXphSmhoUGQyWVpuLVpid1FUNzZsdk9jTGozZFBNNk1Nd2VSeG50em5Pa3FEbWV3MVVySlNYc1R1cnFJeURMM29WZ1VIY3ZtdmVWOHZvSFZTQ1pISkQxZzh4NlJ1RHZSVk0yenVVQmd5VzRyMndzdDVWYlhmNmJPSmh1NnNYQlcxT3N0RDJtd08tSV9yOHpramJEY25sQ3pBZ3NwaGZkVlVyVE4xdFVrZFljSmRn?oc=5",
+     "source": "Seeking Alpha",
+     "published": 1797722158,
+     "text": "Krystal Biotech, Inc. (KRYS) Discusses HALITE-1 Results and Next Steps for KB111 in Hailey-Hailey Disease - Slideshow Seeking Alpha"
+    },
+    {
+     "id": "89c367695bbf",
+     "title": "Barriers to health care after liver transplantation may lead to more emergency room visits and hospitalizations",
+     "link": "https://medicalxpress.com/news/2026-12-barriers-health-liver-transplantation-emergency.html",
+     "source": "Medical Xpress",
+     "published": 1797717603,
+     "text": "Organ transplantation often is a lifesaving and increasingly long-lasting treatment. Ensuring the best possible outcome, however, requires lifelong vigilance in the form of routine checkups and testing for signs of rejection or other potential complications."
+    },
+    {
+     "id": "d0c6b6910e2a",
+     "title": "Legend's In Vivo CAR T LB2501 Achieves 100% CR in B-Cell NHL",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbDNJMEVxRkJ0bWZGTHVhYjBycTNKeGZrXzNnelJvTlJoZTd1U21ZVGhRb3dzcFR4bS1aS05GY0xFVHpiYS1FaWxNMkFRTWNPWHNaN2lzeDBmQzg3cjdCTHNRWTBDZUMzcl9XcWxEcEN6OXB4ME83ZXJ5TVRWN1ZJZHlGd2MwVGpWeHBxWVBn?oc=5",
+     "source": "The American Journal of Managed Care",
+     "published": 1797712605,
+     "text": "Legend's In Vivo CAR T LB2501 Achieves 100% CR in B-Cell NHL The American Journal of Managed Care"
+    },
+    {
+     "id": "1e5786d7bd8e",
+     "title": "Global patient data helps AI spot rare genetic disorders more accurately",
+     "link": "https://medicalxpress.com/news/2026-12-global-patient-ai-rare-genetic.html",
+     "source": "Medical Xpress",
+     "published": 1797706808,
+     "text": "Artificial intelligence can assist doctors in diagnosing rare genetic diseases. However, many of the AI systems used for this purpose have so far been developed primarily using data from European or Western populations. An international research team including researchers from the University Hospital Bonn (UKB), the University of Bonn, and the University Hospital Cologne has now shown that this can compromise diagnostic accuracy for people of other ancestral backgrounds—and that more diverse patient data can significantly improve the systems' performance. The findings have been published in the journal Nature Genetics."
+    },
+    {
+     "id": "d587c56ae545",
+     "title": "Alibaba Billionaire Joseph Tsai’s Family Office Has 63% of Its $33.23 Million Stock Portfolio in a Single Biotech Stock",
+     "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPYVdrNXJEdWlrcFBlaG16MEl0cXFMT2t4dmlYWjhmTzExTTR0MjhBSlV5Ukg5a3lfQWk4dHk3X1hRM0E3R3lNd3E2SmdfOS1qNnNYV2ZLRXpQemlQanlLd195Vjh3dVhYVFFoNHpWVFp1RUtEb0lDbGxaNE5uSDhwVWlVQ0VWQ0xkQ3VGNmVUZGsyV3VYbHVEVS1zTzZocElvMERoY1RnWlBpTFg5R1ZmV0h4d3o0YnlMQ2NScWtjcF9HMmFhWFF6eE1OVVJnVl85bHI3eFZTUUlDMzJ5aHZodUVOZHNoSkRIcVdEZ2hHSG0wSDNlS21ZRGR4U2M1UktteE0yMFkyMloweDVDRnZQa2pmTVNDdmVYRU9aQVo4MVg5VGs3TGpv?oc=5",
+     "source": "The Globe and Mail",
+     "published": 1797710444,
+     "text": "Alibaba Billionaire Joseph Tsai’s Family Office Has 63% of Its $33.23 Million Stock Portfolio in a Single Biotech Stock The Globe and Mail"
+    },
+    {
+     "id": "d3ac5f4b2d7f",
+     "title": "Three-state pilot study tracks in-person care after people order abortion pills online",
+     "link": "https://medicalxpress.com/news/2026-12-state-tracks-person-people-abortion.html",
+     "source": "Medical Xpress",
+     "published": 1797706804,
+     "text": "Today, the Guttmacher Institute released findings from a pilot study that is part of a major new research initiative, the Online Medication Abortion Study (OMAS). Published as a research letter in JAMA Network Open, the study provides insights into the in-person care-seeking behavior of 2,508 people in Florida, Indiana and Louisiana who ordered medication abortion pills online in 2023 and 2024."
+    },
+    {
+     "id": "18f4239a24de",
+     "title": "Fairmount Biotech Opportunities Corp. Class A Ordinary Shares (FFM) News Headlines",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kR1dKVjB0VzFHUHo2VGtHY0s1R0JhZzRMUjBldDE1VWNibUcyZDJLNnJ1Q2JuaUF4WmRmXzltRDRJeS12N0xtTVRaM2gwU2FZMV8ySDE4OVhRd3ZjQkNrOXBRQy1rY2h4akRkYkhXS0NIM0VLeFE?oc=5",
+     "source": "Nasdaq",
+     "published": 1797707899,
+     "text": "Fairmount Biotech Opportunities Corp. Class A Ordinary Shares (FFM) News Headlines Nasdaq"
+    },
+    {
+     "id": "dfad5897186d",
+     "title": "Scientists engineer ready-to-use T cells that recognize solid tumors in 3 distinct ways",
+     "link": "https://medicalxpress.com/news/2026-12-scientists-ready-cells-solid-tumors.html",
+     "source": "Medical Xpress",
+     "published": 1797698401,
+     "text": "Scientists at the UCLA Broad Stem Cell Research Center have developed an experimental, off-the-shelf T-cell therapy that can recognize cancer in three distinct ways. The approach aims to address a major challenge in treating solid tumors: Cancer cells within a single tumor can display different molecular markers, allowing some to evade targeted therapies. The study was published in the Proceedings of the National Academy of Sciences."
+    },
+    {
+     "id": "e97f3b9441c8",
+     "title": "Autism Stem Cell Therapy: NMC Says Approved Clinical Trials Must Be Free for Children",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mX28zbm9BSHZZaU9hbkw3VGZrRXkxbEc4eUtIVDRONGRZX3o5di1hencxRGx4T1ZZbzlGcEpIdUt4WmRmaWV2dDFhY0NkaExOem8yMXd6d0xHMEpidGpMVGQxcjFzRlRsRVRNVlVMeE5pTWM?oc=5",
+     "source": "LiveChennai",
+     "published": 1797704750,
+     "text": "Autism Stem Cell Therapy: NMC Says Approved Clinical Trials Must Be Free for Children LiveChennai"
+    },
+    {
+     "id": "dcd221176e23",
+     "title": "Seven small changes that can lead to more restful sleep",
+     "link": "https://medicalxpress.com/news/2026-12-small-restful.html",
+     "source": "Medical Xpress",
+     "published": 1797692401,
+     "text": "Clocking enough hours in bed doesn't guarantee you'll wake up refreshed. How well you sleep matters, too."
+    },
+    {
+     "id": "312b96cfae00",
+     "title": "FDA clinical trial rules overhaul proposed under Operation TrialBlazer",
+     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9aZ0VNVXlESm16OUwwTDJ5eXpMZERXSm1OdUNXV1V4aUd5RzV2cXdwRng0QW1wMEpGcjlIamp2aW1MWFRo?oc=5",
+     "source": "www.mltzm.com",
+     "published": 1797703928,
+     "text": "FDA clinical trial rules overhaul proposed under Operation TrialBlazer www.mltzm.com"
+    },
+    {
+     "id": "0f84d4f8b054",
+     "title": "Number games: Why two statistics that mean the same thing can seem so different",
+     "link": "https://medicalxpress.com/news/2026-12-games-statistics.html",
+     "source": "Medical Xpress",
+     "published": 1797624004,
+     "text": "We encounter statistics daily, from weather forecasts to personal health data. What we might not realize, however, is that two numbers with exactly the same meaning can leave us with very different impressions."
+    },
+    {
+     "id": "bb424a569b43",
+     "title": "AI and Digitalisation: Transforming the Biotech Industry Across the End-to-End Value Chain",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNd3l5NEJELVE2Ui0xTzhtaXlwUVNmQ3Exd1R3ODYxNlVXN2s2YlBKckxHaUxTbnZNbEJvV2FjMHowU0NJT19HakVtMVhvT2FEdmxWSHJENUhwaF9mS1JscVkya0J3N0liLVV6RlFZVWluRHNSNWkxa09YcXNlaTBKZXNwNHFvQUVXRGFTcUdZZnd4M1FCRDZtNXdOV2dwVWpxb0kzbDFBVWFSQktTU1BkakFsZ3BOUzBpNDBMcjVwMWg2RVJDSFoxX2dyckZwazZYN2JHTmdWNG9NRzY0YU9GWlFaMjnSAeoBQVVfeXFMUExYdzZ1R0kwdmRVclA0N0FpZ2ZCQUcxSHdFTm8ycVlZM2tjaEtIRFZOR2t5MkxUVHhGcmNUamd6QVhtNExadW5fNnZ4Q2l3TjEweFlWN1c2YWhUbnZRVHB6UUYtdl9lWEpqZ0FWN2o5MTU3LWVxYm1FMDY2Q1ljWEw5YVFJMDR0QnhjUEtQT3JtYUR3R2pEY2hHV3V1QTVjSmI4NHpYV2lrdXhXbUx6R0VuNl90YnM0U3VtRXVveGgzd1hwUkt3eGJPTlVZZFhFc1d5TjQxM1lmNnE0SFVTSS0ybmtld2ZhczlB?oc=5",
+     "source": "ETPharma",
+     "published": 1797703337,
+     "text": "AI and Digitalisation: Transforming the Biotech Industry Across the End-to-End Value Chain ETPharma"
+    },
+    {
+     "id": "6685bcc91fcd",
+     "title": "Forecasting tool could flag dominant SARS-CoV-2 mutations months in advance",
+     "link": "https://medicalxpress.com/news/2026-12-tool-flag-dominant-sars-cov.html",
+     "source": "Medical Xpress",
+     "published": 1797622806,
+     "text": "The Faculty of Medicine (CU Medicine) at The Chinese University of Hong Kong (CUHK) has developed Beth-2, a novel computational biology method that analyzes deep sequencing data of viral genomes from individuals infected with SARS-CoV-2 to identify mutations that may become predominant in the future."
+    },
+    {
+     "id": "8153d9f4fc49",
+     "title": "FDA Launches Pilot to Speed First-in-human Trials and Proposes Big Clinical-trial Rewrite",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOWdaVEhUTGN0c0dKdEpSQ0JKZTk4WUctVUFMd05LQy1CWWdsSWRQNkRSU2xUZ2I2UDMyQTVZSUpzNVI0akw4emRhdEUwNE8tdzZBRTlkNGdSbE1sZm1naG9fV21URkcycnNWMm1kemNNcF8walRwMmN0RjBaWlREZnRUM2hLZmxnb3ZCdS00UTJuZw?oc=5",
+     "source": "Briefs Finance",
+     "published": 1797703200,
+     "text": "FDA Launches Pilot to Speed First-in-human Trials and Proposes Big Clinical-trial Rewrite Briefs Finance"
+    },
+    {
+     "id": "7668dcf53215",
+     "title": "Experiences of racism are linked to depression and suicidal thoughts among Colorado teens",
+     "link": "https://medicalxpress.com/news/2026-12-racism-linked-depression-suicidal-thoughts.html",
+     "source": "Medical Xpress",
+     "published": 1797622803,
+     "text": "Black, Asian American and Latino high school students in Colorado are far more likely than their white classmates to report experiences of racism. The more of those experiences they report, the more likely they are to report mental health concerns, such as feeling depressed and experiencing suicidal thoughts, according to our analysis of the 2023 Healthy Kids Colorado Survey."
+    },
+    {
+     "id": "612cd65f5f50",
+     "title": "Medical Minute: CAR-T therapy shows promise for lupus patients in early clinical trial",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ0lwbjE0TDVRRlRrRnlsbTlpNGhkRU5JeEZLX0RsRkFHbTREV0hRVF9lOXZRTUJTM2hEV2ViQ0RPT1NSN296Nlg3Rk1xYjJTeUNSUWh5LUpSZDhVcHhlZFJNa2dnaWloRUlQb3lxczVJMzVZTmtZU1FwekZOcUlZY2pmc2VpU2N4OFBlSHJUZVVTQQ?oc=5",
+     "source": "News On 6",
+     "published": 1797695119,
+     "text": "Medical Minute: CAR-T therapy shows promise for lupus patients in early clinical trial News On 6"
+    },
+    {
+     "id": "e2915238302d",
+     "title": "Organoids reveal that the shape and size of developing tissues play a role in the formation of the nervous system",
+     "link": "https://medicalxpress.com/news/2026-12-organoids-reveal-size-tissues-play.html",
+     "source": "Medical Xpress",
+     "published": 1797621608,
+     "text": "How do the brain and spinal cord form in the earliest stages of life? This is a crucial question for understanding certain congenital abnormalities of the nervous system. Two studies conducted by a team in the Department of Biomedical Sciences (DSB) in the Faculty of Biology and Medicine (FBM) at the University of Lausanne (Unil) shed new light on this question."
+    },
+    {
+     "id": "fd42d7b7eb70",
+     "title": "Fairmount Biotech Opportunities Corp. Class A Ordinary Shares (FFM) Historical Quotes",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qcnZ1NmEtZDBnLTE5clFHZ24td2RJU2JhXzlZSDFBbFNSU1l2dUNlUmFtclVETWFjVWlwNE1CVmN1cHN2YVVLLW1iNlFJdHZfZHJGOE40VV9zaDVOUmVBY0VKalZLSEJ3ZlJ3MTAyQlo?oc=5",
+     "source": "Nasdaq",
+     "published": 1797692910,
+     "text": "Fairmount Biotech Opportunities Corp. Class A Ordinary Shares (FFM) Historical Quotes Nasdaq"
+    }
+   ]
+  }
+ ],
+ "title": "ข่าวประจำวัน"
+}
