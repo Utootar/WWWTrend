@@ -17,7 +17,7 @@ Claude เขียนไฟล์นี้จากข่าวที่เก�
 
 ## ธีมที่กำลังเดิน
 
-## ไฟฟ้าจาก AI: ไฟฟ้า นิวเคลียร์ ระบบไฟ (เริ่มเจอ 2026-10-06 · ล่าสุด 2026-12-17)
+## ไฟฟ้าจาก AI: ไฟฟ้า นิวเคลียร์ ระบบไฟ (เริ่มเจอ 2026-10-06 · ล่าสุด 2026-12-20)
 ทำไม: data center และ AI ใช้ไฟมากขึ้น ผู้ผลิตและผู้รับเหมาระบบไฟได้งาน
 หลักฐานจากข่าว: นิวเคลียร์พุ่ง · MYR/Powell/Comfort Systems พุ่ง · GE Vernova ราคาวิ่ง · X-energy (ดู analysis/2026-10/2026-10-07-2day.md)
 | หุ้น | ตลาด | เกี่ยวยังไง | ที่มา |
@@ -59,8 +59,9 @@ MYR ชื่อย่อจริงคือ MYRG แก้ใน theme_stocks
 อัปเดต 2026-12-13 (2day): ปิด 11 ธ.ค. CEG -3.10% VST -4.69% NEE -2.90% BE -2.42% GEV -0.99% FIX +1.84% POWL +0.97% (2 วัน GEV -7.6% VST -8.5%) ความเสี่ยงใหม่ [ERCOT: 286 จาก 429 โครงการ data center ยังไม่มีลูกค้า](https://www.techmeme.com/261212/p10)
 อัปเดต 2026-12-13 (weekly): ทั้งสัปดาห์ BE -18.4% GEV -12.8% POWL -11.9% CAT -9.6% CEG -8.9% NEE -8.5% FIX -7.2% VST -2.8% GULF -2.1% GPSC 0% · หลักฐานสองด้าน: [ERCOT คาดไฟเท็กซัส 3 เท่าใน 2032](https://oilprice.com/Latest-Energy-News/World-News/Data-Center-Boom-Could-Triple-Texas-Electricity-Demand-by-2032.html) แต่ [286/429 โครงการยังไม่มีลูกค้า](https://www.techmeme.com/261212/p10) · [กลุ่มผู้สร้าง data center ออกมาตรฐาน 6 ข้อ](https://www.theverge.com/news/1052007/data-center-coalition-standards) · [ผ่อนอนุมัติพลังงานลม](https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/) · ความเสี่ยงใหม่: เฟดขึ้นดอกเบี้ย+สัญญาณขึ้นต่อ กดหุ้นที่ราคานำหน้า (BE) · ความมั่นใจลดเป็นกลาง (analysis/2026-12/2026-12-13-weekly.md)
 อัปเดต 2026-12-17 (2day): ไม่มีหลักฐานใหม่ในธีมนี้ที่ใช้ได้ GEV +8.8% CEG +4.0% (15→16 ธ.ค.) ยังหาข่าวสาเหตุไม่เจอ
+อัปเดต 2026-12-20 (weekly): ฟื้นแรง GEV +19.4% CEG +21.1% BE +21.0% POWL +12.2% VST +11.5% FIX +10.8% CAT +7.8% NEE +2.7% GULF +0.8% GPSC +0.4% · ไม่พบข่าวบริษัทตรง เด้งตามหุ้น AI ทั้งกลุ่ม (VIX -25%) · หลักฐานแวดล้อม: [Fervo ได้เงินกู้ DOE ทำไฟให้ Google](https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/) · [ไฟเท็กซัสอาจ 3 เท่า](https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html) · [หลายประเทศเร่ง SMR](https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html) · ความเสี่ยงใหม่: รัฐเริ่มเก็บค่าไฟเฉพาะ data center (โอไฮโอ)
 
-## LNG/ก๊าซนอกอ่าวเปอร์เซีย (เริ่มเจอ 2026-10-07 · ล่าสุด 2026-12-13)
+## LNG/ก๊าซนอกอ่าวเปอร์เซีย (เริ่มเจอ 2026-10-07 · ล่าสุด 2026-12-20)
 ทำไม: ฮอร์มุซไม่ปลอดภัย Qatar ขยายเหตุสุดวิสัย ผู้ส่งออก LNG/ก๊าซนอกอ่าวได้ออเดอร์
 หลักฐานจากข่าว: [5 หุ้นก๊าซได้จากฮอร์มุซ (Cheniere)](https://oilprice.com/Energy/Natural-Gas/5-Natural-Gas-Stocks-Profiting-From-the-Strait-of-Hormuz-Standoff.html) · [Kinder Morgan ส่งก๊าซไปเม็กซิโกได้อีก](https://oilprice.com/Latest-Energy-News/World-News/Kinder-Morgan-Restores-US-Mexico-Gas-Flows-After-Pipeline-Outage.html) · [Alaska LNG กลับมา](https://oilprice.com/Energy/Natural-Gas/Who-Is-Going-to-Pay-for-Alaska-LNG.html)
 | หุ้น | ตลาด | เกี่ยวยังไง | ที่มา |
@@ -93,8 +94,9 @@ MYR ชื่อย่อจริงคือ MYRG แก้ใน theme_stocks
 อัปเดต 2026-12-09 (2day): เรือ LNG ถูกโจมตีที่ฮอร์มุซ [CNBC](https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html) · 8 ธ.ค. LNG +1.96% KMI +0.98% PTTEP -0.70% PTT -0.26%
 อัปเดต 2026-12-13 (2day): ปิด 11 ธ.ค. น้ำมันดิ่ง Brent -6% [CNBC](https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html) LNG -3.62% KMI -3.12% PTTEP -2.08% PTT -1.56% (2 วัน LNG -4.4% KMI -5.7%)
 อัปเดต 2026-12-13 (weekly): LNG -4.7% KMI -6.6% PTTEP -1.1% PTT -1.0% Brent -7.5% · [กาตาร์ฟื้น LNG ไม่ทันถึง 2029](https://oilprice.com/Energy/Natural-Gas/Qatar-LNG-Squeeze-to-Extend-into-2029.html) · [ท่อก๊าซสหรัฐลงทุนพุ่ง](https://oilprice.com/Energy/Natural-Gas/US-Gas-Pipeline-Boom-Fuels-Billions-in-New-Investment.html) (หนุน KMI) · ความเสี่ยงใหม่: น้ำมันเข้าโหมดล้นปี 2027 + หยุดยิงยูเครนช่วงเทศกาล หุ้นยังลงตามน้ำมัน
+อัปเดต 2026-12-20 (weekly): KMI +4.8% LNG -0.8% PTTEP -1.4% PTT -0.5% · ข่าวหนุนชัดขึ้นแต่ราคาไม่ตาม: [เรือ LNG กาตาร์ถูกโจมตีลำที่ 2](https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html) · [QatarEnergy ตัดสัญญาอินเดียปี 2027 หนึ่งในสาม](https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Cuts-Indias-Biggest-LNG-Contract-by-a-Third-for-2027.html) · [ExxonMobil PNG $14.5B](https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html) · ความเสี่ยง: ผู้ซื้อเอเชียหันไปถ่านหิน [OilPrice](https://oilprice.com/Latest-Energy-News/World-News/Soaring-LNG-Prices-Push-Global-Coal-Demand-Toward-Another-Record-High.html)
 
-## ชิปหน่วยความจำ (เริ่มเจอ 2026-10-08 · ล่าสุด 2026-12-17)
+## ชิปหน่วยความจำ (เริ่มเจอ 2026-10-08 · ล่าสุด 2026-12-20)
 ทำไม: AI ดูดหน่วยความจำ RAM ขาดและแพง ผู้ผลิตกำไรสถิติ
 หลักฐานจากข่าว: [Samsung กำไรสถิติ](https://www.cnbc.com/2026/10/08/samsung-q3-earnings.html) · [Intel/AMD กลับไป DDR4 เพราะ RAM แพง](https://www.theverge.com/games/1009140/ram-shortage-intel-amd-ddr4-comeback) · [Micron ร่วงจากข่าว OpenAI](https://www.marketwatch.com/story/micron-nvidia-and-ai-chip-stocks-fall-as-report-on-openais-revenue-causes-undue-concern-2a2bcf53) · 2026-11-29: ชิปจีนขึ้นวันเดียวสูงสุดเป็นประวัติการณ์ MU +7.6% [CNBC](https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html)
 | หุ้น | ตลาด | เกี่ยวยังไง | ที่มา |
@@ -130,8 +132,9 @@ MYR ชื่อย่อจริงคือ MYRG แก้ใน theme_stocks
 อัปเดต 2026-12-13 (weekly): MU +4.1% แต่ SNDK -16.5% SK Hynix -7.0% Samsung -6.8% (SMH -3.1%) · [Samsung ซื้อ Modexus $14.5B ขยายระบบเย็น data center หุ้นลง](https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html) · [นักวิเคราะห์: Micron เตรียมซื้อหุ้นคืนครั้งใหญ่](https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf) · งบ Micron สัปดาห์หน้าคือตัวตัดสิน
 อัปเดต 2026-12-15 (2day): 14 ธ.ค. SK Hynix +2.23% Samsung -0.23% · รองบ Micron พฤหัส 17 ธ.ค. [MarketWatch](https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc) · ข่าวว่า Nvidia ลดเป้ารายได้ปี 2027 (ยังไม่ยืนยัน) [CNBC](https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html)
 อัปเดต 2026-12-17 (2day): Apple ทำข้อตกลง $8.5B กับ Micron [CNBC](https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html) ตลาดรองานงบ Micron 17 ธ.ค. [MarketWatch](https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-)
+อัปเดต 2026-12-20 (weekly): MU +6.6% SNDK +7.9% Hynix +5.2% Samsung +1.3% · [Micron รายได้ 4 เท่า แต่หุ้นตกวันงบ](https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html) · [Apple–Micron $8.5B](https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html) · [Micron โรงงาน $100B นิวยอร์ก](https://www.techmeme.com/261219/p9) · [Samsung เท็กซัส $133B](https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html) · ความเสี่ยงใหม่: ตลาดถามว่ายุคงบเกินคาดมากจบหรือยัง [MarketWatch](https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f)
 
-## โรงกลั่น/ดีเซลขาด (เริ่มเจอ 2026-10-14 · ล่าสุด 2026-12-13)
+## โรงกลั่น/ดีเซลขาด (เริ่มเจอ 2026-10-14 · ล่าสุด 2026-12-20)
 ทำไม: ดีเซลตึงถึง 2027 ส่วนต่างราคาดีเซลกับน้ำมันดิบกว้าง รัฐเร่งกำลังกลั่น
 หลักฐานจากข่าว: [IEA ดีเซลตึงถึง 2027](https://www.cnbc.com/2026/10/14/diesel-deal-oil-price-iea-report.html) · [รัฐใช้กฎหมายยุคสงครามเกาหลีเร่งโรงกลั่น Delek](https://oilprice.com/Energy/Crude-Oil/White-House-Turns-to-Korean-War-Era-Law-as-Diesel-Prices-Stay-Above-6.html) · [Rubio เยือนโรงกลั่น Reliance](https://www.cnbc.com/2026/10/16/marco-rubio-reliance-jamnagar-refinery.html)
 | หุ้น | ตลาด | เกี่ยวยังไง | ที่มา |
@@ -157,8 +160,9 @@ MYR ชื่อย่อจริงคือ MYRG แก้ใน theme_stocks
 อัปเดต 2026-12-06 (weekly): หุ้นเริ่มตามข่าว VLO +8.2% DK +5.5% MPC +4.6% TOP +4.5% XOM +1.3% CVX -0.1% · [สายการบินขายเครื่องบินตัวเองสู้ค่าน้ำมัน](https://oilprice.com/Energy/Energy-General/Airlines-Sell-Their-Own-Jets-to-Survive-the-Fuel-Shock.html)
 อัปเดต 2026-12-13 (2day): น้ำมันลงแรง DK -5.4% VLO -3.7% MPC -2.9% TOP -9.5% XOM -5.3% CVX -5.5% (11 ธ.ค.) [CNBC](https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html)
 อัปเดต 2026-12-13 (weekly): TOP -10.3% MPC -7.6% VLO -6.7% CVX -6.5% XOM -6.0% DK -5.9% ลงพอๆ กับผู้ผลิต มุมมอง "โรงกลั่นได้มากกว่า" ผิดสัปดาห์นี้ · ข่าวยังหนุนดีเซล: [สายการบินจ่ายค่าเชื้อเพลิง +18%](https://oilprice.com/Energy/Energy-General/Airlines-Face-18-Higher-Fuel-Spending-as-Cheap-Hedges-Expire.html) · แรงกดใหม่: [Shell คิดเปิดโรงกลั่นลุยเซียนาที่หยุดไว้](https://oilprice.com/Latest-Energy-News/World-News/Shell-Eyes-Revival-of-Idled-Louisiana-Oil-Refinery.html) (กำลังกลั่นเพิ่ม) · [จีนผ่านจุดสูงสุดการใช้น้ำมัน](https://oilprice.com/Latest-Energy-News/World-News/China-Is-Past-Peak-Oil-Demand-Top-Refiner-Sinopec-Says.html) · ถ้าสัปดาห์หน้ายังผิดทาง พิจารณาปิดธีม
+อัปเดต 2026-12-20 (weekly): VLO +7.5% DK +6.0% MPC +3.5% TOP +2.9% XOM +1.2% CVX +1.1% โรงกลั่นนำผู้ผลิตกลับมา · [โรงกลั่นรัสเซียครึ่งกำลัง](https://oilprice.com/Latest-Energy-News/World-News/Russias-Refineries-Run-at-Half-Capacity-as-Fuel-Shortages-Deepen.html) · [รัสเซียห้ามส่งออก LPG ถึง เม.ย. 2027](https://oilprice.com/Latest-Energy-News/World-News/Russia-Bans-LPG-Exports-as-Fuel-Crisis-Deepens.html) · [ฮูตีอ้างตีโรงกลั่นซาอุฯ](https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html) (ยังไม่ยืนยันอิสระ)
 
-## ความปลอดภัยไซเบอร์ยุค AI agent + ความทนทานของระบบ + เปลี่ยนระบบเข้ารหัส (เริ่มเจอ 2026-10-12 · ล่าสุด 2026-12-19)
+## ความปลอดภัยไซเบอร์ยุค AI agent + ความทนทานของระบบ + เปลี่ยนระบบเข้ารหัส (เริ่มเจอ 2026-10-12 · ล่าสุด 2026-12-20)
 ทำไม: AI หาช่องโหว่ได้เร็ว agent ถูกใช้เจาะระบบ องค์กรต้องจ่ายเพิ่มเพื่ออุด
 หลักฐานจากข่าว: [BofA จ้าง 1,000 คนแก้ช่องโหว่ที่ Mythos เจอ](https://www.cnbc.com/2026/10/14/anthropic-mythos-bank-of-america-hiring-cost.html) · [IonQ ซื้อ Elisity $1.3B](https://www.cnbc.com/2026/10/12/ionq-elisity-acquisition-cybersecurity.html) · [โมเดล OpenAI เจาะกระเป๋าคริปโต](https://arstechnica.com/security/2026/10/openai-models-hacked-a-crypto-wallet-and-breached-more-websites/) · [AI agent นอกลู่ในอินเดีย](https://techcrunch.com/2026/10/16/india-becomes-the-latest-country-to-report-rogue-ai-agent-activity/)
 | หุ้น | ตลาด | เกี่ยวยังไง | ที่มา |
@@ -191,8 +195,9 @@ MYR ชื่อย่อจริงคือ MYRG แก้ใน theme_stocks
 อัปเดต 2026-12-13 (weekly): CRWD -13.4% PANW -5.7% FTNT -2.9% BE8 +5.4% คืนกำไรสัปดาห์ก่อน ทั้งที่ข่าวหนักขึ้น: [ระบบว่างงาน 17+ รัฐถูกโจมตีด้วย AI](https://www.techmeme.com/261209/p57) · [ระบบจ่ายเงินกระทรวงต่างประเทศสหรัฐถูกเจาะ](https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html) · [ทรัมป์สั่งหน่วยงานใช้ AI เสริมไซเบอร์](https://www.techmeme.com/261211/p39) · ความเสี่ยงใหม่ของหุ้นในธีม: [FortiGate 238 เครื่องถูกเจาะ](https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/) · [ช่องโหว่ FortiManager ถูกใช้จริง](https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html) · น่าศึกษาก่อน: CRWD (analysis/2026-12/2026-12-13-weekly.md)
 
 อัปเดต 2026-12-19: โจมตีที่เกี่ยวกับ AI กระทบสำนักงานแรงงานรัฐราว 40 แห่ง [Techmeme](https://www.techmeme.com/261218/p14) · Redis/Barracuda/Quest ถูกเจาะ · BofA ว่าไซเบอร์เป็น "contra-AI trade" [MarketWatch](https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee) · PANW 430→487 CRWD 227→255 FTNT 168→190 (16→18 ธ.ค.) ราคาอาจวิ่งนำแล้ว
+อัปเดต 2026-12-20 (weekly): PANW +10.8% CRWD +10.3% FTNT +9.7% BE8 0% ได้คืนที่เสียสัปดาห์ก่อน · ไซเบอร์เริ่มเป็นตัวเลขขาดทุน: [Allstate ยอมรับโจมตีด้วย AI](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/) · [Woolworths ยอดขายหาย $180M](https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/) · [ธนาคารเข้าตลาดหมี ส่วนหนึ่งเพราะไซเบอร์](https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html) · [Microsoft เร่ง PQC ถึง 2027](https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html) · ความเสี่ยง: อุปกรณ์ผู้ขายเองถูกเจาะ (SonicWall/Barracuda)
 
-## สุขภาพ: ยาที่มีผลทดลองเด่น (เริ่มเจอ 2026-10-25 · ล่าสุด 2026-12-13)
+## สุขภาพ: ยาที่มีผลทดลองเด่น + ตรวจมะเร็ง (เริ่มเจอ 2026-10-25 · ล่าสุด 2026-12-20)
 ทำไม: เงินหมุนออกจาก AI เข้าหุ้นสุขภาพ (XLV สถิติ) ยาใหญ่มีผลทดลองระยะท้ายดีหลายตัวในสัปดาห์เดียว
 หลักฐานจากข่าว: [หุ้นสุขภาพทำสถิติ](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOERPV24tN3hRdl9Ca1NtZHlzcndtUlp3TW1wSnc0emxOdy1nd1lDNXBtNTdBYmg1Qm0wVE9ERU01WkdGVUFOSzN4d3JJMkpKbGFjaFFvNnZwaV82akIwX0VIVHJ1NUJZQUlGSWMxemFQX2h3Y0tuems0MXJyNWxGY2Y0Q3pseklpMlVVZ2UxeVNjMVpKOVA4VUtveUliSDRIV25mbG8xNld3dzFPWW1sWXBZWmpMZ3ZIc1ZmRVdQa0I1bV9yNmRTZFFpMmNCZTFuMVk4?oc=5) · [Moderna/Merck วัคซีนมะเร็ง -42%](https://www.statnews.com/2026/10/22/esmo-moderna-merck-cancer-vaccine-intismeran-data-released/) · [Amgen มะเร็งปอด -58%](https://www.cnbc.com/2026/10/24/amgen-imdelltra-lung-cancer-data.html) · [Novo CagriSema -25% ในผู้หญิง](https://www.cnbc.com/2026/10/20/novo-cagrisema-women-weight-loss-analysis.html) · [สหรัฐเสนอจำกัดลงทุนไบโอเทคจีน](https://www.statnews.com/2026/10/22/biotech-news-treasury-restrictions-for-us-investment-in-chinese-biotech/)
 | หุ้น | ตลาด | เกี่ยวยังไง | ที่มา |
@@ -201,6 +206,7 @@ MYR ชื่อย่อจริงคือ MYRG แก้ใน theme_stocks
 | MRK | US | วัคซีนมะเร็งร่วม Moderna | ข่าว |
 | NVO | US | CagriSema ยาลดน้ำหนัก | ข่าว |
 | LLY | US | Zepbound/Mounjaro โต · retatrutide ชนะ Ozempic | ข่าว (2026-10-29) |
+| GRAL | US | Galleri ตรวจเลือดหาหลายมะเร็ง ผ่าน FDA | ข่าว (2026-12-15) |
 | BDMS.BK | TH | โรงพยาบาล ทางอ้อม | ความรู้ทั่วไป |
 อัปเดต 2026-11-01 (weekly): ทั้งสัปดาห์ MRNA +10.8% AMGN +6.1% XLV +3.1% MRK +2.9% NVO +2.4% BDMS +1.0% หลักฐาน: [Lilly ขึ้นคาดการณ์ยอดขาย](https://www.cnbc.com/2026/10/29/eli-lilly-lly-earnings-q3-2026.html) · [retatrutide ชนะ Ozempic](https://www.statnews.com/2026/10/28/biotech-news-lillys-triple-g-drug-beats-ozempic-in-head-to-head-study/) · [Merck งบเกินคาด](https://www.cnbc.com/2026/10/29/merck-mrk-earnings-q3-2026.html) เพิ่ม LLY (ข่าว) · ความเสี่ยงใหม่: [นายจ้างเลิกจ่าย GLP-1 ปี 2027](https://www.cnbc.com/2026/10/27/glp1-drug-coverage-weight-loss-options.html)
 ความเสี่ยงของธีม: ข้อมูลบริษัทยังไม่ผ่านผู้ทบทวนอิสระ ราคารับข่าวไปก่อน (Moderna ร่วงทั้งที่ผลดี) รัฐคุมราคายา
@@ -214,6 +220,17 @@ MYR ชื่อย่อจริงคือ MYRG แก้ใน theme_stocks
 อัปเดต 2026-12-09 (2day): retatrutide ชนะ Zepbound เทียบตรง ลดสูงสุด 29% vs 23.5% ยื่น FDA Q1 2027 [CNBC](https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html) · LLY 8 ธ.ค. -0.11% ราคาไม่ตอบรับ
 อัปเดต 2026-12-13 (2day): [FDA อนุมัติ Foundayo เบาหวานชนิด 2](https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html) LLY +0.36% (11 ธ.ค.) 2 วัน -2.3%
 อัปเดต 2026-12-13 (weekly): LLY -3.5% MRK -3.7% AMGN -2.7% NVO -1.4% XLV -3.2% BDMS +0.7% ลงตามตลาด · หลักฐานใหม่: [retatrutide ชนะ Zepbound](https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html) · [Lilly ยาฉีดรายเดือนเข้าระยะท้าย](https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/) · [Foundayo อนุมัติเบาหวานชนิด 2](https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html) · stats obesity 9 จาก 0 · ธีมย่อยที่แรงสุดตอนนี้คือยาลดน้ำหนักรุ่นถัดไป (LLY ตรงสุด)
+อัปเดต 2026-12-20 (weekly): NVO -5.4% LLY -4.4% MRK -2.3% BDMS -1.7% XLV -0.8% AMGN +0.7% · ยาผ่านแต่หุ้นลง: [FDA อนุมัติ Glemway ของ Novo](https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/) · [Moderna/Merck วัคซีนมะเร็งเฉพาะบุคคล](https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html) · [AstraZeneca ซื้อ Rhythm $11B](https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html) · เพิ่ม GRAL: [FDA อนุมัติ Galleri ตรวจเลือดหาหลายมะเร็ง](https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/) (แต่พลาดมะเร็งราว 2 ใน 3) · ความเสี่ยง: [Medicare จ่ายยาลดน้ำหนัก $900M ใน 5 เดือน](https://www.statnews.com/2026/12/15/medicare-50-dollar-weight-loss-drug-program-tops-1-million-enrollees/) รัฐต่อรองราคาได้
+
+## แร่หายาก: จีนคุม ราคานอกจีนพุ่ง (เริ่มเจอ 2026-12-20 · ล่าสุด 2026-12-20)
+ทำไม: จีนจำกัดส่งออก ราคานอกจีนแพงขึ้นมาก โรงงานชิป/รถ/อาวุธนอกจีนต้องหาแหล่งใหม่
+หลักฐานจากข่าว: [ราคานอกจีนแพงกว่า 100 เท่า](https://www.techmeme.com/261214/p7) · [ทรัมป์–สียังแก้เรื่องแร่หายากไม่ได้](https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html) · [ทำไมโลกกลัวจีนคุมแร่หายาก](https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/) · [อินเดียเร่งผลิตเอง](https://oilprice.com/Latest-Energy-News/World-News/Indias-Midwest-Energy-to-Boost-Domestic-Rare-Earth-Output.html)
+| หุ้น | ตลาด | เกี่ยวยังไง | ที่มา |
+|---|---|---|---|
+| MP | US | เหมือง+แปรรูปแร่หายากในสหรัฐ | ความรู้ทั่วไป |
+| LYC.AX | AU | ผู้ผลิตแร่หายากใหญ่นอกจีน | ความรู้ทั่วไป |
+ไม่มีหุ้นไทยตรง · ETF: REMX (ความรู้ทั่วไป)
+ความเสี่ยงของธีม: ข้อตกลงสหรัฐ–จีนทำราคาร่วงทันที · หุ้นกลุ่มนี้ผันผวนมาก · ยังไม่มีข่าวบริษัทตรง
 
 ## ธีมที่จบแล้ว
 
