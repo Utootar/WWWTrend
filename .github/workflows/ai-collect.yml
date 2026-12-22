@@ -43,6 +43,8 @@ jobs:
       # missed and corrects wrong ones. Needs repo secret CLAUDE_CODE_OAUTH_TOKEN; never blocks the commit.
       - name: Has Claude subscription token
         id: has_claude
+        # always(): the repair matters most when every free model failed and collect exits 1.
+        if: always() && steps.collect.outcome != 'skipped'
         run: echo "yes=${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}" >> "$GITHUB_OUTPUT"
 
       - name: Repair and check AI summaries (Claude Haiku)
