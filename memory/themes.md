@@ -96,7 +96,7 @@ MYR ชื่อย่อจริงคือ MYRG แก้ใน theme_stocks
 อัปเดต 2026-12-13 (weekly): LNG -4.7% KMI -6.6% PTTEP -1.1% PTT -1.0% Brent -7.5% · [กาตาร์ฟื้น LNG ไม่ทันถึง 2029](https://oilprice.com/Energy/Natural-Gas/Qatar-LNG-Squeeze-to-Extend-into-2029.html) · [ท่อก๊าซสหรัฐลงทุนพุ่ง](https://oilprice.com/Energy/Natural-Gas/US-Gas-Pipeline-Boom-Fuels-Billions-in-New-Investment.html) (หนุน KMI) · ความเสี่ยงใหม่: น้ำมันเข้าโหมดล้นปี 2027 + หยุดยิงยูเครนช่วงเทศกาล หุ้นยังลงตามน้ำมัน
 อัปเดต 2026-12-20 (weekly): KMI +4.8% LNG -0.8% PTTEP -1.4% PTT -0.5% · ข่าวหนุนชัดขึ้นแต่ราคาไม่ตาม: [เรือ LNG กาตาร์ถูกโจมตีลำที่ 2](https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html) · [QatarEnergy ตัดสัญญาอินเดียปี 2027 หนึ่งในสาม](https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Cuts-Indias-Biggest-LNG-Contract-by-a-Third-for-2027.html) · [ExxonMobil PNG $14.5B](https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html) · ความเสี่ยง: ผู้ซื้อเอเชียหันไปถ่านหิน [OilPrice](https://oilprice.com/Latest-Energy-News/World-News/Soaring-LNG-Prices-Push-Global-Coal-Demand-Toward-Another-Record-High.html)
 
-## ชิปหน่วยความจำ (เริ่มเจอ 2026-10-08 · ล่าสุด 2026-12-20)
+## ชิปหน่วยความจำ (เริ่มเจอ 2026-10-08 · ล่าสุด 2026-12-23)
 ทำไม: AI ดูดหน่วยความจำ RAM ขาดและแพง ผู้ผลิตกำไรสถิติ
 หลักฐานจากข่าว: [Samsung กำไรสถิติ](https://www.cnbc.com/2026/10/08/samsung-q3-earnings.html) · [Intel/AMD กลับไป DDR4 เพราะ RAM แพง](https://www.theverge.com/games/1009140/ram-shortage-intel-amd-ddr4-comeback) · [Micron ร่วงจากข่าว OpenAI](https://www.marketwatch.com/story/micron-nvidia-and-ai-chip-stocks-fall-as-report-on-openais-revenue-causes-undue-concern-2a2bcf53) · 2026-11-29: ชิปจีนขึ้นวันเดียวสูงสุดเป็นประวัติการณ์ MU +7.6% [CNBC](https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html)
 | หุ้น | ตลาด | เกี่ยวยังไง | ที่มา |
@@ -133,6 +133,7 @@ MYR ชื่อย่อจริงคือ MYRG แก้ใน theme_stocks
 อัปเดต 2026-12-15 (2day): 14 ธ.ค. SK Hynix +2.23% Samsung -0.23% · รองบ Micron พฤหัส 17 ธ.ค. [MarketWatch](https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc) · ข่าวว่า Nvidia ลดเป้ารายได้ปี 2027 (ยังไม่ยืนยัน) [CNBC](https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html)
 อัปเดต 2026-12-17 (2day): Apple ทำข้อตกลง $8.5B กับ Micron [CNBC](https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html) ตลาดรองานงบ Micron 17 ธ.ค. [MarketWatch](https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-)
 อัปเดต 2026-12-20 (weekly): MU +6.6% SNDK +7.9% Hynix +5.2% Samsung +1.3% · [Micron รายได้ 4 เท่า แต่หุ้นตกวันงบ](https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html) · [Apple–Micron $8.5B](https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html) · [Micron โรงงาน $100B นิวยอร์ก](https://www.techmeme.com/261219/p9) · [Samsung เท็กซัส $133B](https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html) · ความเสี่ยงใหม่: ตลาดถามว่ายุคงบเกินคาดมากจบหรือยัง [MarketWatch](https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f)
+อัปเดต 2026-12-23 (2day): 22 ธ.ค. MU -3.28% SNDK -6.52% SK Hynix +1.80% Samsung +4.21% (SMH -5.29%) หลัง [สภาผ่านร่างคุมส่งออกชิป 331-0](https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia) · [Punchbowl: Micron เป็นฝ่ายได้](https://www.techmeme.com/261222/p29) · [ASML เตือนผลซ่อมเครื่องในจีน](https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html)
 
 ## โรงกลั่น/ดีเซลขาด (เริ่มเจอ 2026-10-14 · ล่าสุด 2026-12-20)
 ทำไม: ดีเซลตึงถึง 2027 ส่วนต่างราคาดีเซลกับน้ำมันดิบกว้าง รัฐเร่งกำลังกลั่น
@@ -223,7 +224,7 @@ MYR ชื่อย่อจริงคือ MYRG แก้ใน theme_stocks
 อัปเดต 2026-12-13 (weekly): LLY -3.5% MRK -3.7% AMGN -2.7% NVO -1.4% XLV -3.2% BDMS +0.7% ลงตามตลาด · หลักฐานใหม่: [retatrutide ชนะ Zepbound](https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html) · [Lilly ยาฉีดรายเดือนเข้าระยะท้าย](https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/) · [Foundayo อนุมัติเบาหวานชนิด 2](https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html) · stats obesity 9 จาก 0 · ธีมย่อยที่แรงสุดตอนนี้คือยาลดน้ำหนักรุ่นถัดไป (LLY ตรงสุด)
 อัปเดต 2026-12-20 (weekly): NVO -5.4% LLY -4.4% MRK -2.3% BDMS -1.7% XLV -0.8% AMGN +0.7% · ยาผ่านแต่หุ้นลง: [FDA อนุมัติ Glemway ของ Novo](https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/) · [Moderna/Merck วัคซีนมะเร็งเฉพาะบุคคล](https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html) · [AstraZeneca ซื้อ Rhythm $11B](https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html) · เพิ่ม GRAL: [FDA อนุมัติ Galleri ตรวจเลือดหาหลายมะเร็ง](https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/) (แต่พลาดมะเร็งราว 2 ใน 3) · ความเสี่ยง: [Medicare จ่ายยาลดน้ำหนัก $900M ใน 5 เดือน](https://www.statnews.com/2026/12/15/medicare-50-dollar-weight-loss-drug-program-tops-1-million-enrollees/) รัฐต่อรองราคาได้
 
-## แร่หายาก: จีนคุม ราคานอกจีนพุ่ง (เริ่มเจอ 2026-12-20 · ล่าสุด 2026-12-20)
+## แร่หายาก: จีนคุม ราคานอกจีนพุ่ง (เริ่มเจอ 2026-12-20 · ล่าสุด 2026-12-23)
 ทำไม: จีนจำกัดส่งออก ราคานอกจีนแพงขึ้นมาก โรงงานชิป/รถ/อาวุธนอกจีนต้องหาแหล่งใหม่
 หลักฐานจากข่าว: [ราคานอกจีนแพงกว่า 100 เท่า](https://www.techmeme.com/261214/p7) · [ทรัมป์–สียังแก้เรื่องแร่หายากไม่ได้](https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html) · [ทำไมโลกกลัวจีนคุมแร่หายาก](https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/) · [อินเดียเร่งผลิตเอง](https://oilprice.com/Latest-Energy-News/World-News/Indias-Midwest-Energy-to-Boost-Domestic-Rare-Earth-Output.html)
 | หุ้น | ตลาด | เกี่ยวยังไง | ที่มา |
@@ -232,6 +233,7 @@ MYR ชื่อย่อจริงคือ MYRG แก้ใน theme_stocks
 | LYC.AX | AU | ผู้ผลิตแร่หายากใหญ่นอกจีน | ความรู้ทั่วไป |
 ไม่มีหุ้นไทยตรง · ETF: REMX (ความรู้ทั่วไป)
 ความเสี่ยงของธีม: ข้อตกลงสหรัฐ–จีนทำราคาร่วงทันที · หุ้นกลุ่มนี้ผันผวนมาก · ยังไม่มีข่าวบริษัทตรง
+อัปเดต 2026-12-23 (2day): 22 ธ.ค. MP +11.41% LYC.AX +0.46% หลักฐานใหม่ [ดีลสหรัฐ–อินเดีย $500B ลดการพึ่งแร่หายากจีน](https://oilprice.com/Geopolitics/Asia/The-500-Billion-US-India-Deal-Targeting-Chinas-Rare-Earth-Dominance.html)
 
 ## ธีมที่จบแล้ว
 
