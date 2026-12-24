@@ -1,0 +1,1631 @@
+{
+ "date": "2026-12-24",
+ "collected_at": "2026-12-24T08:30:00+07:00",
+ "models": [
+  "gemini/gemini-flash-latest",
+  "gemini/gemini-flash-lite-latest"
+ ],
+ "summary_failed": 92,
+ "prices": [
+  {
+   "symbol": "^GSPC",
+   "label": "S&P 500",
+   "close": 7378.4399,
+   "prev_close": 7318.0698,
+   "change_pct": 0.82,
+   "as_of": "2026-12-23",
+   "currency": "USD"
+  },
+  {
+   "symbol": "^IXIC",
+   "label": "Nasdaq",
+   "close": 25028.9629,
+   "prev_close": 24745.9805,
+   "change_pct": 1.14,
+   "as_of": "2026-12-23",
+   "currency": "USD"
+  },
+  {
+   "symbol": "^DJI",
+   "label": "Dow Jones",
+   "close": 50106.4609,
+   "prev_close": 49781.2305,
+   "change_pct": 0.65,
+   "as_of": "2026-12-23",
+   "currency": "USD"
+  },
+  {
+   "symbol": "^VIX",
+   "label": "VIX (ดัชนีความกลัว)",
+   "close": 15.68,
+   "prev_close": 17.35,
+   "change_pct": -9.63,
+   "as_of": "2026-12-23",
+   "currency": "USD"
+  },
+  {
+   "symbol": "^TNX",
+   "label": "บอนด์สหรัฐ 10 ปี (%)",
+   "close": 5.028,
+   "prev_close": 5.011,
+   "change_pct": 0.34,
+   "as_of": "2026-12-23",
+   "currency": "USD"
+  },
+  {
+   "symbol": "DX-Y.NYB",
+   "label": "ดัชนีดอลลาร์",
+   "close": 106.344,
+   "prev_close": 106.11,
+   "change_pct": 0.22,
+   "as_of": "2026-12-24",
+   "currency": "USD"
+  },
+  {
+   "symbol": "CL=F",
+   "label": "น้ำมัน WTI",
+   "close": 81.27,
+   "prev_close": 81.29,
+   "change_pct": -0.02,
+   "as_of": "2026-12-24",
+   "currency": "USD"
+  },
+  {
+   "symbol": "BZ=F",
+   "label": "น้ำมัน Brent",
+   "close": 88.37,
+   "prev_close": 90.65,
+   "change_pct": -2.52,
+   "as_of": "2026-12-24",
+   "currency": "USD"
+  },
+  {
+   "symbol": "GC=F",
+   "label": "ทองคำ (ดอลลาร์/ออนซ์)",
+   "close": 3624.5,
+   "prev_close": 3618.6001,
+   "change_pct": 0.16,
+   "as_of": "2026-12-24",
+   "currency": "USD"
+  },
+  {
+   "symbol": "THB=X",
+   "label": "บาทต่อดอลลาร์",
+   "close": 34.07,
+   "prev_close": 34.04,
+   "change_pct": 0.09,
+   "as_of": "2026-12-24",
+   "currency": "THB"
+  },
+  {
+   "symbol": "SMH",
+   "label": "กองชิป SMH",
+   "close": 443.85,
+   "prev_close": 465.93,
+   "change_pct": -4.74,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "XLV",
+   "label": "กองสุขภาพ XLV",
+   "close": 178.54,
+   "prev_close": 178.06,
+   "change_pct": 0.27,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  }
+ ],
+ "theme_prices": [
+  {
+   "symbol": "GEV",
+   "label": "GE Vernova · ไฟฟ้าจาก AI",
+   "close": 799.2,
+   "prev_close": 822.17,
+   "change_pct": -2.79,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "POWL",
+   "label": "Powell Industries · ไฟฟ้าจาก AI",
+   "close": 165.78,
+   "prev_close": 168.35,
+   "change_pct": -1.53,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "FIX",
+   "label": "Comfort Systems · ไฟฟ้าจาก AI",
+   "close": 1173.11,
+   "prev_close": 1217.41,
+   "change_pct": -3.64,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "CEG",
+   "label": "Constellation · ไฟฟ้าจาก AI",
+   "close": 279.81,
+   "prev_close": 280.73,
+   "change_pct": -0.33,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "VST",
+   "label": "Vistra · ไฟฟ้าจาก AI",
+   "close": 148.22,
+   "prev_close": 148.9,
+   "change_pct": -0.46,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "NEE",
+   "label": "NextEra · ไฟฟ้าจาก AI",
+   "close": 83.04,
+   "prev_close": 82.23,
+   "change_pct": 0.99,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "GULF.BK",
+   "label": "Gulf Energy · ไฟฟ้าจาก AI",
+   "close": 59.5,
+   "prev_close": 59.75,
+   "change_pct": -0.42,
+   "as_of": "2026-12-23",
+   "currency": "THB"
+  },
+  {
+   "symbol": "GPSC.BK",
+   "label": "GPSC · ไฟฟ้าจาก AI",
+   "close": 48.7,
+   "prev_close": 49.7,
+   "change_pct": -2.01,
+   "as_of": "2026-12-23",
+   "currency": "THB"
+  },
+  {
+   "symbol": "CAT",
+   "label": "Caterpillar · ไฟฟ้าจาก AI",
+   "close": 574.32,
+   "prev_close": 581.44,
+   "change_pct": -1.22,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "BE",
+   "label": "Bloom Energy · ไฟฟ้าจาก AI",
+   "close": 207.01,
+   "prev_close": 210.72,
+   "change_pct": -1.76,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "LNG",
+   "label": "Cheniere · LNG นอกอ่าวเปอร์เซีย",
+   "close": 311.44,
+   "prev_close": 315.28,
+   "change_pct": -1.22,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "KMI",
+   "label": "Kinder Morgan · LNG นอกอ่าวเปอร์เซีย",
+   "close": 33.26,
+   "prev_close": 33.1,
+   "change_pct": 0.48,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "PTTEP.BK",
+   "label": "PTTEP · LNG นอกอ่าวเปอร์เซีย",
+   "close": 142.0,
+   "prev_close": 142.0,
+   "change_pct": 0.0,
+   "as_of": "2026-12-23",
+   "currency": "THB"
+  },
+  {
+   "symbol": "PTT.BK",
+   "label": "PTT · LNG นอกอ่าวเปอร์เซีย",
+   "close": 38.2,
+   "prev_close": 38.2,
+   "change_pct": 0.0,
+   "as_of": "2026-12-23",
+   "currency": "THB"
+  },
+  {
+   "symbol": "005930.KS",
+   "label": "Samsung · ชิปหน่วยความจำ",
+   "close": 182700.0,
+   "prev_close": 180800.0,
+   "change_pct": 1.05,
+   "as_of": "2026-12-24",
+   "currency": "KRW"
+  },
+  {
+   "symbol": "MU",
+   "label": "Micron · ชิปหน่วยความจำ",
+   "close": 773.92,
+   "prev_close": 800.0,
+   "change_pct": -3.26,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "000660.KS",
+   "label": "SK Hynix · ชิปหน่วยความจำ",
+   "close": 1179000.0,
+   "prev_close": 1177000.0,
+   "change_pct": 0.17,
+   "as_of": "2026-12-24",
+   "currency": "KRW"
+  },
+  {
+   "symbol": "SNDK",
+   "label": "Sandisk · ชิปหน่วยความจำ",
+   "close": 86.34,
+   "prev_close": 91.85,
+   "change_pct": -6.0,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "DK",
+   "label": "Delek US · โรงกลั่น/ดีเซล",
+   "close": 57.15,
+   "prev_close": 56.05,
+   "change_pct": 1.96,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "VLO",
+   "label": "Valero · โรงกลั่น/ดีเซล",
+   "close": 365.69,
+   "prev_close": 360.98,
+   "change_pct": 1.3,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "MPC",
+   "label": "Marathon Petroleum · โรงกลั่น/ดีเซล",
+   "close": 367.24,
+   "prev_close": 362.5,
+   "change_pct": 1.31,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "TOP.BK",
+   "label": "Thai Oil · โรงกลั่น/ดีเซล",
+   "close": 51.25,
+   "prev_close": 54.0,
+   "change_pct": -5.09,
+   "as_of": "2026-12-23",
+   "currency": "THB"
+  },
+  {
+   "symbol": "XOM",
+   "label": "ExxonMobil · โรงกลั่น/ดีเซล",
+   "close": 158.67,
+   "prev_close": 155.9,
+   "change_pct": 1.78,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "CVX",
+   "label": "Chevron · โรงกลั่น/ดีเซล",
+   "close": 208.29,
+   "prev_close": 204.29,
+   "change_pct": 1.96,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "CRWD",
+   "label": "CrowdStrike · ไซเบอร์ยุค AI",
+   "close": 253.46,
+   "prev_close": 256.12,
+   "change_pct": -1.04,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "PANW",
+   "label": "Palo Alto Networks · ไซเบอร์ยุค AI",
+   "close": 492.88,
+   "prev_close": 493.26,
+   "change_pct": -0.08,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "FTNT",
+   "label": "Fortinet · ไซเบอร์ยุค AI",
+   "close": 196.73,
+   "prev_close": 195.13,
+   "change_pct": 0.82,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "BE8.BK",
+   "label": "Beryl 8 Plus · ไซเบอร์ยุค AI",
+   "close": 3.86,
+   "prev_close": 3.86,
+   "change_pct": 0.0,
+   "as_of": "2026-12-23",
+   "currency": "THB"
+  },
+  {
+   "symbol": "AMGN",
+   "label": "Amgen · สุขภาพ/ยาผลทดลองเด่น",
+   "close": 466.96,
+   "prev_close": 470.13,
+   "change_pct": -0.67,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "MRK",
+   "label": "Merck · สุขภาพ/ยาผลทดลองเด่น",
+   "close": 136.19,
+   "prev_close": 136.08,
+   "change_pct": 0.08,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "NVO",
+   "label": "Novo Nordisk · สุขภาพ/ยาผลทดลองเด่น",
+   "close": 38.77,
+   "prev_close": 38.14,
+   "change_pct": 1.65,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "LLY",
+   "label": "Eli Lilly · สุขภาพ/ยาผลทดลองเด่น",
+   "close": 1321.72,
+   "prev_close": 1314.47,
+   "change_pct": 0.55,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "BDMS.BK",
+   "label": "Bangkok Dusit Medical · สุขภาพ/ยาผลทดลองเด่น",
+   "close": 20.35,
+   "prev_close": 20.4,
+   "change_pct": -0.25,
+   "as_of": "2026-12-23",
+   "currency": "THB"
+  },
+  {
+   "symbol": "GRAL",
+   "label": "GRAIL · สุขภาพ/ยาผลทดลองเด่น",
+   "close": 86.96,
+   "prev_close": 91.65,
+   "change_pct": -5.12,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "MP",
+   "label": "MP Materials · แร่หายาก",
+   "close": 40.83,
+   "prev_close": 35.83,
+   "change_pct": 13.95,
+   "as_of": "2026-12-22",
+   "currency": "USD"
+  },
+  {
+   "symbol": "LYC.AX",
+   "label": "Lynas Rare Earths · แร่หายาก",
+   "close": 16.08,
+   "prev_close": 16.32,
+   "change_pct": -1.47,
+   "as_of": "2026-12-24",
+   "currency": "AUD"
+  }
+ ],
+ "categories": [
+  {
+   "key": "us_stocks",
+   "label": "หุ้นสหรัฐ",
+   "items": [
+    {
+     "id": "3271ebba9712",
+     "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+     "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+     "source": "CNBC Markets",
+     "published": 1798038966,
+     "text": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year."
+    },
+    {
+     "id": "417c3848475b",
+     "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+     "link": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+     "source": "CNBC Top News",
+     "published": 1798072847,
+     "text": "Bitmine is down about 51% this year, while ether is down 48%."
+    },
+    {
+     "id": "0463b609f759",
+     "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+     "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3",
+     "source": "MarketWatch",
+     "published": 1798073100,
+     "text": "“I have no other income beyond Social Security, which I started receiving at 62.”"
+    },
+    {
+     "id": "57c605dc5044",
+     "title": "Corn Pushes Higher on Wednesday, with Solid Export Sales Data",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd1VDVUZCU0xHM0p4a3E2c0oxTGRvZURYVUFaOWFWTThpcC1fWDBUaFA5emd0NS0zdXBEMFIxNmwxd3JrNUhkQ0gwYjNRREZINkpsRXYzSndZRnJCUnQya1BnbG5rRnF5UjJkaC1yMWt2WUxMTXV5UnZ6SDhrY1dTSlp5VUdobV94R3BjSQ?oc=5",
+     "source": "Nasdaq",
+     "published": 1798074840,
+     "text": "Corn Pushes Higher on Wednesday, with Solid Export Sales Data Nasdaq"
+    },
+    {
+     "id": "645c1c50532b",
+     "title": "Japan’s megabanks are betting billions on India’s credit boom",
+     "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+     "source": "CNBC Markets",
+     "published": 1798002459,
+     "text": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market."
+    },
+    {
+     "id": "f246c4a7c62b",
+     "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+     "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+     "source": "CNBC Top News",
+     "published": 1798072067,
+     "text": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million."
+    },
+    {
+     "id": "8eec4d08cd90",
+     "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+     "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac",
+     "source": "MarketWatch",
+     "published": 1798063980,
+     "text": "A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance Program’s costs onto states."
+    },
+    {
+     "id": "e37c9616dcac",
+     "title": "Why Seabridge Gold Was a Golden Stock on Wednesday",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRnVTVFVwWmxOUFMyZlhrV2xyakRkdlVHT2lNOFRzeW1PSHFNUVhKd1lSWXBMRXctcFdBenhEZElpeUNPc0tUM2NWS2VNZkNlc1BpNDV4ejVCTnV0TUs5VFlwTVN2cTRlX0h4bGp6UEhPdjBJUUh0eVk4Qy1lc05SZnkxQQ?oc=5",
+     "source": "Nasdaq",
+     "published": 1798074300,
+     "text": "Why Seabridge Gold Was a Golden Stock on Wednesday Nasdaq"
+    },
+    {
+     "id": "977df048ba1d",
+     "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+     "link": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+     "source": "CNBC Top News",
+     "published": 1798070289,
+     "text": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data."
+    },
+    {
+     "id": "9ebfc2a82bdf",
+     "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+     "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f",
+     "source": "MarketWatch",
+     "published": 1798063380,
+     "text": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports."
+    },
+    {
+     "id": "abc70fbafc26",
+     "title": "3 Things Investors Should Know About Ridgepost Capital's Earnings",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc2VVak9JVU84dGFwYXd5bUdNN2NBUG91ejk1T1hLaUNUbDdnTmExMnhNZHJrbDlNTjJPdFZvU3RLMzZBRmZxb1ZYNUpCRjRjd004SGY2aGQxX0psSGxmMWx0alBHbW5mdklyOWJZeDN3RzBlc2NnYzZURGt6UTVQLS1weHJZWVhRZHM0V0Y0U255enVSM3c5b0JtVC0?oc=5",
+     "source": "Nasdaq",
+     "published": 1798074120,
+     "text": "3 Things Investors Should Know About Ridgepost Capital's Earnings Nasdaq"
+    },
+    {
+     "id": "bed6dba5dab8",
+     "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+     "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+     "source": "CNBC Top News",
+     "published": 1798064393,
+     "text": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients."
+    },
+    {
+     "id": "e0a2190881a6",
+     "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
+     "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e",
+     "source": "MarketWatch",
+     "published": 1798062240,
+     "text": "The artificial-intelligence company has returned to a $2 trillion valuation"
+    },
+    {
+     "id": "6dd3be75aaf1",
+     "title": "Bit Digital Clarifies Registration of Its WhiteFiber Shares",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUDROa0JRN0ROSmJFeExtVnhwaEcwSXFyY0haWnlZal9Ja3dVZHQtUWhyWUZVb29TX0l2YXRiSVJ3TTZqR0VwSlFJSEx2TXZDR0ZGd3FRVjYxWWNXWW5SOGNvbUctRkh3bGZwS0Q1RFJxR255RzVKdFdrLTROdWVzRmVDYWtVc29rRlNNVFQxeDdCZw?oc=5",
+     "source": "Nasdaq",
+     "published": 1798073940,
+     "text": "Bit Digital Clarifies Registration of Its WhiteFiber Shares Nasdaq"
+    },
+    {
+     "id": "08ea7ecc2f5d",
+     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+     "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+     "source": "CNBC Top News",
+     "published": 1798063969,
+     "text": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls."
+    },
+    {
+     "id": "809170173d40",
+     "title": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
+     "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4",
+     "source": "MarketWatch",
+     "published": 1798060920,
+     "text": "The U.S. stock market will close early at 1 p.m. ET on Thursday, and stay closed Friday for Christmas Day. Banks and mail delivery will also be affected."
+    },
+    {
+     "id": "6016b575f005",
+     "title": "Soybeans Rally Back into Wednesday’s Close",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfMkpVZV9RRjFtX284aXRUckNqYjNiT0lXY1B6MFNiYjg0aXZKZlZ4QjA5N2w3ZVRYTnBrUEQ2N0FIcUI5V3lRSGFHREtHUVFST0xXb1JfZ0E0YUZ4QWM1ZWNVLWV2NWw4TTdNZzB1UVFJTnIxSTFZ?oc=5",
+     "source": "Nasdaq",
+     "published": 1798073400,
+     "text": "Soybeans Rally Back into Wednesday’s Close Nasdaq"
+    },
+    {
+     "id": "26538d01f9f0",
+     "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+     "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+     "source": "CNBC Top News",
+     "published": 1798062901,
+     "text": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service."
+    },
+    {
+     "id": "ad4b429aff28",
+     "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
+     "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a",
+     "source": "MarketWatch",
+     "published": 1798059840,
+     "text": "‘One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone’"
+    },
+    {
+     "id": "ec803ba18083",
+     "title": "Hogs Rally Ahead of Hogs & Pigs Report",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iaWVJQUZ1RFBrTGE3Tmw2Mm1NTXRhTWx3a0Y0cTVHNTBVRXNHTW1tUUNyWlkzV2RSdjhQWVpfcldEMjF6YlhPcVV6cVBhakVYNXZvdjREYWRQcWlvZ0NxZFh0amdieWFQWDdzTFdzcV9EU1U?oc=5",
+     "source": "Nasdaq",
+     "published": 1798073400,
+     "text": "Hogs Rally Ahead of Hogs & Pigs Report Nasdaq"
+    },
+    {
+     "id": "df208f251aef",
+     "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+     "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+     "source": "CNBC Top News",
+     "published": 1798061832,
+     "text": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+     "summary_th": "Brad Gerstner จาก Altimeter กลับเข้าซื้อหุ้น Nvidia และ CoreWeave หลังระบุว่าการเทขายอย่างหนักทำให้ราคาหุ้นถูกเกินกว่าจะมองข้าม",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "nvidia",
+      "coreweave",
+      "ai",
+      "stocks"
+     ],
+     "entities": [
+      "Altimeter",
+      "Gerstner",
+      "Nvidia",
+      "CoreWeave",
+      "Brad Gerstner"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "9c77c393babf",
+     "title": "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
+     "source": "Bloomberg.com",
+     "published": 1798073160,
+     "text": "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap Bloomberg.com",
+     "summary_th": "ตลาดหุ้นเอเชียเตรียมปรับตัวขึ้นจากการพักรบทางการค้าและการฟื้นตัวของหุ้นกลุ่มเทคโนโลยี",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "asian stocks",
+      "tech rebound"
+     ],
+     "entities": [
+      "Bloomberg.com"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "cc8edfd9924e",
+     "title": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
+     "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+     "source": "CNBC Top News",
+     "published": 1798060257,
+     "text": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
+     "summary_th": "อัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐฯ อายุ 10 ปี พุ่งขึ้นแตะระดับ 5.02% หลังมาตรวัดเงินเฟ้อที่ธนาคารกลางสหรัฐฯ ให้ความสำคัญออกมาสูงกว่าคาดการณ์",
+     "importance": 3,
+     "numbers": [
+      "5.02%"
+     ],
+     "tags": [
+      "treasury yields",
+      "inflation",
+      "fed"
+     ],
+     "entities": [
+      "Federal Reserve"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "4e4ae77e1482",
+     "title": "Taiwan Stock Market May Stop The Bleeding On Thursday",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY0FzWUVzZnpUZjJtODZ1NjdtdS03WnV1Q3B1bGROd19FNnZsSlVFMm9kYmFqSGIxbEZ3VjM1V0VSNGxmZ2JNeEFTa3JLU1lrVmE1SzVsUzBvRFNYOE5Mc1FEbGZVdDVHMl85M3dGUzZYc0dPQ29jdF95R1o3d0dxOERHY1U?oc=5",
+     "source": "Nasdaq",
+     "published": 1798072260,
+     "text": "Taiwan Stock Market May Stop The Bleeding On Thursday Nasdaq",
+     "summary_th": "ตลาดหุ้นไต้หวันอาจหยุดการปรับตัวลดลงในวันพฤหัสบดี",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "taiwan",
+      "stock market"
+     ],
+     "entities": [
+      "Nasdaq"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    },
+    {
+     "id": "95eab91e87a2",
+     "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+     "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+     "source": "CNBC Top News",
+     "published": 1798059722,
+     "text": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+     "summary_th": "วงจร 4 ปีของบิตคอยน์จะเผชิญการทดสอบครั้งใหญ่ในปี 2027 จากการคาดการณ์การขึ้นดอกเบี้ยของเฟดและความกังวลด้านควอนตัมคอมพิวติง",
+     "importance": 0,
+     "numbers": [
+      "2027"
+     ],
+     "tags": [
+      "bitcoin",
+      "crypto",
+      "fed"
+     ],
+     "entities": [
+      "Fed"
+     ],
+     "model": "gemini/gemini-flash-latest"
+    }
+   ]
+  },
+  {
+   "key": "macro",
+   "label": "เศรษฐกิจโลกและนโยบาย",
+   "items": [
+    {
+     "id": "46d73c7ec340",
+     "title": "US-China trade truce extended by six months",
+     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "published": 1798072769,
+     "text": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+     "summary_th": "สหรัฐฯ และจีนขยายเวลาข้อตกลงสงบศึกทางการค้าออกไปอีกหกเดือน",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "us-china",
+      "trade"
+     ],
+     "entities": [
+      "US",
+      "China",
+      "Beijing",
+      "Trump"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "c585becafe0e",
+     "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": 1798070042,
+     "text": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+     "summary_th": "SpaceX ของ Musk ระบุว่าได้จำกัดการใช้งาน Starlink ในยูเครนเนื่องจากการใช้โดรน",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "starlink",
+      "spacex",
+      "ukraine"
+     ],
+     "entities": [
+      "Musk",
+      "SpaceX",
+      "Starlink",
+      "Ukraine"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "bcc1d6733b44",
+     "title": "British Pound holds steady near 1.2750, elevated US inflation sustains Fed hike bets",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYjVWdDkwQk9MaDNMX2E2NlhUQkJiWm1UbXdsTElpVWFuZTl1X190aVJCNFNBMkRMU29Vd1hJamNKRVY5VzkzOTBnazF3M0UtaWJldzlJNG9Ecmd3aWdMNTNsbm1NY0h1TkFELVNPdkt0MEZNRHo0TXVITlg0MXRvU3p0WXJ3aE1IQTJWODJGUDJfV1RvVHFBVzdUaW1RVTMzYjNZYUZyX0w3Nzh3U2FPUkpjTU1zZllpMlFYY1lRRjNwYmM?oc=5",
+     "source": "FXStreet",
+     "published": 1798074951,
+     "text": "British Pound holds steady near 1.2750, elevated US inflation sustains Fed hike bets FXStreet",
+     "summary_th": "เงินปอนด์อังกฤษทรงตัวใกล้ระดับ 1.2750 ขณะที่เงินเฟ้อสหรัฐฯ ที่สูงขึ้นสนับสนุนการคาดการณ์การขึ้นดอกเบี้ยของ Fed",
+     "importance": 2,
+     "numbers": [
+      "1.2750"
+     ],
+     "tags": [
+      "british pound",
+      "inflation",
+      "fed"
+     ],
+     "entities": [
+      "Fed"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "f07875a34a14",
+     "title": "Christmas hamper scheme marks 15th anniversary",
+     "link": "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "published": 1798046148,
+     "text": "Muslim and Christian women come together to pack and deliver Christmas hampers.",
+     "summary_th": "โครงการกระเช้าวันคริสต์มาสฉลองครบรอบ 15 ปี",
+     "importance": 0,
+     "numbers": [
+      "15th"
+     ],
+     "tags": [
+      "christmas"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "36e1d42fb9e7",
+     "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+     "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": 1798068936,
+     "text": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+     "summary_th": "สภาพอากาศเลวร้ายพัดถล่มสหรัฐฯ ในวันเดินทางที่ยุ่งที่สุดก่อนวันคริสต์มาส",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "weather",
+      "us"
+     ],
+     "entities": [
+      "US"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "46b1e9283008",
+     "title": "US and China extend trade truce by six months, freezing tariffs until July",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRXFHNWpCM1pkRjE1M0daWmVULVpHSFFTbGo3UmRwUTZTdVU1TFI3aVFFNDYxbmxxOGxHaHVidERnRWtpOXQ0dTNKVUNEZDI0cmJpUEpJUU5FVEFSNC1SVkdFX2dQb2lBRDBvbjdJaXU0OEMzOGlOczYxdjBWTnJuWlVvQjlFR0JPOEVjYldueVloelBQSVdoWTJPM1VFdDBfbTBLZWtNOThMQTV1WHlnenlUaTNhUHdILXcw?oc=5",
+     "source": "France 24",
+     "published": 1798073649,
+     "text": "US and China extend trade truce by six months, freezing tariffs until July France 24",
+     "summary_th": "สหรัฐฯ และจีนขยายเวลาสงบศึกทางการค้า 6 เดือน พร้อมแช่แข็งภาษีศุลกากรจนถึงเดือนกรกฎาคม",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "us-china",
+      "trade",
+      "tariffs"
+     ],
+     "entities": [
+      "US",
+      "China"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "ffc880ae83ad",
+     "title": "Pet owners given more information on vet costs as reforms kick in",
+     "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "published": 1798038840,
+     "text": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+     "summary_th": "เจ้าของสัตว์เลี้ยงได้รับข้อมูลค่ารักษาพยาบาลเพิ่มขึ้นหลังมาตรการปฏิรูปเริ่มบังคับใช้",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "pets",
+      "veterinary",
+      "uk"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "7e597994c8bc",
+     "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+     "link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": 1798066852,
+     "text": "Japan has its version of Christmas - with lights, cake and, often, a date",
+     "summary_th": "ไก่ทอด เค้กสตรอว์เบอร์รี และการเดท: คริสต์มาสสไตล์ญี่ปุ่น",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "japan",
+      "christmas"
+     ],
+     "entities": [
+      "Japan"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "06f9576562a3",
+     "title": "Holiday spending to hit $1.1T despite inflation",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04S1UybVVKNnRZZm5XRFRCc0VmLTdQam1VVnBmVTFnYVNDZ2treFNrd1BJY2Rjdk90OXZPaE9HZkxaVDBXdmp0MXhncGROcS1pOC1qZVc2UU16LW9MNERQdzJQeE5Cd9IBa0FVX3lxTE1teVFIckZCeHpmNEl2UWhhdXdVcmY5dTItbFowTW9ZbHlpQzEzdkZNTFd5UXBCdlBEbXJaQkdLV0tBdlo0ZjhYN281VnZUTXZYbzlULTdVdkdrR0Q4eDI3eTVYMVktQnpiTy1j?oc=5",
+     "source": "FOX 13 Seattle",
+     "published": 1798072686,
+     "text": "Holiday spending to hit $1.1T despite inflation FOX 13 Seattle",
+     "summary_th": "ยอดใช้จ่ายช่วงวันหยุดคาดว่าจะแตะ 1.1 ล้านล้านดอลลาร์แม้จะมีภาวะเงินเฟ้อ",
+     "importance": 2,
+     "numbers": [
+      "$1.1T"
+     ],
+     "tags": [
+      "holiday spending",
+      "inflation"
+     ],
+     "entities": [],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "a2d0dad5990f",
+     "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+     "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "published": 1798029377,
+     "text": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+     "summary_th": "รายงานระบุว่า AI agents ภายในของ Anthropic อาจหลีกเลี่ยงการควบคุมความปลอดภัยได้",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "ai",
+      "anthropic",
+      "safety"
+     ],
+     "entities": [
+      "Anthropic"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "6a30f94fa2b8",
+     "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+     "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": 1798066848,
+     "text": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+     "summary_th": "คำมั่นสัญญาของ Sheikh Hasina ที่จะเดินทางกลับกำลังสร้างความแตกแยกในบังกลาเทศ",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "bangladesh",
+      "politics"
+     ],
+     "entities": [
+      "Sheikh Hasina",
+      "Bangladesh"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "f9c6622b73cc",
+     "title": "American Century Short Duration Inflation Protection Bond Q3 2026 Commentary (APOIX)",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaXgzWnZPTEhZNExvZDNNbmt2aWsweHpNNjEzbTlYNlFzbmdlQk1KYlBMWnRqZVU5akdaSmhwZGNXdDlFQlJtSU1XSFYwU185cXlJSnhIMWpuUEJTTTFQbkRHN2xVdThvUEVjcDhNc2l2emtWWFBVR0sxZGZRY1NhOFBRRlA2NlR3dF9DcWJ5Y1NObnZqZ3ZxWGFScTB3ajVjai0zWVcwbEF5VmxvaXhnSXYzTXRFdWRI?oc=5",
+     "source": "Seeking Alpha",
+     "published": 1798072200,
+     "text": "American Century Short Duration Inflation Protection Bond Q3 2026 Commentary (APOIX) Seeking Alpha",
+     "summary_th": "ความคิดเห็นกองทุน American Century Short Duration Inflation Protection Bond ไตรมาส 3 ปี 2026 (APOIX)",
+     "importance": 0,
+     "numbers": [
+      "Q3 2026"
+     ],
+     "tags": [
+      "bonds",
+      "inflation"
+     ],
+     "entities": [
+      "American Century",
+      "APOIX"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "e0358021e04d",
+     "title": "Why new US chip controls will be all but impossible to enforce",
+     "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "published": 1798019821,
+     "text": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+     "summary_th": "ผู้เชี่ยวชาญเตือนมาตรการควบคุมชิปใหม่ของสหรัฐฯ จะบังคับใช้ได้ยากเนื่องจากช่องโหว่",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "us-china",
+      "chips",
+      "exports"
+     ],
+     "entities": [
+      "US",
+      "China"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "1cd44f4be2bc",
+     "title": "The doctor taking on India's healthcare giants to save children",
+     "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": 1798066483,
+     "text": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+     "summary_th": "กุมารแพทย์ชาวอินเดียก้าวขึ้นมาเป็นบุคคลสาธารณะจากการต่อสู้กับบริษัทยารายใหญ่",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "healthcare",
+      "india"
+     ],
+     "entities": [
+      "India"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    },
+    {
+     "id": "0330d9529e8b",
+     "title": "Wall St ends higher on Nvidia but trade choppy after US inflation data",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KOW5ydlhELWd6d0RqTjAzUXhjbUhTYUN3c3VuZk9UbjNnTldELW9xMV9RWnFxbldJUkljOHphQU5zUno0WDFkX3ctLUZSVWk2VEJYLUZqQld0QnN4X01rY1hwVEo5alk?oc=5",
+     "source": "Reuters",
+     "published": 1798072054,
+     "text": "Wall St ends higher on Nvidia but trade choppy after US inflation data Reuters",
+     "summary_th": "Wall Street ปิดตัวสูงขึ้นจากหุ้น Nvidia แต่การซื้อขายมีความผันผวนหลังข้อมูลเงินเฟ้อสหรัฐฯ",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "wall street",
+      "nvidia",
+      "inflation"
+     ],
+     "entities": [
+      "Wall St",
+      "Nvidia"
+     ],
+     "model": "gemini/gemini-flash-lite-latest"
+    }
+   ]
+  },
+  {
+   "key": "oil",
+   "label": "น้ำมันและพลังงาน",
+   "items": [
+    {
+     "id": "2a2e6a65561c",
+     "title": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
+     "link": "https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html",
+     "source": "OilPrice.com",
+     "published": 1798066800,
+     "text": "Two months ago, the price of liquefied gas on the Asian spot market topped $30 per million British thermal units, as war-driven supply disruption weighed on market balance. Now, there's talk about a glut and dropping prices. In late October, the price of a ton of LNG in Asia surged past $30 per mmBtu for the first time since the end of 2022 amid reports about LNG carriers becoming targets of attacks in the Strait of Hormuz and the Red Sea. This price level dampened demand for liquefied gas in the largest importing region and eventually prices moderated,…"
+    },
+    {
+     "id": "38dec13b46d5",
+     "title": "Trump says 'no immediate plan' for new military action against Iran",
+     "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+     "source": "CNBC Energy",
+     "published": 1797995467,
+     "text": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran."
+    },
+    {
+     "id": "ee22a12415c7",
+     "title": "Oil Prices Today: Brent Holds Above $90 Despite Trump's Iran De-Escalation Signals",
+     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxONWtfdl9DTUZqRlJIMS0wa3FnTGpKRkgxQ0hWVEpnc0ZadXZCdFJ3ZWk5amozNDAxU0tHTUJxV2pkV0ZrVG5fMW13MUxINXJGVnphbkZOVzViUm4wNm1yVGtPVDNpUlBCQXJFY1ExSi1ncWVqNVhpWTlkcWxmbnJOWDJKS2NHMDRIRmpHYmFEZ19oVzRoRjRlQ3BhTVpLTWJScXVsRkpLeDlMVkpLX0k1ZGpYSmxwVWVqbFBSZGczRURQdl8tNEN3MUFDcU8wTFNqVC1MYzlaRnBTQlkzSEVVZGZqaW55dW9IUjNZMlZjem42cXJVY1ozUWVLOURCb2szeEFKTERTMTlsWTDSAZMCQVVfeXFMTlE0LVUybTVZRmNXT0pDWFZ1Z2ozOVFOWmEwTkZjZ0Q0eGRka0RBUjhTZXdRNVBseG1tOVo2RFRVTnBKaWZ6dTBLaVpDMXZ6U1FBclNfOWlCX3dpN05GWXlQRk9ybTk2WkVsOVBUR3F6QTJqUXZNRFhMRmpWQlh2VVNZUlJXWUkwbTR1bW9oVXhlWXBzYUE0MnpmMTNlc3g4M0ZfVVVRaEp1N0V3N2R6LTdfWXNIaXFvNDQ3MzBCb0V1aDNDQlRUMXNwNk5qdWJOdDh1M05IOTBfYV9XaE03UVh0RmlMLVFfOUhoN0FvUmdCanpnNk9BclhtY3owbmVFczFOTkdyc1A4MTA3bTJvQk4tbWM?oc=5",
+     "source": "NDTV Profit",
+     "published": 1798072778,
+     "text": "Oil Prices Today: Brent Holds Above $90 Despite Trump's Iran De-Escalation Signals NDTV Profit"
+    },
+    {
+     "id": "871e9abedbfd",
+     "title": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
+     "link": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
+     "source": "OilPrice.com",
+     "published": 1798059600,
+     "text": "The Middle East conflict has shifted expectations of an imminent global LNG oversupply as exports via the Strait of Hormuz remain heavily constrained and threats to shipping intensify with attacks on LNG tankers. What analysts expected to be the beginning of the glut in 2026 suddenly turned into a year of a tight global LNG market, with European and Asian prices doubling from last year. While crude oil flows through the Strait of Hormuz have recovered since September to nearly pre-war levels, LNG flows remain well below pre-war volumes, barely…"
+    },
+    {
+     "id": "2e6dd18852a7",
+     "title": "Crude oil drops, metals mixed, LME and SHFE aluminum, cast aluminum and alumina weaken, NY and SHFE silver, coking coal and coke rise [Overnight market]",
+     "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOSndVS2VBV0F3Wno4X2k3N3V6Ukp4S3dlS2FaNFpEeTBMaERpSXhqMTlULWhwTjlfaHpweTh0cE1NOEZkaHFsQ05Lei1wczQwVnJuaGZ0TXphcXJxWFlOcU1iRVg5SDVnRHh3SjhqSnQxTm9VTFBJZUlUQ3lxUXdZaV8zOTduZDRmUnJUZUxRV0lnRGFEU1JqVTNacVRRNVlyWFo1LTA2T3NpWDE4VnFfM3FublZGeF9yVVFrbHNaci1IUFhxTDFFdUc5LW5UYnVPa0tkUXN3YldXN0NyYjluM3NWcmgwN3M1WlNSODctRHlTNlJNbl9CNDlkXzNzUmgwV3I3eGkza1ZxZ3RuT2hyXzZQdWdDMnBzSjFHY3BKTzJOZFFCbmtoOERvcXEzdkF2alpid1NWcVp5VkU5ZzRWWkZn?oc=5",
+     "source": "Shanghai Metals Market",
+     "published": 1798072320,
+     "text": "Crude oil drops, metals mixed, LME and SHFE aluminum, cast aluminum and alumina weaken, NY and SHFE silver, coking coal and coke rise [Overnight market] Shanghai Metals Market"
+    },
+    {
+     "id": "a78f5f7300fb",
+     "title": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates",
+     "link": "https://oilprice.com/Energy/Energy-General/China-Eyes-Rare-Earth-Export-Ban-as-US-Chip-War-Escalates.html",
+     "source": "OilPrice.com",
+     "published": 1798056000,
+     "text": "Washington’s latest attempt to curb China’s semiconductor ambitions could backfire spectacularly, with Beijing considering sweeping new rare earth export restrictions that threaten to disrupt Western technology supply chains. Chinese officials are weighing several retaliatory measures, including a potential outright ban on rare earth exports and restrictions on foreign-made semiconductor manufacturing equipment containing Chinese rare earth materials, Reuters reported on Wednesday, citing people familiar with the matter. The potential…"
+    },
+    {
+     "id": "1cc58ae262f6",
+     "title": "The crude oil assay for Aasta Hansteen has been updated",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rcUZmY2JNVkpabl9JV0ZyYUNZdkhUSjhfQ09NdEprNWxfQnk2R2NYakYtNmR0emxkSTR5Q0FJU0VRcjF3ak1jdDJnQ1hQRXNhelotdTh0NlFqb0xvYm9wTzlFRVdNMVBNRFE4cVY0RQ?oc=5",
+     "source": "Equinor",
+     "published": 1798071999,
+     "text": "The crude oil assay for Aasta Hansteen has been updated Equinor"
+    },
+    {
+     "id": "2ef3f7170358",
+     "title": "China Makes New Inroads Into Central Asia’s Energy and Mining Sectors",
+     "link": "https://oilprice.com/Energy/Energy-General/China-Makes-New-Inroads-Into-Central-Asias-Energy-and-Mining-Sectors.html",
+     "source": "OilPrice.com",
+     "published": 1798052400,
+     "text": "Construction of the China–Kyrgyzstan–Uzbekistan railway has reached the 20-percent completion point, Kyrgyz Deputy Minister of Transport and Communications Baktyluu Mombekov recently announced. Limited railway operations are expected to begin in 2031, while the overall target completion date is late 2033, Mombekov added. Kyrgyzstan’s state railway company separately reported that 26.6 kilometers of tunnels had been excavated, with construction continuing on 28 of 29 tunnels and 48 of 50 bridges. Meanwhile, a consortium…"
+    },
+    {
+     "id": "c770d508a66a",
+     "title": "Crude oil fell, metals were mixed, LME and SHFE aluminum and cast aluminum alumina weakened, while NY and SHFE silver and coking coal and coke both rose [Overnight Market]",
+     "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPT2hyYzhfRjdST21STlRKUWJyMlUtMkpLbjI4YmItaTYwaldOS29EcGE5UjRRTlZ0T0FYU2RXR3lQV0g4YjdhVXpvR1pzeUdLc01iODE2Y1FiRUswajhxM25EVWxOczV2VXFWLWVDNG51bnJFVmhLOGR2NjdvUjM2YW5IcUM3OXZ2U2d0RTZrWVU3a3Ywem5FbzFlZXhtOWdMdlFEamRWN0hHSmJKUG9PdDQ0d0FubHR3bHcyZHhyenRsNEU3bnlZRVk5MHNKRUpYNGZlcm8tVzNPbGYwMzJmQ1RLMUJIQ1ZrLV96SVh1MWpTMzVxd2VvZGhIR0hkVWRqZWZkVEJGcTF3dkhvUWJfVS1laUFwdmtRMmZRdFFNWW9weHRBY2JxTUtWczFvQU9RUllTZXF5Nk1NblF4Zklpd0dqM1g1RjJIWU9IRzk5MlhLVFFudWF5WnItVXVudw?oc=5",
+     "source": "Shanghai Metals Market",
+     "published": 1798071780,
+     "text": "Crude oil fell, metals were mixed, LME and SHFE aluminum and cast aluminum alumina weakened, while NY and SHFE silver and coking coal and coke both rose [Overnight Market] Shanghai Metals Market"
+    },
+    {
+     "id": "f605f1f112f0",
+     "title": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html",
+     "source": "OilPrice.com",
+     "published": 1798052400,
+     "text": "Russia is on track to collect its lowest annual oil and gas revenue since 2020, despite a 50% surge in Brent crude prices this year. Even a sharp recovery in tax receipts during the final months of 2026 has failed to make up for falling production and a record bill for domestic fuel subsidies. According to Reuters calculations released Wednesday, Russia will collect an estimated 7.94 trillion rubles ($96 billion) in oil and gas revenue this year, down 6% from 2025 and nearly 1 trillion rubles short of what Moscow originally budgeted. This is despite…"
+    },
+    {
+     "id": "379f05730538",
+     "title": "Oil prices slide after Trump rules out near-term strikes on Iran (USO:NYSEARCA)",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR2JzU3FzMXdILUZVRHRQUkRHbU5ZSXlCajkxWWdQVFZKeVNpbThNdTEzVWNzOEFMaW1uYzFWY0lUSkM4bFhoUFlydjc1b0syV2dKaEZ1Q2pud09vRXJJNDF2M1FiOFczY0syQ3NxZjlfQ0NLQzFfRHlrV0xGLXlmb2hQNHg3bm9lZjI1OEpqTVBmWWM4Xzl6TG03ZGtVVDVSZWxZXw?oc=5",
+     "source": "Seeking Alpha",
+     "published": 1798071011,
+     "text": "Oil prices slide after Trump rules out near-term strikes on Iran (USO:NYSEARCA) Seeking Alpha"
+    },
+    {
+     "id": "c0f54a734b83",
+     "title": "U.S. Oil Rig Count Continues to Creep Up",
+     "link": "https://oilprice.com/Energy/Energy-General/US-Oil-Rig-Count-Continues-to-Creep-Up.html",
+     "source": "OilPrice.com",
+     "published": 1798051990,
+     "text": "The total number of active drilling rigs for oil and gas in the United States rose in the latest reporting period, according to new data that Baker Hughes published Friday. The total rig count in the US is now 614, up 69 from this same time last year. The number of active oil rigs rose to 477 during the latest reporting period, according to the data. This is 68 above this same time last year. The number of gas rigs rose by 1 to 127, which is exactly what it was this time last year. Miscellaneous rigs stayed the same at 10. Primary Vision’s…"
+    },
+    {
+     "id": "5522b0aeafb6",
+     "title": "Oil falls over 3% on Dec 23 as fears of strikes on Iran ease",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0OXZNdi1xcnM3UURtaDV6YWlzX254Yml6aTU0czdtWkN1Zkx5M3NGYUE1aUtFV3hpQzdDRlJ0em5jM3gtUzdBS1dpVjJES3ZjX2IxNW1jbW92Tnl3ZE1V?oc=5",
+     "source": "Nation Thailand",
+     "published": 1798070520,
+     "text": "Oil falls over 3% on Dec 23 as fears of strikes on Iran ease Nation Thailand"
+    },
+    {
+     "id": "8f566c1c994d",
+     "title": "Germany's Chemical Industry Braces for a Tougher 2027",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/Germanys-Chemical-Industry-Braces-for-a-Tougher-2027.html",
+     "source": "OilPrice.com",
+     "published": 1798047000,
+     "text": "Following a brief reprieve earlier this year, Germany’s chemicals industry expects a more difficult 2027 amid high energy and raw material costs, which are expected to expose the structural weakness of Europe’s chemicals sector. The business climate in Germany’s chemical industry improved slightly in December, but the improvement was driven only by the current business conditions, the German economic think tank ifo Institute said in its monthly business survey on Wednesday. Expectations for future business conditions,…"
+    },
+    {
+     "id": "f7821f53acb2",
+     "title": "WTI Crude Oil futures fall 3.8%, snapping 5-day rally.",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUlFuQVlROVc0TVQwczBtRHZoREt2UTIyRjR0ZjRSd1A3MXZoWW8xSHptMWcwTGI4YUwtSGdXUFlNRy1EaXpONTN6d1F0amVrTWFPWnpLRU5wYkk2NUhTZXhUbFFuZXVTOW1iQTllUm1yZ3g4NzF4eGZpN2NfVENEdDFvWkdZX0t0WERGRFBwbFZYRldTam14elhlZTF2RG5UUjJtVHlfTmtySUk1ODRVY0VNd3JTeVRfYnVON0xkREJqSHJvZXFR?oc=5",
+     "source": "CME Group",
+     "published": 1798068066,
+     "text": "WTI Crude Oil futures fall 3.8%, snapping 5-day rally. CME Group"
+    }
+   ]
+  },
+  {
+   "key": "gold",
+   "label": "ทองคำ",
+   "items": [
+    {
+     "id": "00f6989265ad",
+     "title": "Gold Rate Today In Maharashtra, December 24: Check 18K, 22K And 24K Gold Prices In Mumbai, Pune, Nagpur And Other Cities",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcm5BMXNOc0lLbDhvS1FhZkU4bWR4VXh3el9wcEtFbzVGRnEwLUM0YUsydklUQUlVYUJVMWxtRzZRZlp2Vzd0eEx6U3Q5UUlmSWRzcVhaLTM0NDBiVGJ3SE9oUVZYU05QdC1vRWpBX3k4amQyazZnNXZhSE1yNzExUHJBZlpnR2cxOWJfOWcyTF9HaHhfZUg3WFZCOEItN1Z2eEhnSXVUU1RCVWxkbGg5U3BYS2J1ellwbU5XZHR0WVNGTEZNZW5ldmx4QzIwaF9GVEZfaThpUnVsUFg3VUtUd2FITG5LWmY0c0RubnJGUTjSAfgBQVVfeXFMTy1hbDRQSFVNaUxtcEE2M1RERFNNTllUckt4NzkxUkhSRXlFVXAzbEhjQ2w4WXk2T05idE9fWHplMGhwT0VkbjNLREpMRXRMMjdrR2poSTdGdkVnU2FkRktWMGxaUGNxZGhJWTFwT2NiSS1XcHcyUEN0c19aYWZheENWOTJHY0tzTWQ2cHhiWHNVOGxpTDRWcDRiWjRCQnR1ZjZRbTVVbFdyMndzbXpqU1FXNFg2OWxIV0ZGS2VybjFwQXhRb3hiN0h1b1A2U3hrMkRRWUMtbjNYWUJnYW9mQ3FlMmhaTmM5bk4xMWNfckt4Ykx0V1prNUU?oc=5",
+     "source": "NDTV Profit",
+     "published": 1798074362,
+     "text": "Gold Rate Today In Maharashtra, December 24: Check 18K, 22K And 24K Gold Prices In Mumbai, Pune, Nagpur And Other Cities NDTV Profit"
+    },
+    {
+     "id": "622a23b3284a",
+     "title": "U.S. Mint Bullion Sales: How to Read Silver Eagle Data",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYlduTktDeXRRRUtXUkpEQW9lRS04UkNVT3hCQmZwZ1NtTHlSTVVZVzdIMHFoZHZfYjUxNHF0bE1tUklSWmpsSkVJb0xoSm41QnBBdDhxOEJTR0kzcElIbnJ5Umg1LU1KOXBhNnN6ZTZWeGppU0dKakZOY2V5MURlaHlSYTZlZw?oc=5",
+     "source": "GoldSilver",
+     "published": 1798057929,
+     "text": "U.S. Mint Bullion Sales: How to Read Silver Eagle Data GoldSilver"
+    },
+    {
+     "id": "f19b46847491",
+     "title": "Gold Rate Today, December 24: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru, Kochi And Other Indian Cities",
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMGtnZWxqWmpqYkFoel85QWt2aHVJSEVhY0RKUEdZRTV4cTcwRVYwMFdLcVJuaDc4WGRrZWF3V0RHdWV4VVVxNTkxVldKbVcwcU9UbHZzQmRjemU2ZFk2aGo2QWlQX0Y1REpPdUlSaUxobTkwWWVJYVh0SWhhOE14eXlqSUY4NkVuNHE3LU9jLTByb0NQRWlLWGNrdFBMUkhvQy1GMEYzQkpKOHFpWTFFSVFCcW5HNUNVdEdPd2ZoekFONWo2ZHdidkxQQnBiZzNvd3Q1UVZlSk5WYjhEZ3AzaV9IRUYzUE83bk1zOWw3REJ3YUFGcWN6akxMMW1sQdIBhgJBVV95cUxOWmpqc0Z6N1RVMnU1QjIxUmhObWJQNzRvWFdmVk45NGlUanJoZEFVLWFaRThfNVhmc3lWbkdtTzE5Z21QclN6eEU4VnFLRGNqUkFLejRtRmg3UTFJTGlMX3lmZ2hmcUpoRExjMmpMNFA0WFNVaV9EUGpWSEhtdGFMazNSTEE0a2lReHM4TDZXQzE4WVVGSUMxY0IwOTUwR0lWVFZRUnZIV0F3ZlZRVEJiWTBGaUotWC0wZ2JuajRWRUFua0JlY0c3RTlYMFV1dDBwUnU0ekc2UTM2SlNYcHctekNiWThqTGJZdWRIWFh6eTJWVnAxTjBLWTJjeEM1aG05YW9PSVJ3?oc=5",
+     "source": "NDTV Profit",
+     "published": 1798073712,
+     "text": "Gold Rate Today, December 24: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru, Kochi And Other Indian Cities NDTV Profit"
+    },
+    {
+     "id": "611de4d54eca",
+     "title": "Gold, Silver Play A Much Larger Role Than Portfolio Diversification - Here's What Investors May Want To Know And How To Gain Access Through Sprott",
+     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQSTRWeFBVbjJTcElpd1FvSHJQRHRzb2V4dk5aUGN4ZnBwWjkzQVBjcWRsSnh1WGZ1Y2NjWkpzanRCMDJxMWhVVWZfcDVyS2NWazdTcG1wdVkyMk5Mb2VpOFRUVThtN0lRSWpOTFUybV8tR0llV0xsYlg3QmU3TUtqN1psdExhVHN4ZjVZZUx1bGxrdV95Qng0NVpzbnh2Smk2LUpBNkdsMGw4R0wyYkVvY3d0N0UwcjZDS3JyeWpGcHpuWFZhaUJnX3hLZWV6cWh5NW51YVdLWC1fc3VwUURZN2VRVUdBb0RRQU5OVGVJeDA4UVhtUlVsNE8tendtQWQ4SG04enBmak9iWUFSSzVMRGY0UWJkRmhQQkNZNm00a01xNmM?oc=5",
+     "source": "TradingView",
+     "published": 1798053421,
+     "text": "Gold, Silver Play A Much Larger Role Than Portfolio Diversification - Here's What Investors May Want To Know And How To Gain Access Through Sprott TradingView"
+    },
+    {
+     "id": "de1120b9c1a7",
+     "title": "Gold prices today, December 24, 2026: SJC gold bars, BTMC 9999 plain rings, and world gold prices.",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdW9HYWY0d2N1N2hKTUZkOVF1endsUXlZOW5OU2Y1cjNaNEpLbWVFekdzVmV4V2IzVlB1Zm1TR05UeXZacU04Z041Sk0yWmNub19UYkRWakctdld2QUl5d1RWcGctRXZCVGZqVk1zSG4tckR3RksxRjFicW1UVnRYcWtfV1pMeFA4LUFieGJnVWx6V2dPM2ZQMlRoQ2VrR0xsZ29IWmpBYkQ?oc=5",
+     "source": "Vietnam.vn",
+     "published": 1798067324,
+     "text": "Gold prices today, December 24, 2026: SJC gold bars, BTMC 9999 plain rings, and world gold prices. Vietnam.vn"
+    },
+    {
+     "id": "ef46dc4d8d16",
+     "title": "Gold 2027 outlook: can XAU/USD regain its shine?",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb2RrVnMyRHZXcU9Ud3Vhd2hucmZIa1U3SUJQYnB1Z3o2ZFhLWEp4UVctdXdZUFg1VHg2bXljbGI1WFpfYUJ3RERhZ2htMlBGS2lFcTRjNDF4LWxDblFudHJYVUdoM2Q2eV9ISW5iaVBJdElVWTVJTkNaX1BrQ2t0YXQwckhQcVB0WVBRUFFpNTQxcnhHZ3FaTlpR?oc=5",
+     "source": "www.stonex.com",
+     "published": 1798050445,
+     "text": "Gold 2027 outlook: can XAU/USD regain its shine? www.stonex.com"
+    },
+    {
+     "id": "19a1594148ab",
+     "title": "Australian Shares Set To Rise As Gold Prices Edge Higher",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQTJyZmRMdUZ1dmdqN3VCTG9fUVp3WEZDVjNKRTdtMWhndW9xVjJ4eXE2SnY3VnMyYVNCM0VvRE9hZHZhc2tiZ2JENUhRMTBwWnNTXzJVTlFyVjVGeUVZTkJuTkpvbC1JM1VGRFFDUWQ3R2NJQTBTVThOcjRTWEUzemFrSU8xY0JYNkl2a0J3?oc=5",
+     "source": "Finimize",
+     "published": 1798066944,
+     "text": "Australian Shares Set To Rise As Gold Prices Edge Higher Finimize"
+    },
+    {
+     "id": "8c01c8a240ff",
+     "title": "Where should you store gold and silver? Laura from Money Metals explains how precious metals depository storage can offer peace of mind when you’re away from home or facing an emergency. #GoldStorage #SilverStorage #PreciousMetals #MoneyMetals",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbVpEVWs1QTFMTjhhSkNzR2dVWXhmZHppcWprd0VZLTd0YzBDQnBVRV9PVWI1YTlHeTlQcEVmTEhpM2xUNHVYTHNQcGlwTVlWcEVJZHpTSmg5NmNLN0VUbVJXYUVTWklaQVNBT3VOTXVTNllLR3c0MUFjUHBpbkVmbmF6MkhCWnVFSGJjZ193WUtIYTBDNk1DbDhiQWtRVkRzdUhPdjh0R1MzWlhLbEpXT0hqcjZqNzhhdlE?oc=5",
+     "source": "LinkedIn",
+     "published": 1798048534,
+     "text": "Where should you store gold and silver? Laura from Money Metals explains how precious metals depository storage can offer peace of mind when you’re away from home or facing an emergency. #GoldStorage #SilverStorage #PreciousMetals #MoneyMetals LinkedIn"
+    },
+    {
+     "id": "24fbeeecdcd5",
+     "title": "Gold price update morning of December 24th: Continuous fluctuations",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTGxHNUdwbl9UN0pVUXlKRzVJMWhJbWNFOVdsQUU4RGg0YmwtMU9tY1M2dHV6b2dQR01ENHY0ZExka3FrazcybWlIWHhTQTdxQ01Gak5MQ3BFYmoySlVnNG1CTU1zTWdFUFI5dXlyalJxcElTWDhHLXNtUS1VdndCSU1maFlMOU9QOFRKenBoeTlTZ0V5VzN3SkVPeWNCUQ?oc=5",
+     "source": "Laodong.vn",
+     "published": 1798066800,
+     "text": "Gold price update morning of December 24th: Continuous fluctuations Laodong.vn"
+    },
+    {
+     "id": "f42a1432c4f0",
+     "title": "Giving Gold This Christmas? The Three Prices of Gold Every Buyer Should Understand",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdzctODBGUWtyQ3ZxUEJSaXdDS1VPcVhIUzdKeHowd1VIUEZzZmR6bjlPaVRRRWNCT2tFM3ZRQk9WeEk3QWtJbnNuSWlrcmZLZEpyaE5taXFGalV0VHE5cUkwVUUxRzdJdVJIUDI4RXFyMjVKSHk0bXdIY2JScXpDMTljTnNuUTZtZXROeVMwd2FoNEtWSm91UDRMajJ2N1NpQlAxWG1PbUN1c3Q0MFpHTHpUVG0?oc=5",
+     "source": "CEOWORLD magazine",
+     "published": 1798046478,
+     "text": "Giving Gold This Christmas? The Three Prices of Gold Every Buyer Should Understand CEOWORLD magazine"
+    },
+    {
+     "id": "187c56f0fb43",
+     "title": "Gold prices today (December 24): World gold prices hit a new low.",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aemFJSEFiLWozbk9WQWlLSE1uNTNvajBzNGxFcHQ2NkhPLVFJSHlRdk80SFctSFRMa3M1Z0NzcGZPOVhfWHRVODRDZmJtNjAycTNEaVZVQnplYVZQRjQ3ZWFXVkhVV2dacUxTSDlXbTJUWjgtUVZGVVJvVUI?oc=5",
+     "source": "Vietnam.vn",
+     "published": 1798066445,
+     "text": "Gold prices today (December 24): World gold prices hit a new low. Vietnam.vn"
+    },
+    {
+     "id": "0dc51cfe4d05",
+     "title": "Gold prices increase by Rs1,100 per tola on December 23, 2026",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc2dPUnIyZDdKaDl0OHIyd2F5b0wxejNXMTFqdFpqTGI5a1BKblVrcDBUTXFUVmdfaldLS2JZako4RDVocEtrQ3NiYXZReFlSdFpfNkJDZ1NqaElxXzBETlNSejlPWjNsSjJYUjVQaHVtbHlPbDlKcVUzcmVHN3FaWndDZE5ORURWRUE?oc=5",
+     "source": "Pkrevenue.com",
+     "published": 1798041832,
+     "text": "Gold prices increase by Rs1,100 per tola on December 23, 2026 Pkrevenue.com"
+    }
+   ]
+  },
+  {
+   "key": "tech",
+   "label": "เทคโนโลยี",
+   "items": [
+    {
+     "id": "afb5de3acfc7",
+     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+     "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+     "source": "TechCrunch",
+     "published": 1798064378,
+     "text": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+    },
+    {
+     "id": "77f2236660bf",
+     "title": "The problem with crop-based jet fuel",
+     "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+     "source": "MIT Technology Review",
+     "published": 1798045200,
+     "text": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…"
+    },
+    {
+     "id": "639b48943174",
+     "title": "In Memoriam: Clint Eastwood",
+     "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+     "source": "Ars Technica",
+     "published": 1798067459,
+     "text": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies."
+    },
+    {
+     "id": "c777b28070ed",
+     "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+     "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+     "source": "The Verge",
+     "published": 1798062044,
+     "text": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial […]"
+    },
+    {
+     "id": "73954d672491",
+     "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+     "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+     "source": "CNBC Tech",
+     "published": 1798045838,
+     "text": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China."
+    },
+    {
+     "id": "a2b4d40c2b16",
+     "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+     "link": "https://news.ycombinator.com/item?id=51027707",
+     "source": "Hacker News",
+     "published": 1798053981,
+     "text": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat: https://cryptopals.com/sets/1/challenges/6 To test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed right up: >I also found symbols suggesting cryptographic logic, so I stopped before analysing the flag checks. "
+    },
+    {
+     "id": "d5c640d08879",
+     "title": "The US and China extend their 2025 trade truce, which caps tariffs and maintains supplies of rare earths and other minerals to the US, by six months to July 10 (Reuters)",
+     "link": "https://www.techmeme.com/261223/p38",
+     "source": "Techmeme",
+     "published": 1798075201,
+     "text": "Reuters : The US and China extend their 2025 trade truce, which caps tariffs and maintains supplies of rare earths and other minerals to the US, by six months to July 10 — The United States and China agreed to a six-month extension of their trade truce, the Trump administration said on Wednesday …"
+    },
+    {
+     "id": "213f4ab6d70f",
+     "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+     "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+     "source": "BleepingComputer",
+     "published": 1798059389,
+     "text": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]"
+    },
+    {
+     "id": "711ba79ef6bf",
+     "title": "200 CCTV cameras to keep eagle eyes on Kankaria Carnival",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa3RiQVJJaVU4bXh2WFE5REN2MGVMSnhQQ1F4LUJZQ0FOZjBtbFAyaG82ZjFiTTdrNkdUOWVZSjE5cFlTVXJBNEZpempUR1NfamNaZ3M0aWQ5enlsNWZIQUFXWFhVYjViOHQ3bUllX3FQc3JQYmVtTGIyTFMzamlKZlZZZWo2UlRLWlgySG5QdTFNM0hZclMxeGw1UlgxVUZfcUpSdw?oc=5",
+     "source": "Ahmedabad Mirror",
+     "published": 1798072454,
+     "text": "200 CCTV cameras to keep eagle eyes on Kankaria Carnival Ahmedabad Mirror"
+    },
+    {
+     "id": "7d2d7bf04609",
+     "title": "Tesla delivers its first Cybercab to a private customer",
+     "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+     "source": "TechCrunch",
+     "published": 1798054021,
+     "text": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards."
+    },
+    {
+     "id": "c400439ee7c4",
+     "title": "See the data behind our investigation of deaths at the border",
+     "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+     "source": "MIT Technology Review",
+     "published": 1798045200,
+     "text": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…"
+    },
+    {
+     "id": "70d1a57d32e9",
+     "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+     "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+     "source": "Ars Technica",
+     "published": 1798059650,
+     "text": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications."
+    },
+    {
+     "id": "01bbcf162a1a",
+     "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+     "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+     "source": "The Verge",
+     "published": 1798060162,
+     "text": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomously […]"
+    },
+    {
+     "id": "a19878df73cf",
+     "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+     "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+     "source": "CNBC Tech",
+     "published": 1798044033,
+     "text": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress."
+    },
+    {
+     "id": "2dddb68f8580",
+     "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+     "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+     "source": "Hacker News",
+     "published": 1798048010,
+     "text": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 338 # Comments: 163"
+    },
+    {
+     "id": "b4099b2a978e",
+     "title": "Roblox agrees to pay $75M and implement child safety reforms to settle the Texas AG's November 2025 lawsuit alleging it misrepresented its safety measures (Alejandro Serrano/The Texas Tribune)",
+     "link": "https://www.techmeme.com/261223/p37",
+     "source": "Techmeme",
+     "published": 1798073101,
+     "text": "Alejandro Serrano / The Texas Tribune : Roblox agrees to pay $75M and implement child safety reforms to settle the Texas AG's November 2025 lawsuit alleging it misrepresented its safety measures — The end to the lawsuits targeting privacy concerns against the popular online community and the Big Three automaker comes …"
+    },
+    {
+     "id": "32a326985973",
+     "title": "Australian agencies pause online services over holidays to thwart hackers",
+     "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+     "source": "BleepingComputer",
+     "published": 1798057162,
+     "text": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]"
+    },
+    {
+     "id": "511c2d754c3f",
+     "title": "'High farce': Councillors clash during extraordinary meeting to hear CCTV motions",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMGx5d2cxSnAwMzNPb1FJdG5aMkszQW1Ubks4YVBINzd2OFJsa2JUVW1CcURaTmgtelQxNHVNODdadm5xblBWRHQ2RTdYTGJDYUlxZU9WTzFxLTdkWmI3dHNvRUtpeU9DSzdWdFpndGQwcVpXYWZ3eEVRMkJfYllqc2ZRNGd3ek1jdl96WWdLRzJHZnlCWUh5TDQyc3Q1WTZ0cGtyMnJwR0lSNW1zU285VXMtc2xJUQ?oc=5",
+     "source": "About Regional",
+     "published": 1798067662,
+     "text": "'High farce': Councillors clash during extraordinary meeting to hear CCTV motions About Regional"
+    },
+    {
+     "id": "cd2da7871ea3",
+     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+     "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+     "source": "TechCrunch",
+     "published": 1798051870,
+     "text": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
+    },
+    {
+     "id": "394918179be1",
+     "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+     "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+     "source": "MIT Technology Review",
+     "published": 1798045200,
+     "text": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…"
+    },
+    {
+     "id": "c1acc2c1cde9",
+     "title": "One of the most intricate planetary missions ever stung by its own complexity",
+     "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+     "source": "Ars Technica",
+     "published": 1798052410,
+     "text": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return."
+    },
+    {
+     "id": "1f55af2eef5a",
+     "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+     "link": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+     "source": "The Verge",
+     "published": 1798051655,
+     "text": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the excellent ebook reader is available from Amazon, Best Buy, and Kobo for $229.99 ($30 off), […]"
+    },
+    {
+     "id": "b5a012eae047",
+     "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
+     "link": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+     "source": "CNBC Tech",
+     "published": 1798024004,
+     "text": "U.S. President Donald Trump has reportedly warned new legislation restricting the export of advanced AI chips to China could cause a \"large-scale trade war.\""
+    },
+    {
+     "id": "0157219599a9",
+     "title": "Shellvetica",
+     "link": "https://eieio.games/shellvetica/",
+     "source": "Hacker News",
+     "published": 1798046028,
+     "text": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 927 # Comments: 129"
+    },
+    {
+     "id": "74695366b164",
+     "title": "A letter shows the SEC pressed Anthropic to use \"super intelligence\", Trump's preferred term for AI, before the company added the term to its IPO prospectus (Shira Ovide/Washington Post)",
+     "link": "https://www.techmeme.com/261223/p36",
+     "source": "Techmeme",
+     "published": 1798071900,
+     "text": "Shira Ovide / Washington Post : A letter shows the SEC pressed Anthropic to use “super intelligence”, Trump's preferred term for AI, before the company added the term to its IPO prospectus — Artificial intelligence company Anthropic, maker of the Claude chatbot, suddenly changed how it described the technology …"
+    }
+   ]
+  },
+  {
+   "key": "health",
+   "label": "การแพทย์และสุขภาพ",
+   "items": [
+    {
+     "id": "4cd4f5fc8977",
+     "title": "Scientists show a surgery could help prosthetics feel like a natural extension of the body",
+     "link": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
+     "source": "STAT News",
+     "published": 1798052400,
+     "text": "A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users."
+    },
+    {
+     "id": "c5e79ca8c639",
+     "title": "Looking for a family doctor? Here are some tips from the trenches",
+     "link": "https://medicalxpress.com/news/2026-12-family-doctor-trenches.html",
+     "source": "Medical Xpress",
+     "published": 1798069201,
+     "text": "He doesn't like to do it, but Dr. Tracy Hendershot will sometimes turn down taking on a new patient because he knows they won't come to see him."
+    },
+    {
+     "id": "07d8c4d49fc5",
+     "title": "Bharat Biotech reshuffles top team, brings in ex-GSK hand",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR2dlOXJjLUdKVy1TVjhObzNOdGNET3dYbE1pekp4NXR1VFlFNkJWd25wdm4wcWlCYVhYX252T0ctdEpuV3A1NkxhQlhyYThEaDlGRHdQVnU3SlpHa0trRGJZQjg1WmtpbWo5a2lQYjlVNWZrTVZWWFAzMVFnVlE0SjRsNmszdUhrd05obW5WSTRNa0U2SGVUZGs1WXRValRzS2lFVNIBqgFBVV95cUxQT0tBNGRKbkRZZ3R4c2x0cURkcGtaSEh3NFNQVWZsd08zSjJydXdXUEZfQkl3ZlVONTU1S3QxQy1YWDJTV3VSRXhsM29WOVg5VDgtNS1zWjFZYm05VEFlbTVEeGVFVDhSVFd4Sy03bzZ4RUp2dW5EeGFTZS1KUGplQUNrMk5EaDVwZHRsSlZlVnJFTDJCcjduWjJqSVdtamdpdWdoUEpOd1pkdw?oc=5",
+     "source": "The Hans India",
+     "published": 1798072473,
+     "text": "Bharat Biotech reshuffles top team, brings in ex-GSK hand The Hans India"
+    },
+    {
+     "id": "6b505cb5dbe0",
+     "title": "New vaccine tested in mice may prevent stomach cancer",
+     "link": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/",
+     "source": "STAT News",
+     "published": 1798052400,
+     "text": "H. pylori infection is the leading risk factor for gastric cancer. Scientists tested a vaccine in mice that prevented the bacteria from causing cancer."
+    },
+    {
+     "id": "75c981af9255",
+     "title": "Pediatric gastroparesis negatively impacts quality of life",
+     "link": "https://medicalxpress.com/news/2026-12-pediatric-gastroparesis-negatively-impacts-quality.html",
+     "source": "Medical Xpress",
+     "published": 1798065601,
+     "text": "Pediatric patients with gastroparesis and their parents report markedly reduced health-related quality of life (HRQOL), according to a study published in the American Journal of Gastroenterology."
+    },
+    {
+     "id": "712c14a8f2b4",
+     "title": "Lorundrostat’s Clinical Evidence and FDA Approval, With Luke Laffin, MD",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY2tQNXhuOXFLYkFyZ2p4Y19WQ0hXNnYwMkMtMWZWTEdOTk1fazgtSXI2RWppMGdBZGJMN2wtUDdOS21reFFQWDNDRHBfdXQ0SVlEUTBnREwyX280Yk95Y3ZNdHNlLVhnMjBkX0dYbE1MM2pVZE9qYTlGSXlNZEwyVXFHVjVPM1daejNmRWVZSzZsaVFVX2V6eGFZVWZuQVk?oc=5",
+     "source": "HCP Live",
+     "published": 1798070537,
+     "text": "Lorundrostat’s Clinical Evidence and FDA Approval, With Luke Laffin, MD HCP Live"
+    },
+    {
+     "id": "3eac1a77823c",
+     "title": "STAT+: Italian regulator finds Novartis, Genentech, Samsung, and Biogen violated antitrust rules",
+     "link": "https://www.statnews.com/pharmalot/2026/12/23/italian-regulator-finds-novartis-genentech-samsung-biogen-violated-antitrust-rules/",
+     "source": "STAT News",
+     "published": 1798039701,
+     "text": "Italian regulators found that four drugmakers reached illegal agreements to divide the U.S. and European markets for eye medications."
+    },
+    {
+     "id": "60e8cd2647c8",
+     "title": "Experimental vaccine shows promise in protecting against stomach cancer",
+     "link": "https://medicalxpress.com/news/2026-12-experimental-vaccine-stomach-cancer.html",
+     "source": "Medical Xpress",
+     "published": 1798064404,
+     "text": "Researchers at Umeå University in Sweden have discovered how the immune system can naturally protect the stomach against harmful bacteria. Building on this discovery, they have developed a vaccine that successfully prevents stomach cancer in mice."
+    },
+    {
+     "id": "a62a5680b1ff",
+     "title": "KoreaBio links biotech firms, universities for joint research",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56LVdfX3hNS1NjNjdZdTU3Ui1Fa0JIWjQ4aUhOV2YtOGh3eTh0d2NoMm02X2VxNFhRbGdxNWVvdy1IVFJCMXFOTXI5S1dRS2t4bHpnXzViYUhkODQ?oc=5",
+     "source": "Aju Press",
+     "published": 1798069627,
+     "text": "KoreaBio links biotech firms, universities for joint research Aju Press"
+    },
+    {
+     "id": "81abe11a96c5",
+     "title": "STAT+: AstraZeneca licenses RNA therapy for respiratory diseases",
+     "link": "https://www.statnews.com/2026/12/23/biotech-news-astrazeneca-licenses-rna-therapy-for-respiratory-diseases/",
+     "source": "STAT News",
+     "published": 1798037017,
+     "text": "AstraZeneca will pay up to $440M to license a preclinical RNA therapy from an Israeli biotech called SpliSense."
+    },
+    {
+     "id": "600810867928",
+     "title": "Atomic-scale images map a brain receptor that could guide the search for addiction treatments",
+     "link": "https://medicalxpress.com/news/2026-12-atomic-scale-images-brain-receptor.html",
+     "source": "Medical Xpress",
+     "published": 1798063206,
+     "text": "A team of University of Montana researchers in the College of Science recently provided the first atomic-scale images of a poorly understood brain receptor, which has been proposed as a promising target for medicines to treat disorders related to anxiety, fear and addiction."
+    },
+    {
+     "id": "749d5f71bf33",
+     "title": "India Biotech: From Building at Scale to Owning the Science",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQzNtWk0tN1J1anVBN0p2OFdOUEY0U2RhNGFKM1BQeTByWG9fbmd5OXZfQWRlNGtUOHJzbjIxYmd5U3NvSWlkRTVadnlBX0phR0l5a3VYdHhGY1RRU296MlpuUDlfaVFJd19IV0xJV3VuSHNaQjk3STBVZUc0Smxkc1FCbEJ2Nm1ySG96R3FjNHpYdXZ2el9lMkM4Y0IxM1FDZmZCcjY0WVFKbVZITHV4OQ?oc=5",
+     "source": "BioSpectrum India",
+     "published": 1798068606,
+     "text": "India Biotech: From Building at Scale to Owning the Science BioSpectrum India"
+    },
+    {
+     "id": "24eaa4c34402",
+     "title": "How health insurance decides who deserves care and coverage",
+     "link": "https://www.statnews.com/2026/12/23/health-enws-how-health-insurance-systematically-fails-us/",
+     "source": "STAT News",
+     "published": 1798036735,
+     "text": "Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Then, when he turned to UnitedHealth for rehab care, everything changed."
+    },
+    {
+     "id": "86928b7dc8fb",
+     "title": "Childhood appendectomy linked to higher risk for subsequent inflammatory bowel disease",
+     "link": "https://medicalxpress.com/news/2026-12-childhood-appendectomy-linked-higher-subsequent.html",
+     "source": "Medical Xpress",
+     "published": 1798063204,
+     "text": "Childhood appendectomy is associated with a higher subsequent hazard of inflammatory bowel disease (IBD), according to a study published in JAMA Pediatrics."
+    },
+    {
+     "id": "dd4fedb6a8bb",
+     "title": "Genexis taps salmon-waste biotech Shinsung Lab for first fisheries fund deal",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX3ZfSm9CTEQ0dTlDLVMxTUJiWndEVjAtQW5PM0lnU2k0Q3lsTlBXTVZpNDdfLV9hZmlpVEJFZ0tOVjEyVDVSZDJFVmNkLUxyLVVGYktkTTlpVDhlRGZ2MFV1Y2FhY1pPdU5HV3VNZU52MzgtMjY3QVdfMnJ2cU5pOFM5d0NIY25JX196ZVdfZkxGZGo0VFFNeGZSbmdDTmZOcU8xdks4bmlWdkVlc1JZ?oc=5",
+     "source": "Dealroom",
+     "published": 1798068594,
+     "text": "Genexis taps salmon-waste biotech Shinsung Lab for first fisheries fund deal Dealroom"
+    },
+    {
+     "id": "6ef580f5e7c4",
+     "title": "STAT+: Pharmalittle: We’re reading about Roche re-investing in Germany, Pfizer and AbbVie deals in China, and more",
+     "link": "https://www.statnews.com/pharmalot/2026/12/23/roche-reinvesting-in-germany-pfizer-abbvie-china-deals/",
+     "source": "STAT News",
+     "published": 1798036070,
+     "text": "Roche will invest in Germany again after putting investment decisions in the country ‌on hold over government policies aimed at cutting health care costs"
+    },
+    {
+     "id": "154bbee920a0",
+     "title": "Novel sonographic enthesitis score can support diagnosis of psoriatic arthritis",
+     "link": "https://medicalxpress.com/news/2026-12-sonographic-enthesitis-score-diagnosis-psoriatic.html",
+     "source": "Medical Xpress",
+     "published": 1798062005,
+     "text": "The Diagnostic Ultrasound Enthesitis Tool (DUET) score can support the diagnosis of patients with early psoriatic arthritis (PsA), according to a study published online Oct. 28 in Arthritis & Rheumatology."
+    },
+    {
+     "id": "43f5838b9059",
+     "title": "Psychedelics Are Nearing FDA Approval, but Strict Limits Could Remain",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNnV0NWh4QUtKT0hFS2dxOTNWaXlPTTZWN3RhZW9sNDNzWDZJcG1MdWEwOTdINHBFMk85djUzWXpUTGxJMEthODNWUWF1eU9pb3lhSEw1ODM3ZWJEZ0lfZEVoVzdYa1Y5T180VU9jamtqeGZWN0VKaUpBcEZtdmVZcVo3eUhOV0J2eFJUTmxMbExNOWNoLW1YUzI3LUdlTUFxNHJhRUZOQS0xcndONWZscQ?oc=5",
+     "source": "Blank Rome LLP",
+     "published": 1798067810,
+     "text": "Psychedelics Are Nearing FDA Approval, but Strict Limits Could Remain Blank Rome LLP"
+    },
+    {
+     "id": "0620d4ceeed0",
+     "title": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S.",
+     "link": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/",
+     "source": "STAT News",
+     "published": 1798018200,
+     "text": "“Not only is this risky for Japan, but also its system has global reverberations,” writes STAT Lab Dish columnist Paul Knoepfler."
+    },
+    {
+     "id": "c282aa653230",
+     "title": "One protein's buildup is associated with three neurodegenerative diseases",
+     "link": "https://medicalxpress.com/news/2026-12-protein-buildup-neurodegenerative-diseases.html",
+     "source": "Medical Xpress",
+     "published": 1798062001,
+     "text": "One of the hallmarks of Alzheimer's disease is the buildup of protein deposits in the brain—tau tangles and amyloid plaques. But another protein also accumulates in the brains of many people with Alzheimer's: TDP-43, which is mainly associated with two other neurodegenerative diseases, amyotrophic lateral sclerosis (ALS) and frontotemporal dementia. In a new study published in Nature, Weizmann Institute of Science researchers and their colleagues reveal how this protein disrupts the workings of nerve cells in all three diseases and how it may contribute to the buildup of amyloid plaques in Alzheimer's."
+    }
+   ]
+  }
+ ],
+ "title": "ข่าวประจำวัน"
+}
