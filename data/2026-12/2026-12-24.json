@@ -6,7 +6,7 @@
   "gemini/gemini-flash-latest",
   "gemini/gemini-flash-lite-latest"
  ],
- "summary_failed": 60,
+ "summary_failed": 0,
  "prices": [
   {
    "symbol": "^GSPC",
@@ -971,7 +971,7 @@
      "source": "CNBC Markets",
      "published": 1798094477,
      "text": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
-     "summary_th": "บูوم AI ในเกาหลีใต้เปลี่ยน แปลงค่าจ้างของคนงานชิป ดึงดูดนักศึกษาเข้าสู่หลักสูตรเซมิคอนดักเตอร์ และนำ AI สู่บริการสาธารณะและวัฒนธรรมป๊อป",
+     "summary_th": "การบูม AI ในเกาหลีใต้เปลี่ยนค่าจ้างของคนงานชิป ดึงดูดนักศึกษาเข้าหลักสูตรเซมิคอนดักเตอร์ และนำ AI เข้าสู่บริการสาธารณะและวัฒนธรรมป็อป",
      "importance": 1,
      "numbers": [],
      "tags": [
@@ -982,7 +982,10 @@
      "entities": [
       "South Korea"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "ข้อความเพี้ยนปนภาษาอื่น แก้ให้อ่านได้",
+     "checked_by": "claude/review"
     },
     {
      "id": "e837826bda1f",
@@ -1001,7 +1004,8 @@
      "entities": [
       "Frankenmuth"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "401b6dbf8af1",
@@ -1010,7 +1014,7 @@
      "source": "MarketWatch",
      "published": 1798126500,
      "text": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-     "summary_th": "คอลัมน์ Moneyist ที่ได้รับความนิยมสูงสุดในปี 2026 มาจากชายวัย 70 ปีที่ทำงานที่ Walmart รวมถึงจดหมายเกี่ยวกับอนาคตของประกันสังคมและข้อพิพาทเรื่องทริปอิตาลีราคา 8,000 ดอลลาร์",
+     "summary_th": "คอลัมน์ Moneyist ที่ได้รับความนิยมสูงสุดในปี 2026 มาจากชายวัย 70 กว่าปีที่ทำงานที่ Walmart รวมถึงจดหมายเกี่ยวกับอนาคตของประกันสังคมและข้อพิพาทเรื่องทริปอิตาลีราคา 8,000 ดอลลาร์",
      "importance": 1,
      "numbers": [
       "8,000"
@@ -1022,7 +1026,10 @@
      "entities": [
       "Walmart"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "in his 70s หมายถึงอายุ 70 กว่าปี ไม่ใช่ 70 ปีพอดี",
+     "checked_by": "claude/review"
     },
     {
      "id": "8cd4d4b17c75",
@@ -1040,7 +1047,8 @@
       "store hours"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "fa1f5772f5d0",
@@ -1060,7 +1068,8 @@
       "predictions"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "3a5daaf2d24e",
@@ -1080,7 +1089,8 @@
       "rmd"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "101c8ac2fd96",
@@ -1100,7 +1110,8 @@
       "stocks"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "2309d8279176",
@@ -1118,7 +1129,8 @@
       "disability coverage"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "5df71dd83c10",
@@ -1136,7 +1148,8 @@
       "coding"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "2885c7b5e8ff",
@@ -1145,7 +1158,7 @@
      "source": "Nasdaq",
      "published": 1798124460,
      "text": "Why I'm Bullish on Industrials in 2027 Nasdaq",
-     "summary_th": "บทวิเคราะห์มุมมองเชิงบวกต่อหุ้นกลุ่มอุตสาหกรรมในปี 2027 บน Nasdaq",
+     "summary_th": "บทความความเห็นของผู้เขียนที่บอกว่าตนมองหุ้นกลุ่มอุตสาหกรรมในเชิงบวกสำหรับปี 2027",
      "importance": 1,
      "numbers": [],
      "tags": [
@@ -1156,7 +1169,10 @@
      "entities": [
       "Nasdaq"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "ประโยคเป็นความเห็นส่วนตัวของผู้เขียน ปรับให้บอกเป็นการอ้างความเห็นเท่านั้น",
+     "checked_by": "claude/review"
     },
     {
      "id": "4713f1e209af",
@@ -1177,7 +1193,8 @@
      "entities": [
       "Rosebank"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "e28771fed36a",
@@ -1196,7 +1213,8 @@
       "secret santa"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "e62698584e8a",
@@ -1216,7 +1234,8 @@
      "entities": [
       "Nasdaq"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "6e6d2ee5b509",
@@ -1234,7 +1253,8 @@
       "security"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "c117ce073019",
@@ -1254,7 +1274,8 @@
       "economy"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "f6571269b22e",
@@ -1263,7 +1284,7 @@
      "source": "Nasdaq",
      "published": 1798124400,
      "text": "Wheat Slipping Back to Start Christmas Eve Trade Nasdaq",
-     "summary_th": "ราคาทีวีและสินค้าเกษตรอย่างข้าวสาลีปรับตัวลดลงช่วงเริ่มการซื้อขายวันคริสต์มาสอีฟ",
+     "summary_th": "ราคาข้าวสาลีปรับตัวลดลงช่วงเริ่มการซื้อขายวันคริสต์มาสอีฟ",
      "importance": 1,
      "numbers": [],
      "tags": [
@@ -1274,7 +1295,10 @@
      "entities": [
       "Nasdaq"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "แปลผิด ข้าวสาลีไม่ใช่ทีวี",
+     "checked_by": "claude/review"
     },
     {
      "id": "86097983e285",
@@ -1292,7 +1316,8 @@
       "family"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "56c56ce0b178",
@@ -1312,7 +1337,8 @@
      "entities": [
       "Nasdaq"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "dcb128e8963a",
@@ -1322,7 +1348,7 @@
      "published": 1798124460,
      "text": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
      "summary_th": "คำแนะนำในการจองตั๋วเครื่องบินช่วงฤดูใบไม้ผลิล่วงหน้าเพื่อป้องกันราคาที่พุ่งสูงขึ้นอย่างรวดเร็ว",
-     "importance": 1,
+     "importance": 0,
      "numbers": [],
      "tags": [
       "travel",
@@ -1330,7 +1356,10 @@
       "spring break"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "เป็นคำแนะนำวิธีจองตั๋ว (how-to) ไม่ใช่ข่าว",
+     "checked_by": "claude/review"
     },
     {
      "id": "7524a27bebcc",
@@ -1350,7 +1379,8 @@
      "entities": [
       "Nasdaq"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "bb3d9ee15431",
@@ -1358,7 +1388,18 @@
      "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39",
      "source": "MarketWatch",
      "published": 1798118100,
-     "text": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead"
+     "text": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
+     "summary_th": "คอลัมน์ความเห็นของผู้เขียนที่บอกว่ากำลังซื้อหุ้นแม้เห็นว่าอาจยังไม่ถึงจุดต่ำสุด โดยอ้างดัชนี VIX ที่พุ่งเกิน 30",
+     "importance": 1,
+     "numbers": [
+      "30"
+     ],
+     "tags": [
+      "us stocks",
+      "vix"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "ba0ba3ea664e",
@@ -1366,7 +1407,16 @@
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORjRybjFiYnhZd3Z6YUl1aGFiRGE5UTY2bTJ5ZlZfNlZ3bE5uaFNtMUExTFFrQXFYU3dDWjVSdnN1LW5tSWxqTGg5eFl0SmM1QVg1dkF1RzdVN1M5eVhUSkNpYWtCdlY4Q2JBN1JYUFRxZkZpeEU3VU50bmlUSWh5bw?oc=5",
      "source": "Nasdaq",
      "published": 1798124400,
-     "text": "Hog Traders Look to React to Larger Hog Inventory Nasdaq"
+     "text": "Hog Traders Look to React to Larger Hog Inventory Nasdaq",
+     "summary_th": "ราคาหมูตอบสนองต่อสต็อกหมูที่เพิ่มขึ้น",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "hogs",
+      "commodities"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "294ee3e98493",
@@ -1374,7 +1424,15 @@
      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdk5SVmtEb2tfVTNvNUVwc2pKdF9RWC0yVENrcDlxTTRpdXdaZGNaLWN4b2F1WjdTemU0WENwbVJYZjA4cXJMR2t6TlNRZkYwQjcza0Q4YjJvcUR4ZUNYVmhjNWxwX3dQc0tmcUZuemp0dFlFY3g3cUloUjFsOTZabUhjMkFwcUxqbTRtVExFd2QtVU1JTDA5dGlBcGFKNl9PYlBKMThSS0RkZkpNY1Q0NEFZbGZGX2hHeUtkdDNCZkpfSncxbEF5VWRhWQ?oc=5",
      "source": "Yahoo Finance",
      "published": 1798124328,
-     "text": "Is the stock market open on Christmas Eve and Christmas? Yahoo Finance"
+     "text": "Is the stock market open on Christmas Eve and Christmas? Yahoo Finance",
+     "summary_th": "หัวข้อบทความถามว่าตลาดหุ้นสหรัฐเปิดทำการในวันคริสต์มาสอีฟและวันคริสต์มาสหรือไม่ (ข้อมูลทั่วไป)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "market hours"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "e77731a68c90",
@@ -1382,7 +1440,18 @@
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5zTExGWlowY2RFUU5VTmREdmlKa1h2UlZoVDdxOGZmZktOcDZscjBiblVDSFJRMkVpSUtxRGcwZXp5dFk4UmQ0OEdLQnBrNzVFUXpjbEZjMVBaaUpLWTh0d2lnaS1STEJhVUhfMGdnaC04OUE3M2JtTk9mNHQ?oc=5",
      "source": "Nasdaq",
      "published": 1798123980,
-     "text": "Why History Is the Enemy of Micron Stock Investors Nasdaq"
+     "text": "Why History Is the Enemy of Micron Stock Investors Nasdaq",
+     "summary_th": "บทความบอกว่าประวัติผลงานในอดีตเป็นอุปสรรคต่อนักลงทุนหุ้น Micron (รายละเอียดไม่มีในต้นทาง)",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "micron",
+      "memory chips"
+     ],
+     "entities": [
+      "Micron"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "1ca44b7fc9a1",
@@ -1390,7 +1459,18 @@
      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91SGFnQzFKRExFb3VyclIycFRvZlFNMVRQZjJGbXlSWVNXek1ETFNEQ2drZ2dORElqb1p5WElCMGtOaUFfbUFyZUg4bWVtai03a3Naa2JqTVZFSVlFTW15dDdIdVVDRzhleWoteWI2eVZ4MUNuNW5LWA?oc=5",
      "source": "Nasdaq",
      "published": 1798123980,
-     "text": "Inside Aya Gold & Silver's Third Quarter Nasdaq"
+     "text": "Inside Aya Gold & Silver's Third Quarter Nasdaq",
+     "summary_th": "สรุปผลงานไตรมาสที่ 3 ของ Aya Gold & Silver",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "earnings",
+      "gold"
+     ],
+     "entities": [
+      "Aya Gold & Silver"
+     ],
+     "model": "claude/routine"
     }
    ]
   },
@@ -1727,7 +1807,23 @@
      "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Business",
      "published": 1798126086,
-     "text": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100."
+     "text": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+     "summary_th": "Imperial Brands ผู้ผลิต Davidoff และ Blu Vapes กำลังจะออกจากตลาดหุ้นอังกฤษจากการถูกซื้อกิจการมูลค่า £30bn",
+     "importance": 2,
+     "numbers": [
+      "£30bn"
+     ],
+     "tags": [
+      "takeover",
+      "uk stocks"
+     ],
+     "entities": [
+      "Imperial Brands",
+      "Davidoff",
+      "Blu Vapes",
+      "FTSE 100"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "931b582cb4d3",
@@ -1735,7 +1831,21 @@
      "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "published": 1798126272,
-     "text": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
+     "text": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+     "summary_th": "เหตุระเบิดฆ่าตัวตายในงานศพที่ปากีสถานทำให้มีผู้เสียชีวิตอย่างน้อย 19 คน ตามสื่อท้องถิ่นยอดอาจเพิ่มขึ้น (ข่าวนอกหมวดเศรษฐกิจ)",
+     "importance": 0,
+     "numbers": [
+      "19"
+     ],
+     "tags": [
+      "pakistan",
+      "security"
+     ],
+     "entities": [
+      "Pakistan",
+      "Khyber Pakhtunkhwa"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "9d2e273f09de",
@@ -1743,7 +1853,20 @@
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa2x3WmJjRzJWeHJXenNtNndLeXZJRVlxTjJNRGhfZUtWVWNtTmhjS0dLQWJEZ1JUa1FSRWk1NkVqSHZENXVkVk5KR2YxaWczQVl2bUZuai1kR1dIWXpsdHZNRHZuSTBGVXNNb2RzT2pDVnV2SVVOUGUxcmdvSjViMHlUanlfdjdzX0xlc3RhQ1ZNZmVLWUx2Z3lHbE9EbHRZNGpNRTh2QQ?oc=5",
      "source": "Washington Times",
      "published": 1798126365,
-     "text": "Trump slams Federal Reserve as worse for America than China Washington Times"
+     "text": "Trump slams Federal Reserve as worse for America than China Washington Times",
+     "summary_th": "ทรัมป์วิจารณ์ Federal Reserve ว่าสร้างความเสียหายต่อสหรัฐฯ มากกว่าจีน",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "fed",
+      "trump"
+     ],
+     "entities": [
+      "Trump",
+      "Federal Reserve",
+      "China"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "588d3a29a508",
@@ -1751,7 +1874,15 @@
      "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Business",
      "published": 1798119268,
-     "text": "The company says it has been unable to secure the necessary funding to take it into production."
+     "text": "The company says it has been unable to secure the necessary funding to take it into production.",
+     "summary_th": "บริษัทผลิตเรือเหาะขนาดใหญ่เข้าสู่กระบวนการบริหารทรัพย์สิน (administration) หลังหาเงินทุนมาผลิตต่อไม่ได้",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "airship"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "3ad1057cf2f7",
@@ -1759,7 +1890,18 @@
      "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "published": 1798122168,
-     "text": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory."
+     "text": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+     "summary_th": "NASA เผยภาพกระจุกดาว 'Christmas Tree' ที่หอดูดาว Chandra บันทึกไว้ก่อนวันหยุด (ข่าววิทยาศาสตร์ นอกหมวด)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "space"
+     ],
+     "entities": [
+      "NASA",
+      "Chandra Observatory"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "5d4b91fca5ea",
@@ -1767,7 +1909,20 @@
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa1lzSVd1aVd6eG9FMVpXcS1HVWcyRkVTbkU1aWtkZWdCSTJQdXoyUmVXZDdMbHpzQVJKSVQwUFBJa2draE5uZkFqbXVzZk9XRDA4N2ZWWTVfb0NzMDFfZE94SVk0Sk9LTko2azFCb2pvcmt1cHo2VzNidi1QeHFZak81cFlucnBRdmFrUEpMcHI2OFZxeDItblpDczJRWjZabmtGTHA0bE1oVXlGMHZBWnk0UlBxZFc2RzNPdDg0RQ?oc=5",
      "source": "Trefis",
      "published": 1798125429,
-     "text": "Inflation Added $3,700 To A $100,000 Budget. Which Part Will Last? Trefis"
+     "text": "Inflation Added $3,700 To A $100,000 Budget. Which Part Will Last? Trefis",
+     "summary_th": "บทความคำนวณว่าเงินเฟ้อทำให้งบ 100,000 ดอลลาร์เพิ่มขึ้น 3,700 ดอลลาร์ และพิจารณาว่าส่วนใดจะคงอยู่",
+     "importance": 1,
+     "numbers": [
+      "$3,700",
+      "$100,000"
+     ],
+     "tags": [
+      "inflation"
+     ],
+     "entities": [
+      "Trefis"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "d915091996cb",
@@ -1775,7 +1930,20 @@
      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Business",
      "published": 1798115520,
-     "text": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
+     "text": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+     "summary_th": "มีคำสั่งห้ามขายแว่นอัจฉริยะของ Meta ในเนเธอร์แลนด์ Meta บอกว่าจะอุทธรณ์ โดยระบุว่าคำตัดสินอิง 'การประเมินที่ไม่ถูกต้อง' ต่อผลิตภัณฑ์และการคุ้มครองความเป็นส่วนตัว",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "meta",
+      "privacy",
+      "smart glasses"
+     ],
+     "entities": [
+      "Meta",
+      "Netherlands"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "66ac60b62caa",
@@ -1783,7 +1951,22 @@
      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "published": 1798118820,
-     "text": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
+     "text": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+     "summary_th": "ยูเครนและพันธมิตรยุโรปเสนอให้ขยายการหยุดยิง 48 ชั่วโมงออกไปอีกสองสัปดาห์ หรือนานกว่านั้น",
+     "importance": 2,
+     "numbers": [
+      "48-hour"
+     ],
+     "tags": [
+      "ukraine",
+      "ceasefire"
+     ],
+     "entities": [
+      "Ukraine",
+      "UK",
+      "France"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "2c25878792d3",
@@ -1791,7 +1974,18 @@
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVVQyd2VfZXE4VXZIOGxWSzVoWmtJZEhzTkdIbTJJWmVmUFBFVFU4NDM3VmRHaVg3aDFLVzlGWkFfLWtBaU1oWWVwa0d4ZFFOMXB3dFFxWTlTMjg4VGVBT1loNEUydHNZajNfQmRSZDNwM3FtWmtFdzFZV05xd0cxa2FVUHJMek5uVldsWU1faVFWTmVWdjVqS1ZTQ0J4bGtreEJqZ3JiVGZEbHBK?oc=5",
      "source": "Trefis",
      "published": 1798125360,
-     "text": "Selling Bonds On Hot Inflation? Look At TIP First Trefis"
+     "text": "Selling Bonds On Hot Inflation? Look At TIP First Trefis",
+     "summary_th": "บทความให้ความเห็นว่าควรดูตัวเลือก TIP ก่อนขายพันธบัตร เมื่อเงินเฟ้อสูง",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "bonds",
+      "inflation"
+     ],
+     "entities": [
+      "TIP"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "04d4fdc4cd8f",
@@ -1799,7 +1993,19 @@
      "link": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Business",
      "published": 1798106464,
-     "text": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years."
+     "text": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
+     "summary_th": "Chris Mason ใช้กราฟรายได้หลังหักภาษีจาก Institute for Fiscal Studies อธิบายการเมืองในช่วงต่อไป",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "uk politics",
+      "income"
+     ],
+     "entities": [
+      "Chris Mason",
+      "Institute for Fiscal Studies"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "f6ef7a89ad7c",
@@ -1807,7 +2013,21 @@
      "link": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "published": 1798118547,
-     "text": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January."
+     "text": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
+     "summary_th": "เครมลินปฏิเสธข้อเรียกร้องให้ขยายการหยุดยิง 48 ชั่วโมงกับยูเครน หลังประธานาธิบดีเซเลนสกีและหลายประเทศยุโรปเสนอหยุดยิงยาวไปถึงวันคริสต์มาสออร์โธดอกซ์ในเดือนมกราคม",
+     "importance": 2,
+     "numbers": [
+      "48-hour"
+     ],
+     "tags": [
+      "ukraine",
+      "ceasefire"
+     ],
+     "entities": [
+      "Kremlin",
+      "Volodymyr Zelensky"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "b67f67bf6183",
@@ -1815,7 +2035,17 @@
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONjBiVjZQTGxwMWlRTy1GX2xMd19FZDRsX2pkc0x3R29rRjlicWM1NUpTeFhTanEwYk1jUW93VmtrY1k4aksxeFhwNEZnUlFuNTB3ZTRMRnN5MTd0NmhnU0NpR3FseTRWVFdqRWpBU0YtU2w4LU9YemZSMDJBa3J2RHJpODFfcXU2eDNoc3R1VlJHa2FRaHdXelJOUlJoYzVhb1I2RnhOSkxHNlU?oc=5",
      "source": "OpenCritic",
      "published": 1798124974,
-     "text": "Rayman Legends Retold’s Controversially Removed Inflation Deaths Are Back OpenCritic"
+     "text": "Rayman Legends Retold’s Controversially Removed Inflation Deaths Are Back OpenCritic",
+     "summary_th": "เกม Rayman Legends Retold นำ 'Inflation Deaths' ที่เคยถูกลบออกอย่างเป็นข้อโต้แย้งกลับมาแล้ว (ข่าววิดีโอเกม นอกหมวด)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "video games"
+     ],
+     "entities": [
+      "Rayman Legends Retold"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "f01b2ac5b511",
@@ -1823,7 +2053,16 @@
      "link": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Business",
      "published": 1798098704,
-     "text": "Christmas comes with new challenges and opportunities for young people not in employment or education."
+     "text": "Christmas comes with new challenges and opportunities for young people not in employment or education.",
+     "summary_th": "BBC รายงานชีวิตช่วงคริสต์มาสของเยาวชนที่ไม่มีงานและไม่ได้เรียน ซึ่งมีทั้งความท้าทายและโอกาส",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "youth employment",
+      "uk"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "a8aae0cb413c",
@@ -1831,7 +2070,17 @@
      "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "published": 1798117674,
-     "text": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock."
+     "text": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+     "summary_th": "ยอดผู้เสียชีวิตจากดินถล่มในเปรูเพิ่มขึ้น หลังฝนตกหนักทำลายบ้านเรือนและทางหลวงบางส่วน (ข่าวภัยพิบัติ นอกหมวด)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "disaster"
+     ],
+     "entities": [
+      "Peru"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "b9239b177a2b",
@@ -1839,7 +2088,18 @@
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUEtCMmNmQm1lWDRJVG5BWFFEZkZCdm00cklUSFI0MHVHN1RXbXBCRVF3QVZVbUVzT3pGMHdWb3VhZjdEQnpkMTFLVXVIbl9TdHBsZmdSWmt6ZXExNzhkV0doZWFNMDlPcTFLekh6NF82ZzQwVFVjaE1DQ29wTW9OV0VFdkFhNzhLOVJzNlUtR3dEZjN5U1N4NTEycE4yNTBPMEdCUE9VOU1pQQ?oc=5",
      "source": "Euronews.com",
      "published": 1798124743,
-     "text": "Syria dropped two zeros from its currency but its still under pressure Euronews.com"
+     "text": "Syria dropped two zeros from its currency but its still under pressure Euronews.com",
+     "summary_th": "ซีเรียตัดเลขศูนย์สองตัวออกจากสกุลเงิน แต่ค่าเงินยังถูกกดดันอยู่",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "syria",
+      "currency"
+     ],
+     "entities": [
+      "Syria"
+     ],
+     "model": "claude/routine"
     }
    ]
   },
@@ -2170,7 +2430,7 @@
      "source": "OilPrice.com",
      "published": 1798124880,
      "text": "Oil traders put the war premium back into crude this week after attacks on tankers and reported strikes on Saudi energy facilities raised the risk to Middle East supply. By Wednesday, sellers were taking some of it back out after President Donald Trump said the U.S. had no immediate plan for new military action against Iran. The pullback erased Tuesday’s gains in WTI and Brent, but February WTI remained slightly higher for the week. A surprise build in U.S. crude inventories and a firmer dollar added to Wednesday’s selling pressure.…",
-     "summary_th": "ราคาน้ำมันร่วงลงหลังจากประธานาธิบดีโดนัลด์ ทรัมป์ ระบุว่าสหรัฐฯ ยังไม่มีแผนการทางทหารใหม่ต่ออิหร่านในทันที",
+     "summary_th": "ราคาน้ำมันปรับลดส่วนเบี้ยความเสี่ยงสงคราม (war premium) หลังเคยพุ่งจากการโจมตีเรือบรรทุกน้ำมัน และมีรายงานการโจมตีโรงงานพลังงานในซาอุดีอาระเบีย",
      "importance": 2,
      "numbers": [],
      "tags": [
@@ -2181,7 +2441,10 @@
      "entities": [
       "Donald Trump"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "ต้นทางไม่ได้บอกว่าราคาลงเพราะคำพูดทรัมป์ และพลาดเรื่องการโจมตีเรือบรรทุกน้ำมัน",
+     "checked_by": "claude/review"
     },
     {
      "id": "8016aec6ac8c",
@@ -2190,7 +2453,7 @@
      "source": "kalkine.ca",
      "published": 1798126440,
      "text": "Crude Oil Balances Geopolitical Risk Against a Potential 2027 Supply Rebound kalkine.ca",
-     "summary_th": "Crude Oil Balances Geopolitical Risk Against a Potential 2027 Supply Rebound",
+     "summary_th": "ราคาน้ำมันดิบชั่งน้ำหนักความเสี่ยงทางภูมิรัฐศาสตร์กับการฟื้นตัวของอุปทานที่อาจเกิดขึ้นในปี 2027",
      "importance": 1,
      "numbers": [
       "2027"
@@ -2200,7 +2463,10 @@
       "geopolitics"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "หัวข่าวยังเป็นภาษาอังกฤษ แปลให้",
+     "checked_by": "claude/review"
     },
     {
      "id": "8171f5a962eb",
@@ -2232,7 +2498,8 @@
       "Alphabet",
       "Oracle"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "732fa57a99ef",
@@ -2241,7 +2508,7 @@
      "source": "Barchart.com",
      "published": 1798126387,
      "text": "Dollar Falls on Stock Strength and Crude Oil Weakness Barchart.com",
-     "summary_th": "Dollar Falls on Stock Strength and Crude Oil Weakness",
+     "summary_th": "ค่าเงินดอลลาร์อ่อนค่าลงเมื่อตลาดหุ้นแข็งแรงและราคาน้ำมันดิบอ่อนตัว",
      "importance": 1,
      "numbers": [],
      "tags": [
@@ -2250,7 +2517,10 @@
       "crude oil"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "หัวข่าวยังเป็นภาษาอังกฤษ แปลให้",
+     "checked_by": "claude/review"
     },
     {
      "id": "730e471b9f56",
@@ -2276,7 +2546,8 @@
       "U.S. Energy Information Administration",
       "API"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "d647dc6b131f",
@@ -2285,7 +2556,7 @@
      "source": "The Globe and Mail",
      "published": 1798124543,
      "text": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next The Globe and Mail",
-     "summary_th": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next",
+     "summary_th": "ราคาน้ำมันดิบวันนี้: ปัจจัยที่ขับเคลื่อน WTI และสิ่งที่นักลงทุนควรจับตาต่อไปตามหัวข้อบทความ",
      "importance": 1,
      "numbers": [],
      "tags": [
@@ -2293,7 +2564,10 @@
       "wti"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "หัวข่าวยังเป็นภาษาอังกฤษ แปลให้",
+     "checked_by": "claude/review"
     },
     {
      "id": "173e12b72b20",
@@ -2318,7 +2592,8 @@
       "PJM Interconnection",
       "Monitoring Analytics"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "bb90ad080c76",
@@ -2338,7 +2613,8 @@
      "entities": [
       "Trump"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "22d774d3cadb",
@@ -2363,7 +2639,8 @@
       "Trinidad and Tobago",
       "EFE"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "453323243f49",
@@ -2385,7 +2662,8 @@
      "entities": [
       "STOXX 600"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "085bb6d0a35f",
@@ -2394,7 +2672,7 @@
      "source": "Cleveland.com",
      "published": 1798120920,
      "text": "Drunk man wearing crude apron arrested after harassing customers at Crazy Horse in Brook Park Cleveland.com",
-     "summary_th": "Drunk man wearing crude apron arrested after harassing customers at Crazy Horse in Brook Park",
+     "summary_th": "ชายเมาที่สวมผ้ากันเปื้อนน้ำมันดิบถูกจับกุมหลังรบกวนลูกค้าที่ Crazy Horse ใน Brook Park",
      "importance": 0,
      "numbers": [],
      "tags": [],
@@ -2402,7 +2680,10 @@
       "Crazy Horse",
       "Brook Park"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "หัวข่าวยังเป็นภาษาอังกฤษ แปลให้",
+     "checked_by": "claude/review"
     },
     {
      "id": "76f5907cf216",
@@ -2422,7 +2703,8 @@
       "stocks"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "827b3907c49f",
@@ -2441,7 +2723,8 @@
       "oil"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "f31e6d2401ae",
@@ -2461,7 +2744,8 @@
      "entities": [
       "US EIA"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "546eac20087d",
@@ -2481,7 +2765,8 @@
      "entities": [
       "Trump"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     }
    ]
   },
@@ -2730,7 +3015,8 @@
      "entities": [
       "Fed"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "ede45cc9214a",
@@ -2740,14 +3026,17 @@
      "published": 1798124198,
      "text": "The price of gold today, Dec. 24, 2026 — and the best places to buy CNBC",
      "summary_th": "รายงานราคาทองคำในวันนี้ วันที่ 24 ธันวาคม 2026",
-     "importance": 1,
+     "importance": 0,
      "numbers": [],
      "tags": [
       "gold",
       "gold price"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "ตารางราคาประจำวันพร้อมคำแนะนำที่ไหนซื้อ (ไม่ใช่ข่าว)",
+     "checked_by": "claude/review"
     },
     {
      "id": "db893ef45e4f",
@@ -2768,7 +3057,8 @@
      "entities": [
       "Brink"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "2fd96ff56909",
@@ -2785,7 +3075,8 @@
       "lending"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "5d940f20cd7c",
@@ -2805,7 +3096,8 @@
      "entities": [
       "PGI"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "3e50f57c730f",
@@ -2823,7 +3115,8 @@
       "gold price"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "766cd6f5439f",
@@ -2833,7 +3126,7 @@
      "published": 1798122660,
      "text": "Gold price today Dec. 24, 2026: Live spot rate and historical chart New York Post",
      "summary_th": "รายงานราคาทองคำสปอตและประวัติศาสตร์ในวันที่ 24 ธันวาคม 2026",
-     "importance": 1,
+     "importance": 0,
      "numbers": [],
      "tags": [
       "gold",
@@ -2841,7 +3134,10 @@
       "gold price"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "หน้าราคาสปอตรายวัน ไม่มีข่าว",
+     "checked_by": "claude/review"
     },
     {
      "id": "6fd73a258a1a",
@@ -2864,7 +3160,8 @@
       "india"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "0dc999d223d5",
@@ -2874,7 +3171,7 @@
      "published": 1798122615,
      "text": "Gold Rate Today in Raigarh (24 Dec 2026) Kotak Neo",
      "summary_th": "รายงานอัตราทองคำในเมืองไรการ์ด วันที่ 24 ธันวาคม 2026",
-     "importance": 1,
+     "importance": 0,
      "numbers": [],
      "tags": [
       "gold",
@@ -2883,7 +3180,10 @@
      "entities": [
       "Raigarh"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "หน้าราคาทองรายเมืองอัตโนมัติ ไม่มีข่าว",
+     "checked_by": "claude/review"
     },
     {
      "id": "24700c10fa0b",
@@ -2904,7 +3204,8 @@
       "rupee"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "de35cf50ee87",
@@ -2914,14 +3215,17 @@
      "published": 1798121640,
      "text": "Gold Price Today on December 24, 2026 USA Today",
      "summary_th": "รายงานราคาทองคำประจำวันที่ 24 ธันวาคม 2026",
-     "importance": 1,
+     "importance": 0,
      "numbers": [],
      "tags": [
       "gold",
       "gold price"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "หน้าราคาทองรายวันอัตโนมัติ ไม่มีข่าว",
+     "checked_by": "claude/review"
     },
     {
      "id": "c2f9551da1f5",
@@ -2940,7 +3244,8 @@
       "rupee"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     }
    ]
   },
@@ -3448,7 +3753,22 @@
      "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
      "source": "TechCrunch",
      "published": 1798126817,
-     "text": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms."
+     "text": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+     "summary_th": "Roblox จะจ่าย 75 ล้านดอลลาร์เพื่อยุติคดีความเรื่องความปลอดภัยของเด็กในรัฐเท็กซัส และต้องปรับระบบป้องกันผู้ล่าทางเพศและเนื้อหาไม่เหมาะสม",
+     "importance": 2,
+     "numbers": [
+      "$75M"
+     ],
+     "tags": [
+      "roblox",
+      "child safety",
+      "lawsuit"
+     ],
+     "entities": [
+      "Roblox",
+      "Texas"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "28332c26199e",
@@ -3456,7 +3776,23 @@
      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
      "source": "MIT Technology Review",
      "published": 1798106400,
-     "text": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…"
+     "text": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+     "summary_th": "ศาสตราจารย์ Louis Hyman ใช้ Claude จัดงานประชุมเรื่อง AI กว่า 1,600 คนระหว่างที่เขาพักผ่อน ข่าวใช้เรื่องนี้อธิบายความรู้สึกช็อกต่ออนาคตจาก AI",
+     "importance": 1,
+     "numbers": [
+      "1,600"
+     ],
+     "tags": [
+      "ai",
+      "anthropic"
+     ],
+     "entities": [
+      "Louis Hyman",
+      "Johns Hopkins University",
+      "Anthropic",
+      "Claude"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "f278851f40e0",
@@ -3464,7 +3800,16 @@
      "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
      "source": "Ars Technica",
      "published": 1798124423,
-     "text": "Watching Earth from spacecraft to understand what living planets look like."
+     "text": "Watching Earth from spacecraft to understand what living planets look like.",
+     "summary_th": "ยานอวกาศมองกลับมายังโลกเพื่อศึกษาวิธีตรวจหามหาสมุทรบนดาวนอกระบบ",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "space",
+      "exoplanets"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "b543c165d022",
@@ -3472,7 +3817,22 @@
      "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
      "source": "The Verge",
      "published": 1798126200,
-     "text": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s […]"
+     "text": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s […]",
+     "summary_th": "โปรโมชันลดราคาเทอร์โมสตัท Aqara Thermostat Hub W200 ลง 40 ดอลลาร์ เหลือ 119.99 ดอลลาร์ ที่ Amazon ในวันที่ 24 ธ.ค. เท่านั้น (ข่าวโฆษณา)",
+     "importance": 0,
+     "numbers": [
+      "$119.99",
+      "$40"
+     ],
+     "tags": [
+      "smart home",
+      "deal"
+     ],
+     "entities": [
+      "Aqara",
+      "Amazon"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "ec5289f1cbcd",
@@ -3480,7 +3840,19 @@
      "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12602",
      "source": "Hacker News",
      "published": 1798112746,
-     "text": "Article URL: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602 Comments URL: https://news.ycombinator.com/item?id=51036267 Points: 456 # Comments: 76"
+     "text": "Article URL: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602 Comments URL: https://news.ycombinator.com/item?id=51036267 Points: 456 # Comments: 76",
+     "summary_th": "มีรายงานใน Hacker News ว่าเนเธอร์แลนด์สั่งห้าม Meta แว่นอัจฉริยะ โดยโพสต์แชร์ลิงก์คำตัดสินของศาลเนเธอร์แลนด์",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "meta",
+      "privacy"
+     ],
+     "entities": [
+      "Meta",
+      "Netherlands"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "845cf533dcc5",
@@ -3488,7 +3860,20 @@
      "link": "https://www.techmeme.com/261224/p18",
      "source": "Techmeme",
      "published": 1798122602,
-     "text": "Ari Hawkins / Politico : US lawmakers are preparing bipartisan chip bills for 2027 despite Trump's warnings they could cause a trade war and China's threats to cut off rare earths — Lawmakers in both parties say they are already lining up even tougher chips bills for next year — a signal that neither President …"
+     "text": "Ari Hawkins / Politico : US lawmakers are preparing bipartisan chip bills for 2027 despite Trump's warnings they could cause a trade war and China's threats to cut off rare earths — Lawmakers in both parties say they are already lining up even tougher chips bills for next year — a signal that neither President …",
+     "summary_th": "สมาชิกสภาสหรัฐจากทั้งสองพรรคกำลังเตรียมร่างกฎหมายชิปปี 2027 แม้ทรัมป์เตือนว่าอาจก่อสงครามการค้า และจีนขู่ตัดการส่งออกแร่หายาก",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "chips",
+      "trade war",
+      "rare earths"
+     ],
+     "entities": [
+      "Trump",
+      "China"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "0bdc250ceaea",
@@ -3496,7 +3881,20 @@
      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
      "source": "BleepingComputer",
      "published": 1798120843,
-     "text": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]"
+     "text": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+     "summary_th": "KFC Japan เตือนการละเมิดข้อมูลที่อาจกระทบลูกค้าสูงสุด 17.45 ล้านคน หลังแฮกเกอร์เจาะบริการวิเคราะห์ข้อมูลบนคลาวด์ของบุคคลที่สาม ทำให้ข้อมูลผู้ใช้แอป KFC รั่วไหล",
+     "importance": 3,
+     "numbers": [
+      "17.45 million"
+     ],
+     "tags": [
+      "data breach",
+      "cybersecurity"
+     ],
+     "entities": [
+      "KFC Japan"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "07370eacb736",
@@ -3504,7 +3902,19 @@
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWk4yYThxcDJDT3ozTUkxYmc1Y1lFVXdYSkxzV0t0OGQ4dXZ5NXhHQUE4TlpqSVUxUUdObVhoMmZ0TEdFQ0d4ZXZyWnBBaTJCZkhvYTktUmNod2tqNUs5S2Q1Z3NLZHVBdkkxUXRoZlY4ejRjSUJTR0lWX0ZwUy0wVmFKMWtuTlpjMGVrMkVTZ1BKSC1rZGF1VWdfYkFQNjUzWktpbXY5WW4?oc=5",
      "source": "Pioneer Edge",
      "published": 1798124894,
-     "text": "Hi-tech toilets open at Ramnagar station; CCTV installation targeted by March 2027 Pioneer Edge"
+     "text": "Hi-tech toilets open at Ramnagar station; CCTV installation targeted by March 2027 Pioneer Edge",
+     "summary_th": "สถานี Ramnagar เปิดห้องน้ำอัจฉริยะ และตั้งเป้าติดตั้งกล้องวงจรปิดภายในมีนาคม 2027",
+     "importance": 1,
+     "numbers": [
+      "2027"
+     ],
+     "tags": [
+      "smart infrastructure"
+     ],
+     "entities": [
+      "Ramnagar"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "ff1d0d2ea57e",
@@ -3512,7 +3922,20 @@
      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
      "source": "TechCrunch",
      "published": 1798124400,
-     "text": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+     "text": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+     "summary_th": "แอป to-do Things รองรับ ChatGPT และ Claude ให้ผู้ใช้สั่ง AI สร้างรายการงาน จัดโครงการ และจัดการตารางเวลาได้",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "ai assistants",
+      "productivity"
+     ],
+     "entities": [
+      "Things",
+      "ChatGPT",
+      "Claude"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "141812b25c43",
@@ -3520,7 +3943,15 @@
      "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
      "source": "Ars Technica",
      "published": 1798117241,
-     "text": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself."
+     "text": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+     "summary_th": "บทความความเห็นว่าเทคโนโลยีที่ดีที่สุดของปี 2026 คือฮาร์ดแวร์ราคาถูก เฟิร์มแวร์ที่ปรับแต่งเอง และการทำเองได้",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "tech culture"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "ef080b5efb91",
@@ -3528,7 +3959,20 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
      "source": "The Verge",
      "published": 1798117683,
-     "text": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]"
+     "text": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+     "summary_th": "เอกสารจากคดีลิขสิทธิ์ระหว่าง Entrepreneur กับ Meta อ้างคำพูดพนักงาน Meta ที่พูดถึงความเสี่ยงว่าโมเดล AI อาจดึงทราฟฟิกไปจากผู้เผยแพร่เนื้อหา",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "meta",
+      "copyright",
+      "publishers"
+     ],
+     "entities": [
+      "Meta",
+      "Entrepreneur"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "7e080304ea3d",
@@ -3536,7 +3980,19 @@
      "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
      "source": "Hacker News",
      "published": 1798112141,
-     "text": "Article URL: https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct Comments URL: https://news.ycombinator.com/item?id=51036197 Points: 882 # Comments: 438"
+     "text": "Article URL: https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct Comments URL: https://news.ycombinator.com/item?id=51036197 Points: 882 # Comments: 438",
+     "summary_th": "มีรายงานว่าศาลเนเธอร์แลนด์สั่งห้ามแว่นอัจฉริยะของ Meta ทันที (ข่าวจาก Hacker News พร้อมลิงก์ต้นทาง)",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "meta",
+      "privacy"
+     ],
+     "entities": [
+      "Meta",
+      "Netherlands"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "13e293f82793",
@@ -3544,7 +4000,21 @@
      "link": "https://www.techmeme.com/261224/p17",
      "source": "Techmeme",
      "published": 1798119000,
-     "text": "The Information : Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed — The executive who ran ByteDance's AI division until a leadership shakeup two weeks ago, Wu Yonghui, is leaving the company …"
+     "text": "The Information : Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed — The executive who ran ByteDance's AI division until a leadership shakeup two weeks ago, Wu Yonghui, is leaving the company …",
+     "summary_th": "แหล่งข่าวระบุว่า Wu Yonghui อดีตนักวิจัย DeepMind ที่ร่วมงาน ByteDance ในปี 2025 กำลังลาออก หลังซีอีโอ ByteDance เข้ามาแทนในตำแหน่งหัวหน้าหน่วย AI ชื่อ Seed",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "bytedance",
+      "ai talent"
+     ],
+     "entities": [
+      "Wu Yonghui",
+      "ByteDance",
+      "Seed",
+      "DeepMind"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "a6c398fd2238",
@@ -3552,7 +4022,19 @@
      "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
      "source": "BleepingComputer",
      "published": 1798117370,
-     "text": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]"
+     "text": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+     "summary_th": "PaperCut เตือนว่าแฮกเกอร์ใช้เครื่องมือ AI เจาะช่องโหว่ซับซ้อนในเซิร์ฟเวอร์ PaperCut NG และ MF ที่เปิดให้เข้าถึงจากอินเทอร์เน็ต",
+     "importance": 3,
+     "numbers": [],
+     "tags": [
+      "zero-day",
+      "ai attacks",
+      "printing"
+     ],
+     "entities": [
+      "PaperCut"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "fe574d888837",
@@ -3560,7 +4042,15 @@
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX0duSnVYZzJSN2hvWHhyczVPcXBxbGVaTUpXQ2tITVloVFlscVQyZU1ZUlhxanJ3RlBXRWdlV3Y5SHlwYy1Ka3EyMXEtektxWnY5M2gtWEFlcVNHbWY3TmRVdWlDT1h0dzZQRXBJdjZ3X0ZRR0V2RXcwNzB4cEJzbmhVOWVGSTI2VmNYbQ?oc=5",
      "source": "Yahoo",
      "published": 1798122609,
-     "text": "North Carolina Man Checks CCTV And Is Surprised By Who Shows Up To Deliver His Package Yahoo"
+     "text": "North Carolina Man Checks CCTV And Is Surprised By Who Shows Up To Deliver His Package Yahoo",
+     "summary_th": "ชายในนอร์ทแคโรไลนาตรวจกล้องวงจรปิดแล้วแปลกใจว่าใครเป็นคนมาส่งพัสดุ (ข่าวเบา นอกหมวด)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "cctv"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "1c454096287d",
@@ -3568,7 +4058,20 @@
      "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
      "source": "TechCrunch",
      "published": 1798119926,
-     "text": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings."
+     "text": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+     "summary_th": "ศาลเนเธอร์แลนด์สั่งห้ามขายแว่น Meta โดยอ้างความเสี่ยงต่อความเป็นส่วนตัวของสาธารณชน ข้อร้องเรียนหลักคืออุปกรณ์สวมใส่ที่เชื่อมอินเทอร์เน็ตละเมิดความเป็นส่วนตัวเพราะไม่ให้ผู้ถูกบันทึกเลือกปฏิเสธได้",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "meta",
+      "privacy",
+      "smart glasses"
+     ],
+     "entities": [
+      "Meta",
+      "Netherlands"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "8d51db9254f9",
@@ -3576,7 +4079,18 @@
      "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
      "source": "Ars Technica",
      "published": 1798113610,
-     "text": "We're still waiting on 14 of the 20 things we thought might happen in 2026."
+     "text": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+     "summary_th": "Ars Technica ทบทวนการคาดการณ์ด้านอวกาศ 20 เรื่องที่ทำไว้สำหรับปี 2026 และบอกว่ายังรอผลอีก 14 เรื่อง",
+     "importance": 1,
+     "numbers": [
+      "14",
+      "20"
+     ],
+     "tags": [
+      "spaceflight"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "cb7abed354f4",
@@ -3584,7 +4098,18 @@
      "link": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
      "source": "The Verge",
      "published": 1798117200,
-     "text": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For instance, you could surprise someone […]"
+     "text": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For instance, you could surprise someone […]",
+     "summary_th": "บทความแนะนำของขวัญดิจิทัล 25 รายการที่ยังซื้อทันก่อนคริสต์มาส",
+     "importance": 0,
+     "numbers": [
+      "25"
+     ],
+     "tags": [
+      "listicle",
+      "gifts"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "d259095bd86a",
@@ -3592,7 +4117,19 @@
      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
      "source": "Hacker News",
      "published": 1798111989,
-     "text": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 533 # Comments: 329"
+     "text": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 533 # Comments: 329",
+     "summary_th": "Jensen Huang ซีอีโอ Nvidia กล่าวว่า Nvidia จะกลายเป็นบริษัทโมเดล AI แนวหน้า (frontier)",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "nvidia",
+      "frontier ai"
+     ],
+     "entities": [
+      "Nvidia",
+      "Jensen Huang"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "7be88088bc29",
@@ -3600,7 +4137,23 @@
      "link": "https://www.techmeme.com/261224/p16",
      "source": "Techmeme",
      "published": 1798113906,
-     "text": "Toby Sterling / Reuters : A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines — A Dutch court on Thursday ordered US tech giant Meta (META.O) to immediately halt sales of its smart glasses in the Netherlands …"
+     "text": "Toby Sterling / Reuters : A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines — A Dutch court on Thursday ordered US tech giant Meta (META.O) to immediately halt sales of its smart glasses in the Netherlands …",
+     "summary_th": "ศาลเนเธอร์แลนด์สั่งให้ Meta หยุดขายแว่นอัจฉริยะในประเทศทันที ไม่เช่นนั้นต้องจ่ายค่าปรับ €100K/day ตามรายงานของ Reuters โดยอ้างการถ่ายแบบแอบแฝงและความเสี่ยงต่อความเป็นส่วนตัว",
+     "importance": 2,
+     "numbers": [
+      "€100K/day"
+     ],
+     "tags": [
+      "meta",
+      "privacy",
+      "smart glasses"
+     ],
+     "entities": [
+      "Meta",
+      "Netherlands",
+      "Reuters"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "d46863fba7ac",
@@ -3620,7 +4173,8 @@
      "entities": [
       "Microsoft"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "c66d03b4eaa9",
@@ -3636,7 +4190,8 @@
       "security"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "f5c85fb931b0",
@@ -3646,7 +4201,7 @@
      "published": 1798049530,
      "text": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
      "summary_th": "Palo Alto Networks ประกาศเข้าซื้อกิจการ Terra Security เพื่อช่วยองค์กรแก้ไขข้อบกพร่องด้านความปลอดภัยก่อนถูกโจมตีด้วย AI",
-     "importance": 3,
+     "importance": 2,
      "numbers": [],
      "tags": [
       "palo alto networks",
@@ -3657,7 +4212,10 @@
       "Palo Alto Networks",
       "Terra Security"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "เป็นการซื้อกิจการขนาดเล็ก ไม่ใช่ดีลระดับ 3",
+     "checked_by": "claude/review"
     },
     {
      "id": "a22e85875d45",
@@ -3674,7 +4232,8 @@
       "uk"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "ee648ce0942b",
@@ -3694,7 +4253,8 @@
      "entities": [
       "Meta"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     }
    ]
   },
@@ -4095,7 +4655,21 @@
      "link": "https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/",
      "source": "STAT News",
      "published": 1798104600,
-     "text": "The realities of legislating are likely to complicate Democrats' bold health care ambitions."
+     "text": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
+     "summary_th": "STAT วิเคราะห์ 3 อุปสรรคที่อาจทำให้การปฏิรูปสุขภาพของพรรคเดโมแครตใน Congress ชุดใหม่สะดุด",
+     "importance": 2,
+     "numbers": [
+      "3"
+     ],
+     "tags": [
+      "health policy",
+      "congress"
+     ],
+     "entities": [
+      "Democrats",
+      "Congress"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "2f579221a01b",
@@ -4103,7 +4677,16 @@
      "link": "https://medicalxpress.com/news/2026-12-genetic-depression-linked-heart-metabolic.html",
      "source": "Medical Xpress",
      "published": 1798124406,
-     "text": "A growing number of studies have been exploring the possible connections between physical and mental health conditions. Identifying genes and biological processes shared across specific conditions could help to devise more effective prevention strategies and health interventions."
+     "text": "A growing number of studies have been exploring the possible connections between physical and mental health conditions. Identifying genes and biological processes shared across specific conditions could help to devise more effective prevention strategies and health interventions.",
+     "summary_th": "งานวิจัยรวบรวมว่ายีนที่เกี่ยวกับความเสี่ยงโรคซึมเศร้ามีความเชื่อมโยงกับโรคหัวใจและโรคเมตาบอลิกอย่างต่อเนื่อง",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "depression",
+      "genetics"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "de375bf7a781",
@@ -4111,7 +4694,17 @@
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSERERUdCeTgzWUZyRERfVEZNSzRJSncza015d2Z1TzhNMTMzLXZlLTRTbHdIenNXb3pDX0piLWQxTU4tcXpnb2ZmNGZZNzRua19ZMnVISDJCQTRHVHptZnRKd1pFeFh2ZzE2T1ZvNTVjU3ZNdk8zSHIxMzFINWJMZFktUG1mSnNRbzFnY3pKSk9qcmpW?oc=5",
      "source": "Seeking Alpha",
      "published": 1798125858,
-     "text": "Krystal Biotech Stock: One Drug Is Paying For Everything (NASDAQ:KRYS) Seeking Alpha"
+     "text": "Krystal Biotech Stock: One Drug Is Paying For Everything (NASDAQ:KRYS) Seeking Alpha",
+     "summary_th": "บทความวิเคราะห์หุ้น Krystal Biotech (KRYS) ที่บอกว่ายาตัวเดียวเป็นรายได้หลักของบริษัท (เป็นความเห็นของผู้เขียน)",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "biotech stocks"
+     ],
+     "entities": [
+      "Krystal Biotech"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "33ec1cbb6552",
@@ -4119,7 +4712,18 @@
      "link": "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/",
      "source": "STAT News",
      "published": 1798104600,
-     "text": "Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin."
+     "text": "Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin.",
+     "summary_th": "บทความความเห็นของ Sarah Temkin ว่าการวิจัยสุขภาพผู้หญิงต้องการมากกว่าการยอมรับว่าถูกละเลย",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "women's health",
+      "research"
+     ],
+     "entities": [
+      "Sarah Temkin"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "14baa96b9f63",
@@ -4127,7 +4731,16 @@
      "link": "https://medicalxpress.com/news/2026-12-fruit-flies-explore-enzymes.html",
      "source": "Medical Xpress",
      "published": 1798124404,
-     "text": "Sleep is a fundamental biological process that helps maintain normal brain function and overall health. Although its regulation involves complex interactions between the brain, hormones and other physiological systems, growing evidence suggests that cellular metabolism also plays an important role. Metabolic processes provide cells with the energy and molecular resources they need to function, and thus they also influence the neural circuits responsible for sleep and wakefulness."
+     "text": "Sleep is a fundamental biological process that helps maintain normal brain function and overall health. Although its regulation involves complex interactions between the brain, hormones and other physiological systems, growing evidence suggests that cellular metabolism also plays an important role. Metabolic processes provide cells with the energy and molecular resources they need to function, and thus they also influence the neural circuits responsible for sleep and wakefulness.",
+     "summary_th": "งานวิจัยใช้แมลงหวี่ศึกษาว่าเอนไซม์อาจควบคุมการนอนหลับได้อย่างไร โดยเชื่อว่าการเผาผลาญของเซลล์มีบทบาท",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "sleep",
+      "research"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "11323343acde",
@@ -4135,7 +4748,19 @@
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX0xVU0VvMnAyUEhvR0toem10QVV3dlZDbXhRWE84aTQ1b2xLazFNQUJxb1JuZzlHak5DcW9Cck5HaW9NdmZLZEdCRWc3S3hYWi1YTW50WGtHWmhGLTNNN0F5dEFrVzVuZzgzSzlrZ1V6NFY3UnUzeGhESE1PRGRlXzFOOUlfejA?oc=5",
      "source": "CT Insider",
      "published": 1798124404,
-     "text": "First multi-cancer blood test wins FDA approval, but doctors urge caution CT Insider"
+     "text": "First multi-cancer blood test wins FDA approval, but doctors urge caution CT Insider",
+     "summary_th": "FDA อนุมัติการตรวจเลือดหาหลายชนิดมะเร็งเป็นครั้งแรก แต่แพทย์บางส่วนเตือนให้ระวัง",
+     "importance": 3,
+     "numbers": [],
+     "tags": [
+      "fda",
+      "diagnostics",
+      "cancer"
+     ],
+     "entities": [
+      "FDA"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "4e7c7553d1db",
@@ -4143,7 +4768,19 @@
      "link": "https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/",
      "source": "STAT News",
      "published": 1798104600,
-     "text": "Wyden is teaming up with Sanders to push for a much larger government role in health care."
+     "text": "Wyden is teaming up with Sanders to push for a much larger government role in health care.",
+     "summary_th": "Ron Wyden จับมือกับ Sanders ผลักดันบทบาทภาครัฐในระบบสุขภาพให้มากขึ้น และมีการเปลี่ยนท่าทีเรื่อง Medicare for All",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "medicare",
+      "health policy"
+     ],
+     "entities": [
+      "Ron Wyden",
+      "Sanders"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "6d1c4572cf6a",
@@ -4151,7 +4788,19 @@
      "link": "https://medicalxpress.com/news/2026-12-heard-app-dj-vu.html",
      "source": "Medical Xpress",
      "published": 1798122003,
-     "text": "Researchers from the University of St Andrews have launched a new app that aims to gather data for the largest-ever study of déjà vu. DejaSeer invites users to quickly and easily share their experiences of the phenomenon, as well as those tip-of-the-tongue moments of memory lapse. The app will then predict when a user might next experience déjà vu."
+     "text": "Researchers from the University of St Andrews have launched a new app that aims to gather data for the largest-ever study of déjà vu. DejaSeer invites users to quickly and easily share their experiences of the phenomenon, as well as those tip-of-the-tongue moments of memory lapse. The app will then predict when a user might next experience déjà vu.",
+     "summary_th": "มหาวิทยาลัย St Andrews เปิดแอป DejaSeer เพื่อเก็บข้อมูลประสบการณ์ déjà vu ให้งานวิจัยใหญ่ที่สุด และแอปจะคาดการณ์ช่วงที่ผู้ใช้อาจเจอ déjà vu ครั้งต่อไป",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "neuroscience",
+      "app"
+     ],
+     "entities": [
+      "University of St Andrews",
+      "DejaSeer"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "5e1518a3f328",
@@ -4159,7 +4808,15 @@
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbmRNdTNRRHRJNkxjOHdSd3J6NnZQcC1tUE5BaHpLUVRtSlRKdmtGc2xRbkVBdk93dklLaWpYd3RiTTNZdDlDMUR0ZmhBMkxxSlU5OUU0V2x5Wk9oVW1ubkVKbUZGZUFJd3pLSEdlNUZHS3pVM3lOcjZBR05KT0Q5MW1LaFRqOHlhRTJoRjhHZlNpY3hLa2s5T09KeUQ0RjQ4QzR4d1NOVWY5azdsYk9Z?oc=5",
      "source": "Benzinga",
      "published": 1798123896,
-     "text": "Alpha Buying: Paying Close to What Biotech's Smartest Money Paid Benzinga"
+     "text": "Alpha Buying: Paying Close to What Biotech's Smartest Money Paid Benzinga",
+     "summary_th": "บทความระบุว่านักลงทุนซื้อหุ้นไบโอเทคในราคาใกล้เคียงกับที่นักลงทุนที่ฉลาดที่สุดจ่าย (ความเห็นในบทความ)",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "biotech stocks"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "53b6364a61c6",
@@ -4167,7 +4824,16 @@
      "link": "https://medicalxpress.com/news/2026-12-pupil-size-lapses-older-adults.html",
      "source": "Medical Xpress",
      "published": 1798122001,
-     "text": "Samuel Smith and Daniel Polley of the Eaton-Peabody Laboratories and Department of Otolaryngology at Mass General Brigham are the lead and senior authors of a paper published in The Journal of Neuroscience titled \"Arousal state fluctuations destabilize speech intelligibility in older adults.\""
+     "text": "Samuel Smith and Daniel Polley of the Eaton-Peabody Laboratories and Department of Otolaryngology at Mass General Brigham are the lead and senior authors of a paper published in The Journal of Neuroscience titled \"Arousal state fluctuations destabilize speech intelligibility in older adults.\"",
+     "summary_th": "งานวิจัยพบว่าขนาดรูม่านตาช่วยคาดการณ์ช่วงที่ผู้สูงอายุฟังเสียงพูดไม่เข้าใจได้",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "hearing",
+      "aging"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "e4612677b6ce",
@@ -4175,7 +4841,19 @@
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLXNXVllDc05QMHpTX3Y5UWZkWkN3U2w3YWNBUFlUN196WjVnaW5IVF96UVpRSDQ1NU90Y2JmNjBEZmNOZ3FpODhOVVA5QVphX093alBmQVEyS0kxQVBDalRfblcydERPZU9sMFJPbUdnSTl6TUE2YktNXzYtbXNVSzBhUzFSTTA0aTNwUlBuSHBKaW1vQjF0SjlSRnNvUm5GSW5GUEl4TnUteDZDOTJXbThpdFdSVUVseVNBTi1Xalg3OW9GUGJv0gHMAUFVX3lxTFBCMVRvRWpwZnJWM05mUVFzVlBKcF81OU9jb1NWRnZVNkNSRzJyQ1hQRG9hTm5Ra1ktX0VXbHNOOG1jdjVNdE5fTjJLcGRqbnAwSGJ0S00wZ1JjOVpiUXNia2ZKV1pTX0F4N21sQzJITDNmcmtPYmR4czRSTHR5SFVISlByaURocDE2VF9Kck1WNmJQZTk4aG1GeW1OM0hTbUVmLURaazgyZUY4NVo2UEJKcnZyRFpJbjBvUkp0MUVzOUFkQTg4ZHBvMzRndQ?oc=5",
      "source": "cfo.economictimes.indiatimes.com",
      "published": 1798123164,
-     "text": "Bharat Biotech names Rajesh Sharma as chief financial officer cfo.economictimes.indiatimes.com"
+     "text": "Bharat Biotech names Rajesh Sharma as chief financial officer cfo.economictimes.indiatimes.com",
+     "summary_th": "Bharat Biotech แต่งตั้ง Rajesh Sharma เป็นซีเอฟโอ (chief financial officer)",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "executive appointment",
+      "biotech"
+     ],
+     "entities": [
+      "Bharat Biotech",
+      "Rajesh Sharma"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "6c7e7a6c2297",
@@ -4183,7 +4861,18 @@
      "link": "https://medicalxpress.com/news/2026-12-australians-poo-saliva-dna.html",
      "source": "Medical Xpress",
      "published": 1798120801,
-     "text": "The good news is that if bowel cancer is found early through a screening test, 95% of people survive."
+     "text": "The good news is that if bowel cancer is found early through a screening test, 95% of people survive.",
+     "summary_th": "งานวิจัยพบว่าชาวออสเตรเลียจำนวนมากอาจหลีกเลี่ยงการตรวจอุจจาระ และการตรวจ DNA จากน้ำลายอาจช่วยเพิ่มการเข้าตรวจได้ โดยมะเร็งลำไส้ที่พบเร็วมีผู้ป่วยรอดชีวิต 95%",
+     "importance": 1,
+     "numbers": [
+      "95%"
+     ],
+     "tags": [
+      "bowel cancer",
+      "screening"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "4e5549de279d",
@@ -4191,7 +4880,20 @@
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVWFrRGFBc3lqV2RnQ0U1T19SYzQwSk5tMnB6VkE2bjQ3V0hUa2VFUmNnS21iV0ZUT3lsNnJIbDdJc1RoUXl6X2pqdTZkOGJsNy1QZHB3SWJGcExaMjVGZF82ZXJZUWE2YzFrY3dGc19sVWVvNE96dFZqUXVhXzlLclJiNmF1d2NWaGU4c295ZHdnZThDeHpkMFd5LTR5SWpvdU1LemJfaVMyRHY1SzVwMGhpb1loY0QtVU52aFkwSTNfSEtINEHSAcwBQVVfeXFMTmZ0cTdxZnhWMGViZ2JVVkpVRE1STXc1Mzk5ODE3a1FSZmc3N0t0OEV5QThXekhLTC1TRU5GcmlaS0lob1BxdkZ6aU5FQ0JxVmYxVzctbE4yZjZ6aGt2WUNlTVpGa0RDWnpfMWktdU02TGxWRWNRcnc3aFAyZUV1VWlralJSSDdJR2trakRpOWVvLVE0WFJKLUU3bGFkM0JWalpkWktsOE1zY3pKOWRIODU2VTZXZVVlamktQXh3dWw2Qmd4WEVZLUo3cjFW?oc=5",
      "source": "BusinessLine",
      "published": 1798122361,
-     "text": "Baanganga Gold, Vardaan Biotech secure SEBI's nod to launch IPOs BusinessLine"
+     "text": "Baanganga Gold, Vardaan Biotech secure SEBI's nod to launch IPOs BusinessLine",
+     "summary_th": "Baanganga Gold และ Vardaan Biotech ได้รับไฟเขียวจาก SEBI ให้เปิดขาย IPO",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "ipo",
+      "india"
+     ],
+     "entities": [
+      "Baanganga Gold",
+      "Vardaan Biotech",
+      "SEBI"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "9c7561e6a8b9",
@@ -4199,7 +4901,15 @@
      "link": "https://medicalxpress.com/news/2026-12-multicomponent-workplace-physical.html",
      "source": "Medical Xpress",
      "published": 1798119601,
-     "text": "As office-based and hybrid work arrangements have become increasingly common, insufficient physical activity has emerged as a significant health concern among workers. It is linked not only to a higher risk of chronic diseases but also to greater psychological stress and reduced work performance. Although workplaces are important settings for promoting physical activity, some interventions require equipment such as standing desks that can impose significant financial and operational burdens on organizations. Furthermore, large-scale studies evaluating workplace physical activity interventions using objective measures remain limited in Japan."
+     "text": "As office-based and hybrid work arrangements have become increasingly common, insufficient physical activity has emerged as a significant health concern among workers. It is linked not only to a higher risk of chronic diseases but also to greater psychological stress and reduced work performance. Although workplaces are important settings for promoting physical activity, some interventions require equipment such as standing desks that can impose significant financial and operational burdens on organizations. Furthermore, large-scale studies evaluating workplace physical activity interventions using objective measures remain limited in Japan.",
+     "summary_th": "งานวิจัยพัฒนาโปรแกรมที่ทำงานราคาถูกเพื่อส่งเสริมการเคลื่อนไหวร่างกายของพนักงานออฟฟิศและพนักงานไฮบริด",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "workplace health"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "31f2a17d1aa4",
@@ -4207,7 +4917,17 @@
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2Yl9aams4TEtaMUp0Yk1JdlJwMmJfQS0wcnNtaVZaZEVFYW5KWWtLd0U1NWJGdjBERDVXQXMyS2VlaW1Tai1pUkJLS205dWNNcDlPN0VZUW1SRnJsMTN3OVItYWxtTkw4N3JjWU8wMDczSzdvRlJQRDl2SU4?oc=5",
      "source": "TradingView",
      "published": 1798122300,
-     "text": "AFC Agro Biotech Ltd. Market Cap – DSEBD:AFCAGRO TradingView"
+     "text": "AFC Agro Biotech Ltd. Market Cap – DSEBD:AFCAGRO TradingView",
+     "summary_th": "หน้าข้อมูลมูลค่าตลาดของ AFC Agro Biotech (DSEBD:AFCAGRO) ไม่มีเนื้อหาข่าว",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "market cap"
+     ],
+     "entities": [
+      "AFC Agro Biotech"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "3241d127d333",
@@ -4215,7 +4935,18 @@
      "link": "https://medicalxpress.com/news/2026-12-gift-volunteering-ways.html",
      "source": "Medical Xpress",
      "published": 1798118401,
-     "text": "As many Australians prepare to give back to their communities this Christmas, new research from Flinders University has found that volunteering can offer older people friendship, purpose and a stronger sense of belonging."
+     "text": "As many Australians prepare to give back to their communities this Christmas, new research from Flinders University has found that volunteering can offer older people friendship, purpose and a stronger sense of belonging.",
+     "summary_th": "งานวิจัยจาก Flinders University พบว่าการเป็นอาสาสมัครช่วยให้ผู้สูงอายุมีมิตรภาพ จุดมุ่งหมาย และความรู้สึกเป็นส่วนหนึ่งมากขึ้น",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "volunteering",
+      "aging"
+     ],
+     "entities": [
+      "Flinders University"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "2ca2110524a2",
@@ -4223,7 +4954,19 @@
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS2NaeHJ4NFotOWlwUzdxaGxpZmlhYk56OUp4OFd5YW8tM29NVFRpVkVlb0NUYXl3SnpwaDJzN183OFM3Y183bUh2X0t0YmRvWlRtWHRWcEZYVDhiLUU0aV8wWFdydGFiMVQ0RkpNOVoxOHJoUEtHTU44bWQxd3FMb3ZZOEFvVlE2WWhzb05uWlN4VjNTMnQyTmd6RHA3eHd2Q0ZaM0VHMXhtbnlEU0M0S2FINmpqWmRhUUg2Wi1FY0QxSGpjWHVfV01zQldGTE40bHJv?oc=5",
      "source": "Benzinga",
      "published": 1798120383,
-     "text": "Disc Medicine Takes Another Shot at FDA Approval With Promising Rare Blood Disorder Pill Benzinga"
+     "text": "Disc Medicine Takes Another Shot at FDA Approval With Promising Rare Blood Disorder Pill Benzinga",
+     "summary_th": "Disc Medicine ยื่นขอ FDA อนุมัติยาเม็ดสำหรับโรคเลือดหายากอีกครั้ง ข่าวระบุว่าเป็นยาที่มีแนวโน้มดี",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "fda",
+      "rare blood disease"
+     ],
+     "entities": [
+      "Disc Medicine",
+      "FDA"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "276bd9926677",
@@ -4231,7 +4974,16 @@
      "link": "https://medicalxpress.com/news/2026-12-affects-mood-energy-architecture-brain.html",
      "source": "Medical Xpress",
      "published": 1798117202,
-     "text": "Imagine a cramped, humid bedroom or an old, dark office with stale air and flickering lights. Over time, such surroundings can quietly work against you, leaving you stressed, fatigued, demotivated or unable to focus."
+     "text": "Imagine a cramped, humid bedroom or an old, dark office with stale air and flickering lights. Over time, such surroundings can quietly work against you, leaving you stressed, fatigued, demotivated or unable to focus.",
+     "summary_th": "บทความเชื่อมโยงการออกแบบอาคารกับอารมณ์และพลังงาน โดยนำแนวคิดจากวิทยาศาสตร์สมองมาใช้",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "architecture",
+      "wellbeing"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "86d7ff4f356c",
@@ -4239,7 +4991,19 @@
      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQLWh0R1l3elZtTXFUSXlPRU4tMmJKcU9lOExjeU4zSjN0Q2JRV0lIRGsxLW5QbVBocDJiMlpkMUVocVZfS1k4U0NwNGRXZENPdmoxdWJ3Zk02MFcyOE50TTluaVE2cWVlMThQR3dQZnJIdE5rekFTQ0xEc3RYbDFIREVmUG1MaGJCSjN3UW1iVy1ESnQtVWJBVE8wSy1kNUkybTR5WTJ1MV8taU5Sa3V0RzRicHlsTHlySVdvYXB1RVRjOHhzckZiTnhPblVxblpEa2h6S1VVN3pVS0xjMGY5SE5tQjZBSFRzU19GQ0YycFFtT3MtbGRTZE9Hd1Q?oc=5",
      "source": "BioSpectrum Asia",
      "published": 1798119136,
-     "text": "Taiwan's Medigen Vaccine Biologics to fund and conduct Ph 2 clinical trial of Vaxart's oral norovirus vaccine candidate BioSpectrum Asia"
+     "text": "Taiwan's Medigen Vaccine Biologics to fund and conduct Ph 2 clinical trial of Vaxart's oral norovirus vaccine candidate BioSpectrum Asia",
+     "summary_th": "Medigen Vaccine Biologics ของไต้หวันจะระดมทุนและดำเนินการทดลองระยะที่ 2 ของวัคซีนนอโรไวรัสชนิดรับประทานของ Vaxart",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "vaccine",
+      "clinical trial"
+     ],
+     "entities": [
+      "Medigen Vaccine Biologics",
+      "Vaxart"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "25170d1b4d8f",
@@ -4247,7 +5011,18 @@
      "link": "https://medicalxpress.com/news/2026-12-gut-bacteria-linked-cognitive-function.html",
      "source": "Medical Xpress",
      "published": 1798116003,
-     "text": "Ever had butterflies in your stomach when nervous or had a strong gut feeling about a person or situation? While our idioms have long hinted at a connection between the gut and the brain, it's only in the past decade that scientists have begun to seriously investigate how the microbes in our gut impact our brain's health."
+     "text": "Ever had butterflies in your stomach when nervous or had a strong gut feeling about a person or situation? While our idioms have long hinted at a connection between the gut and the brain, it's only in the past decade that scientists have begun to seriously investigate how the microbes in our gut impact our brain's health.",
+     "summary_th": "งานวิจัยพบความเชื่อมโยงระหว่างแบคทีเรียในลำไส้กับการทำงานด้านการรับรู้ในผู้สูงอายุที่โอกินาวา",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "gut microbiome",
+      "cognition"
+     ],
+     "entities": [
+      "Okinawa"
+     ],
+     "model": "claude/routine"
     }
    ]
   }
