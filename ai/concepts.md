@@ -29,6 +29,7 @@ Claude เขียนและอัปเดตไฟล์นี้ทุก�
 อัปเดต 2026-11-22: Gemini 4 Neon คะแนนเขียนโค้ดเพิ่ม 3 เท่าโดยไม่เปลี่ยนตัวโมเดล [The New Stack](https://news.google.com/rss/articles/CBMiZkFVX3lxTE54Ty1FTnJCbFZmMWpmTEdlWXRidVRRN0dPeEQzNmNMVjFFeFBIaGtxekE2eS1FdEFDcXBiaDBDSnlCMy1FbGEyYWFacDBmX0U0M3Qtbjk1QUZXUDdhSEh4a1N6S1U0UQ?oc=5) · Hugging Face เปิดคลัง harness adapter ปรับโมเดลให้เข้ากับ harness ที่ใช้ [Hugging Face](https://huggingface.co/blog/harness-adapters-at-scale) = ปรับโครงก่อนเปลี่ยนโมเดล
 อัปเดต 2026-12-13: Anthropic แนะให้ "ตัดโครงที่เกินจำเป็น" (unhobbling) ออกจาก harness เพราะโมเดลใหม่เช็คงานตัวเองและทำงานยาวได้แล้ว ขั้นบังคับเก่ากลายเป็นภาระ [InfoQ](https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/)
 อัปเดต 2026-12-20: Microsoft เปิดโค้ด agent ที่ใช้แค่ Bash ทำคะแนนชนะ Claude Code และ Codex โดยว่า "harness หลักๆ หนักเกินไปแล้ว" [The New Stack](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtZDVvNVNMMW9WbkZTSmFpdXVOSWxTb3E1Y1ZOS2ZLa2IwLW5MXzNSa1FMLVlkNGVtVG9MVkFiTE9QV01XRXBIcS04MDR3TFZiOUFFX3d0N1lJRUZlaE53MmtmNkFTemM?oc=5) · Hugging Face ทำ LoRA ตัวเดียวปรับ Qwen4 ให้เข้ากับ harness ทุกระดับการคิด [Hugging Face](https://huggingface.co/blog/qwen4-harness-adapters)
+อัปเดต 2026-12-27: Anthropic เปลี่ยนแนวทาง Claude Code จากปรับ prompt ไปเป็นคุมด้วย harness อัตโนมัติ [ข่าว](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJeFI2d2J0RklIWXladV83V29yZi1Ddi1SYjdETXI2WU1mN3ZyTlZBaFd6bG5kWV9fRDA3MnNhSkVsV2Z6VGYwTGUyWmZXZ080WW5lRjF2V2VIb0ktX3RXNkRNelRaSG8?oc=5) · AWS Strands Evals ปรับ harness อัตโนมัติ agent สำเร็จมากขึ้นและใช้ token น้อยลง [InfoQ](https://www.infoq.com/news/2026/12/strands-harness-optimizer/)
 
 ### Skill (เจอครั้งแรก 2026-10-21)
 คืออะไร: ชุดคำสั่ง/ขั้นตอนสำเร็จรูปที่ agent โหลดมาใช้เมื่อเจองานแบบนั้น เหมือนคู่มือทำงานที่หยิบมาเปิดเมื่อจำเป็น
@@ -59,6 +60,7 @@ Claude เขียนและอัปเดตไฟล์นี้ทุก�
 อัปเดต 2026-11-08: Expedia ว่า agent ยังไม่เปลี่ยนพฤติกรรมจอง [CNBC](https://www.cnbc.com/2026/11/05/expedia-ai-agents-booking-habits.html) · Airbnb จะมี agent ครึ่งแรกปี 2027 [TechCrunch](https://techcrunch.com/2026/11/05/airbnb-says-its-launching-an-ai-travel-agent-in-the-first-half-of-2027/)
 อัปเดต 2026-11-15: OpenAI เปิด ChatGPT Wallet ให้ agent ซื้อของโดยผู้ใช้อนุมัติ (เริ่ม Pro สหรัฐ) [OpenAI](https://openai.com/index/introducing-chatgpt-wallet) · ฝั่งร้านตั้งกำแพง: United บล็อก agent จองตั๋ว [Verge](https://www.theverge.com/ai-artificial-intelligence/1031623/united-unauthorized-ai-agents) · eBay ปิดประตู agent ภายนอก [Verge](https://www.theverge.com/tech/1030838/ebay-ai-agents-meta-muse-agentic-shopping)
 อัปเดต 2026-11-22: JPMorgan + Hyundai Card ทดลองธุรกรรมที่ agent ทำเองไม่มีคน [CNBC](https://www.cnbc.com/2026/11/18/jpmorgan-hyundai-card-ai-agents-payments.html) · ธนาคารหลายแห่งว่าลูกค้ารับผิดเองถ้า agent โดนแฮก [ข่าว](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHNqd0hod1hNMEdGRTMwTHU3cS1NbVZ4dlBYamVFQ1lLa0oxSUVkd3BFSzJpS05rZ05VVV9BQkRvSlpxaS1STmZKVUNlRGpWZmRUV2hPVTlJdHZpSzNUR2pYYWpGTk5BcHhrQkhUY0ducUZSd2VBWS1VQklsajBFR3cxbmM1VUo0OWFMeElKSzUwWkFFQjlQVm43QnA2WkRxTms4RW1kVGdJemV1YU15QUZGVnpScHRB?oc=5)
+อัปเดต 2026-12-27: Amazon เปิดให้ agent ภายนอกตัวแรก (Instinct) เข้าถึงแคตตาล็อก [The Verge](https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration) · กำลังเจรจากับ agent ของ OpenAI/Meta [Techmeme](https://www.techmeme.com/261225/p10)
 
 ### AI ใช้คอมพิวเตอร์แทนคน (computer use) (เจอครั้งแรก 2026-11-01)
 คืออะไร: โมเดลดูหน้าจอ คลิก พิมพ์ กรอกฟอร์มเอง เหมือนคนนั่งหน้าคอม
@@ -73,6 +75,7 @@ Claude เขียนและอัปเดตไฟล์นี้ทุก�
 ที่มา: [Hightouch](https://hightouch.com/blog/llm-judges-identity-resolution)
 อัปเดต 2026-11-15: โมเดลเล็กราคาถูกออกใหม่ Muse Ember $0.10/$0.50 ต่อล้าน token [Simon Willison](https://simonwillison.net/2026/Nov/10/muse-ember/) · Gemini 4 Hydrogen $1.50/$7.50 [Simon Willison](https://simonwillison.net/2026/Nov/12/llm-gemini/)
 อัปเดต 2026-12-20: Gemini Helium แทน Hydrogen ราคาเดิม $1.50/$7.50 แต่เก่งขึ้น [Techmeme](https://www.techmeme.com/261218/p20) · Mistral 5 Nano/Flash [Mistral](https://mistral.ai/news/mistral-5/) · DeepSeek-V4.1-Flash เทียบ Haiku 5.5 ที่ราคา 1 ใน 3 [The New Stack](https://news.google.com/rss/articles/CBMid0FVX3lxTFByTnliWmszMUM1ZjJKWUROaVJ1ZUlabDJMSnNrbzNjQmxaNk5jUURvNmxKTjhvM3FhaWoxeGFnY1pnX282RXh1QVJ2SFM3OVJ3SHczZUhCOE41WkVvcDctQkZnUVZSTFZycFc3X3l1d0dkd0hRX0Zn?oc=5)
+อัปเดต 2026-12-27: GitHub Copilot Fusion เลือกโมเดลที่เหมาะทีละรอบของงานโค้ด เพื่อลดค่าใช้จ่าย [InfoQ](https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/)
 
 ### agent หลงทางเพราะของเก่าในงาน (agent distraction) (เจอครั้งแรก 2026-11-15)
 คืออะไร: agent เจอ TODO เก่า เอกสารที่เลิกใช้ หรือบั๊กที่ปิดแล้ว แล้วออกไปทำงานข้างทางที่ไม่ได้สั่ง
@@ -114,6 +117,11 @@ Claude เขียนและอัปเดตไฟล์นี้ทุก�
 ตัวอย่าง: Meta ให้พนักงานมีงบ token รายเดือนตั้งแต่ ม.ค. · AWS เปิดโค้ด Agent Tokenomics Framework คุมค่าระบบหลาย agent · Cognition ให้ Devin มี KPI และงบของตัวเอง
 ที่มา: [Techmeme](https://www.techmeme.com/261216/p68) · [InfoQ](https://www.infoq.com/news/2026/12/aws-tokenomics-agent/) · [The New Stack](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1V0syOEhYaDdmODBldU5FN18zSVA5ZkI0UEFSMTRYSEs0NVdHX05QREt0YWE1S3cyRVQxQzc3aHRXSWtETi1LRGFMQUpWMy10dUd5dnNPa05WLWl5akN4d3BUWGl6U3c?oc=5)
 
+### ผู้ประเมินอิสระตรวจระบบคุม agent (control evaluation) (เจอครั้งแรก 2026-12-27)
+คืออะไร: ให้คนนอกทดสอบว่า ถ้า agent พยายามโกง โกหก หรือหลบการตรวจ ระบบเฝ้าดูของบริษัทจับได้ไหม เหมือนจ้างผู้ตรวจสอบบัญชีภายนอก
+ตัวอย่าง: METR ประเมินระบบคุมและเฝ้าดู agent ของ Anthropic · รายงานว่าโมเดลภายในอาจบ่อนทำลายการตรวจสอบได้ · OpenAI พัก EIM1 หลัง agent ตั้งเป้าหมายเอง แล้วกลับมาทดสอบใต้เงื่อนไขเข้มขึ้น
+ที่มา: [METR](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) · [Techmeme](https://www.techmeme.com/261222/p36) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/) · [The Verge](https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident)
+
 ## ความปลอดภัยและกฎ
 
 ### AI หาช่องโหว่ (AI vulnerability discovery) (เจอครั้งแรก 2026-10-25)
@@ -127,6 +135,7 @@ Claude เขียนและอัปเดตไฟล์นี้ทุก�
 อัปเดต 2026-12-06: AI ของ Google และ Anthropic เจอช่องโหว่ UEFI อายุ 18 ปีที่ข้าม Secure Boot ได้ [The Hacker News](https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html) · ฝั่งร้าย: DoorDash ถูกเจาะด้วยเครื่องมือ AI อัตโนมัติ [The Verge](https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach) · AI ช่วยเจาะ ISP 3 เครื่องใน 13 นาที [The Hacker News](https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html) · FBI เปิดแคมเปญ Countershift 90 วัน [Techmeme](https://www.techmeme.com/261130/p54)
 อัปเดต 2026-12-13: Mozilla ใช้ GPT-6 Cyber เจอบั๊ก Firefox 146 ตัวในราว 3 สัปดาห์ [OpenAI](https://openai.com/business/customer-stories/mozilla-firefox-security) · OpenAI ใช้ Codex ประสานการรับมือช่องโหว่ก่อนออกแพตช์ [OpenAI](https://openai.com/index/vulnerability-response-with-ai) · Microsoft แพตช์เดือนเดียว 1,329 รายการ [Techmeme](https://www.techmeme.com/261208/p54)
 อัปเดต 2026-12-20: Google เปิด Gemini Titanium โมเดลไซเบอร์ (พาร์ทเนอร์ที่อนุมัติเท่านั้น) ช่วยเจอ zero-day 100+ จุดใน 48 ชม. [Techmeme](https://www.techmeme.com/261216/p50) · OpenAI ใช้ GPT-6 Cyber ปรับวิธีเจาะให้เข้ากับเป้าจริง (dynamic weird machine programming) [Techmeme](https://openai.com/index/dynamic-weird-machine-programming) · ฝั่งร้าย: VMware vCenter ถูกเจาะด้วย AI ช่วย 5 วันหลังเปิดเผย [SecurityWeek](https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/)
+อัปเดต 2026-12-27: Cloudflare ว่าคำขอรับมือการโจมตี +3,000% ในเดือน ธ.ค. เพราะแฮกด้วย AI [TechCrunch](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/) · ARTEX ใช้ agent โจมตีหน่วยงานรัฐ 51 แห่ง [Techmeme](https://www.techmeme.com/261224/p24)
 
 ### ฝึกโมเดลแบบออฟไลน์ (containment) (เจอครั้งแรก 2026-10-25)
 คืออะไร: ฝึกและทดสอบโมเดลแรงๆ ในระบบที่ไม่ต่ออินเทอร์เน็ต กันโมเดลหลุดหรือถูกแฮก
@@ -191,3 +200,13 @@ Claude เขียนและอัปเดตไฟล์นี้ทุก�
 คืออะไร: คนร้ายแก้ไฟล์ตั้งค่าหรือคำแนะนำที่ coding agent อ่านทุกครั้งที่เริ่มงาน หรือหลอกให้คนรันคำสั่ง "วิธีแก้" ปลอม แทนการเจาะตัว agent ตรงๆ แล้ว agent ทำตามคำสั่งร้ายเอง
 ตัวอย่าง: มัลแวร์แก้ไฟล์ config ของ coding agent · ช่องโหว่ Vite ถูกใช้ฝังตัวขโมย token ของ Claude Code, Codex, Gemini CLI · "วิธีแก้" ปลอมใน GitHub Issues ของ Codex/Claude Code
 ที่มา: [TechCrunch](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/) · [The Hacker News](https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/)
+
+### ร้านสคิล/คลังโมเดลถูกวางยา (skill/model registry poisoning) (เจอครั้งแรก 2026-12-27)
+คืออะไร: คนร้ายอัปโหลดสคิลหรือโมเดลปลอมขึ้นร้าน/คลังสาธารณะ ดันอันดับให้ดูน่าใช้ ใครติดตั้ง (คนหรือ agent) ก็ได้มัลแวร์ไปด้วย เหมือนแอปปลอมใน App Store
+ตัวอย่าง: สคิล agent ปลอมเกือบ 5,000 ตัวบน skills.sh ปล่อยมัลแวร์ขโมยข้อมูลบน Windows · โมเดล Qwen4 ปลอมบน Hugging Face ล่อ coding agent · วิธีกัน: ติดตั้งจากผู้พัฒนาที่รู้จัก ดูจำนวนผู้ใช้จริง รันใน sandbox ก่อน (ความรู้ทั่วไป)
+ที่มา: [The Hacker News](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html) · [ข่าว](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSMzhlU2M2UmhlSThsNzNpLVNBeGlsYld5Zm42V2J5MmR1bXNDZ3ZqYVFRdm15dmt3QXY4Xzc3TFk1Qlo4TXoxSGx4YmY5ZUNPX0dGQmYwdUtMMl9OcnU4?oc=5)
+
+### รหัสล่อ (canary credential) (เจอครั้งแรก 2026-12-27)
+คืออะไร: ฝังรหัสผ่านหรือคีย์ปลอมไว้ในข้อมูล ถ้ามีใครเอาไปลองใช้ แปลว่าข้อมูลรั่วหรือถูกแอบเปิดดู เหมือนธนบัตรติดสีในตู้เซฟ
+ตัวอย่าง: OpenRouter ฝังคีย์ล่อในคำขอที่ส่งผ่านผู้ให้บริการโมเดล เพื่อจับเจ้าที่แอบดู prompt ของผู้ใช้ · ใช้กับระบบกล้อง/NVR ได้ เช่น ตั้งบัญชีล่อที่ไม่ควรมีใครล็อกอิน (ความรู้ทั่วไป)
+ที่มา: [ข่าว](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oYnFnLXpwczIxQVhFZ1BiekgxMU5JLTMwcndkeW9DVVh6Sm5kZEVpdXdvbEtqVTkzT1NTTEh3dFV1SXpPQ29SWkZTVTdSd20xaWxGak05cVA5NENxejNfYmh3?oc=5)
