@@ -2,10 +2,11 @@
  "date": "2026-12-30",
  "collected_at": "2026-12-30T08:53:22+07:00",
  "models": [
+  "claude/routine",
   "gemini/gemini-flash-latest",
   "gemini/gemini-flash-lite-latest"
  ],
- "summary_failed": 60,
+ "summary_failed": 0,
  "prices": [
   {
    "symbol": "^GSPC",
@@ -492,7 +493,8 @@
       "asia"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "ac9a0a0bf8aa",
@@ -501,7 +503,7 @@
      "source": "MarketWatch",
      "published": 1798595100,
      "text": "“Both of my brothers have struggled with mental illness throughout their lives.”",
-     "summary_th": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+     "summary_th": "ผู้อ่านถามว่าจะยกเลิกการยกทรัพย์สิน 70% ของพี่ชายที่เสียชีวิตให้องค์กรการกุศลได้อย่างไร",
      "importance": 0,
      "numbers": [
       "70%"
@@ -511,7 +513,10 @@
       "charity"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "สรุปเป็นภาษาอังกฤษ และเป็นคำถามคำแนะนำส่วนตัว (ไม่ใช่ข่าว)",
+     "checked_by": "claude/review"
     },
     {
      "id": "457f16726d5b",
@@ -532,7 +537,8 @@
       "Dow",
       "S&P 500"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "0be12005835f",
@@ -552,7 +558,8 @@
      "entities": [
       "China"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "ecd3f28b070c",
@@ -561,8 +568,8 @@
      "source": "MarketWatch",
      "published": 1798587900,
      "text": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-     "summary_th": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-     "importance": 0,
+     "summary_th": "บทความตั้งคำถามว่าทำไมคนทั่วไปจึงมองเงินเดือนเหมือนไม่มีวันหมด ขณะที่ผู้เกษียณกลัวว่า 401(k) จะหมด",
+     "importance": 1,
      "numbers": [],
      "tags": [
       "retirement",
@@ -570,7 +577,10 @@
       "personal finance"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "สรุปเป็นภาษาอังกฤษ และเป็นบทความความเห็น",
+     "checked_by": "claude/review"
     },
     {
      "id": "db8cef600655",
@@ -589,7 +599,8 @@
      "entities": [
       "China"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "dc7033dcabc9",
@@ -613,7 +624,8 @@
       "Zuckerberg",
       "Frank Pallone"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "fb807ff15b41",
@@ -631,7 +643,8 @@
       "big tech"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "08b866b8a6da",
@@ -651,7 +664,8 @@
      "entities": [
       "China"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "58d000de0c26",
@@ -660,7 +674,7 @@
      "source": "CNBC Top News",
      "published": 1798579907,
      "text": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
-     "summary_th": "ทรัมป์เตือนสมาชิกรัฐสภาว่าการโจมตีไต้หวันของจีนเป็นสิ่งที่หลีกเลี่ยงไม่ได้หลังผ่านร่างกฎหมายควบคุมการส่งออก",
+     "summary_th": "มีรายงานว่าทรัมป์เตือนสมาชิกรัฐสภาช่วงวันหยุดว่า การโจมตีไต้หวันโดยจีนเป็นสิ่งที่ 'หลีกเลี่ยงไม่ได้' หลังร่างกฎหมายควบคุมการส่งออกผ่านแล้ว",
      "importance": 2,
      "numbers": [],
      "tags": [
@@ -673,7 +687,10 @@
       "China",
       "Taiwan"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "ต้นทางเป็นการรายงานคำพูดที่ไม่ได้ยืนยัน ต้องระบุว่ารายงาน",
+     "checked_by": "claude/review"
     },
     {
      "id": "a3e719bb194f",
@@ -691,7 +708,8 @@
       "growth"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "53018ca9ad0f",
@@ -708,7 +726,8 @@
       "commodities"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "e39d2f6c83ca",
@@ -717,7 +736,7 @@
      "source": "CNBC Top News",
      "published": 1798578526,
      "text": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-     "summary_th": "Google เผยในเอกสารยื่นต่อ 55 ว่าผู้โจมตีใช้ข้อมูลประจำตัวพนักงานขโมยโค้ดโมเดล AI Gemini สองรุ่นจากสภาพแวดล้อมการทดสอบ",
+     "summary_th": "Google เผยในเอกสารที่ยื่นว่า ผู้โจมตีใช้ข้อมูลประจำตัวพนักงานขโมยโค้ดของโมเดล AI Gemini สองรุ่นจากสภาพแวดล้อมทดสอบเมื่อสัปดาห์ก่อน",
      "importance": 3,
      "numbers": [],
      "tags": [
@@ -730,7 +749,10 @@
       "Google",
       "Gemini"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "มีตัวเลข 55 ที่ไม่มีในต้นทาง",
+     "checked_by": "claude/review"
     },
     {
      "id": "eb42424d85d0",
@@ -748,7 +770,8 @@
       "investing"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "75f82d886b32",
@@ -768,7 +791,8 @@
      "entities": [
       "China"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "cd910aad8b31",
@@ -789,7 +813,8 @@
       "Micron",
       "Starbucks"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "92d97f69e789",
@@ -798,7 +823,7 @@
      "source": "MarketWatch",
      "published": 1798566720,
      "text": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move.",
-     "summary_th": "Want to work less but not ready to retire? Here’s how to make the shift.",
+     "summary_th": "ผู้เขียนหนังสือ The Shift Playbook และผู้ที่เปลี่ยนมาทำงานน้อยลงแล้วแบ่งปันคำแนะนำสำหรับการเปลี่ยนผ่านนี้",
      "importance": 0,
      "numbers": [],
      "tags": [
@@ -807,7 +832,10 @@
       "retirement"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "สรุปเป็นภาษาอังกฤษ",
+     "checked_by": "claude/review"
     },
     {
      "id": "8d0f7cb297e2",
@@ -824,7 +852,8 @@
       "commodities"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "ab17fde7e1eb",
@@ -844,7 +873,8 @@
       "savers match"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "5542abd7ea3d",
@@ -866,7 +896,8 @@
       "S&P 500",
       "S&P SmallCap 600"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "444a08f68be9",
@@ -888,7 +919,8 @@
      "entities": [
       "Fed"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "90c565280f4a",
@@ -911,7 +943,8 @@
       "Blackstone",
       "David Levine"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "1c6fa35ac56b",
@@ -938,7 +971,8 @@
       "Meta",
       "Investor's Business Daily"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "779eb66ea6d5",
@@ -959,7 +993,8 @@
      "entities": [
       "CNBC"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "9118f820eb49",
@@ -978,7 +1013,8 @@
      "entities": [
       "Nasdaq"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     }
    ]
   },
@@ -1004,7 +1040,8 @@
      "entities": [
       "Community Reinvestment Act"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "7b91e58084be",
@@ -1014,7 +1051,7 @@
      "published": 1798593661,
      "text": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
      "summary_th": "กูเกิลระบุว่าโค้ดเอไอระดับแนวหน้าถูกขโมยไปในการแฮกช่วงคริสต์มาส ท่ามกลางกระแสการโจมตีทางไซเบอร์ที่เชื่อมโยงกับระบบเอไอขั้นสูง",
-     "importance": 0,
+     "importance": 3,
      "numbers": [],
      "tags": [
       "ai",
@@ -1024,7 +1061,10 @@
      "entities": [
       "Google"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "ความสำคัญต่ำเกินไป (เรื่องเดียวกับข่าวการขโมยโค้ด Gemini ที่เป็นข่าวสำคัญ)",
+     "checked_by": "claude/review"
     },
     {
      "id": "f96bf6afa4e4",
@@ -1048,7 +1088,8 @@
       "BBC",
       "Tom Bateman"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "bac4b6aa911f",
@@ -1068,7 +1109,8 @@
      "entities": [
       "Federal Reserve"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "7928b3009395",
@@ -1093,7 +1135,8 @@
       "UN",
       "António Guterres"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "1e02c8b9d5c3",
@@ -1113,7 +1156,8 @@
       "macroeconomics"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "53c412c644d9",
@@ -1132,7 +1176,8 @@
       "world"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "686da2089ea9",
@@ -1152,7 +1197,8 @@
       "consumer"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "e26d74fc19aa",
@@ -1172,7 +1218,8 @@
      "entities": [
       "Philomena Lee"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "520883afbbe9",
@@ -1193,7 +1240,8 @@
       "Federal Reserve",
       "U.S. Treasury"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "4bd7ddb8203d",
@@ -1212,7 +1260,8 @@
      "entities": [
       "US"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "553ae76e7921",
@@ -1236,7 +1285,8 @@
       "US",
       "Fed"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "457cd696cbf7",
@@ -1257,7 +1307,8 @@
       "US",
       "Havana"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "1fab01e206d0",
@@ -1277,7 +1328,8 @@
      "entities": [
       "Federal Reserve"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "7d0ec30e46aa",
@@ -1299,7 +1351,8 @@
       "Dalai Lama",
       "Mongolia"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     }
    ]
   },
@@ -1313,7 +1366,23 @@
      "link": "https://oilprice.com/Geopolitics/Middle-East/Can-Saudi-Arabia-Secure-a-Houthi-Truce-in-2027.html",
      "source": "OilPrice.com",
      "published": 1798588800,
-     "text": "Saudi Arabia needs to recover some of the leverage it has lost to the Houthis before it negotiates a truce, and it is preparing for its war in Yemen to last well into 2027. In November, Saudi officials briefed Western officials that they were expecting up to six more months of fighting. With the Houthis now in control of Yemen's Red Sea coastline, threatening both Saudi oil exports and the survival of the Yemeni government, Riyadh needs its Yemeni allies to reverse some of those territorial gains, and it will have to do so largely without the offensive…"
+     "text": "Saudi Arabia needs to recover some of the leverage it has lost to the Houthis before it negotiates a truce, and it is preparing for its war in Yemen to last well into 2027. In November, Saudi officials briefed Western officials that they were expecting up to six more months of fighting. With the Houthis now in control of Yemen's Red Sea coastline, threatening both Saudi oil exports and the survival of the Yemeni government, Riyadh needs its Yemeni allies to reverse some of those territorial gains, and it will have to do so largely without the offensive…",
+     "summary_th": "ซาอุฯ ต้องกู้อำนาจต่อรองที่เสียให้กลุ่มฮูตีก่อนเจรจาหยุดยิง และเตรียมรับมือสงครามในเยเมนที่อาจยืดไปถึงปี 2027 โดยเจ้าหน้าที่แจ้งว่าอาจต้องสู้ต่ออีกราว 6 เดือน",
+     "importance": 2,
+     "numbers": [
+      "2027"
+     ],
+     "tags": [
+      "saudi",
+      "houthi",
+      "yemen"
+     ],
+     "entities": [
+      "Saudi Arabia",
+      "Houthis",
+      "Yemen"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "c1a840c46f27",
@@ -1321,7 +1390,21 @@
      "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
      "source": "CNBC Energy",
      "published": 1798549211,
-     "text": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands."
+     "text": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+     "summary_th": "ทรัมป์อ้างว่าสหรัฐฯ มี 'การควบคุมทั้งหมด' เหนือช่องแคบฮอร์มุซ ขณะที่อิหร่านตั้งคำถามต่อความจริงใจในการเจรจา และระบุว่าการเจรจาตรงขึ้นอยู่กับข้อเรียกร้องของตน มีเรือหลายสิบลำถูกโจมตีในและรอบฮอร์มุซตั้งแต่ 14 ธ.ค.",
+     "importance": 3,
+     "numbers": [],
+     "tags": [
+      "hormuz",
+      "iran",
+      "oil"
+     ],
+     "entities": [
+      "Trump",
+      "Iran",
+      "Hormuz"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "b94720405242",
@@ -1329,7 +1412,20 @@
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSlNOUlRmUDZpaWpuSUVNeHhRSks5d2l4T3RiTWQ3ZXpweEI4NnFvTkFrc2ZrRkxDWUhZbGZZVWtlTUZHN1BrTlB4VlVTakJCbFBWM3hHbzByMk5LTV9ZOFEzT0xfdHBlVDV2NnI0Y0x6eks2MjZIWkJFclNlaFNsTDRkbzVJVUIyRGQ3dU5DOFQyYkJzOG5ac3lzQVVJb2ZNVW5iYWp0LWFWV2k0WjN5TVBLWHUyUW8wNXdhQXU4Yw?oc=5",
      "source": "Türkiye Today",
      "published": 1798592907,
-     "text": "Spain's olive oil prices plunge below those of Türkiye as growers raise alarm Türkiye Today"
+     "text": "Spain's olive oil prices plunge below those of Türkiye as growers raise alarm Türkiye Today",
+     "summary_th": "ราคาน้ำมันมะกอกของสเปนลดลงต่ำกว่าของตุรกี ทำให้ผู้ปลูกในสเปนแสดงความกังวล",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "olive oil",
+      "spain",
+      "commodities"
+     ],
+     "entities": [
+      "Spain",
+      "Türkiye"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "3109c5ac47b0",
@@ -1337,7 +1433,24 @@
      "link": "https://oilprice.com/Energy/Crude-Oil/Why-India-Just-Joined-Trumps-Secretive-100-Year-Venezuela-Oil-Power-Play.html",
      "source": "OilPrice.com",
      "published": 1798585200,
-     "text": "Following the 3 January removal of President Nicolás Maduro, the resuscitation of Venezuela’s oil and gas sector has stood front and centre in U.S. President Donald Trump’s vision of an ‘Americas’ bloc that operates directly under Washington’s influence. This, in turn, forms one part of his reimagining of the world into three blocs, as analysed in full in my brand-new book on the great oil market reset. The other two comprise Asia-Pacific (controlled by China) and Europe (operating under the primary influence…"
+     "text": "Following the 3 January removal of President Nicolás Maduro, the resuscitation of Venezuela’s oil and gas sector has stood front and centre in U.S. President Donald Trump’s vision of an ‘Americas’ bloc that operates directly under Washington’s influence. This, in turn, forms one part of his reimagining of the world into three blocs, as analysed in full in my brand-new book on the great oil market reset. The other two comprise Asia-Pacific (controlled by China) and Europe (operating under the primary influence…",
+     "summary_th": "อินเดียเข้าร่วมแผนน้ำมันเวเนซุเอลาของทรัมป์ ซึ่งฟื้นฟูภาคน้ำมันและก๊าซหลังการถอดนิโคลัส มาดูโรเมื่อวันที่ 3 ม.ค.",
+     "importance": 2,
+     "numbers": [
+      "3"
+     ],
+     "tags": [
+      "venezuela",
+      "oil",
+      "india"
+     ],
+     "entities": [
+      "India",
+      "Venezuela",
+      "Donald Trump",
+      "Nicolás Maduro"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "8881b936cfba",
@@ -1345,7 +1458,23 @@
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbXczcnVJN3B5cjZwa1ZxaXlubUQya25tcFB2cmplV1RIRjFzUUt4ZXZBUXhGVXJpZDdHc0haT2wyQTNYT1Z2Z1Bqc24xZjAxV0kxTkJydXRka04xNC12dUVadmZDYk1acWlyMlptNzBOR1BoRVROUG9zd1hPQmJfaFJvSlFLLURESERaNGduT0huWDRSRnMzeWEtNTBxNVNsVHR5N1Zwdm5ucmIydjZFczZZWlVBT2c3cHRSbkhkeVI?oc=5",
      "source": "Reuters",
      "published": 1798592861,
-     "text": "COMMENTARY: China could rescue oil again in 2027. OPEC+ may not want it to Reuters"
+     "text": "COMMENTARY: China could rescue oil again in 2027. OPEC+ may not want it to Reuters",
+     "summary_th": "บทวิเคราะห์ของ Reuters ระบุว่าจีนอาจช่วยพยุงราคาน้ำมันได้อีกในปี 2027 แต่กลุ่ม OPEC+ อาจไม่ต้องการเช่นนั้น",
+     "importance": 1,
+     "numbers": [
+      "2027"
+     ],
+     "tags": [
+      "china",
+      "opec+",
+      "oil"
+     ],
+     "entities": [
+      "China",
+      "OPEC+",
+      "Reuters"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "e7f7f0404048",
@@ -1353,7 +1482,23 @@
      "link": "https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html",
      "source": "OilPrice.com",
      "published": 1798582740,
-     "text": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States jumped by 8.5 million barrels in the week ending December 25. In the week prior, US crude oil inventories rose 2.484 million barrels. Commercial crude oil inventories excluding the SPR have lost almost 38 million barrels over the last 37 weeks, but have gained nearly 12 million from start to finish this year, according to API data. For the week ending December 25, another 3.7 million barrels of crude oil left the SPR to aid commercial inventories, bringing…"
+     "text": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States jumped by 8.5 million barrels in the week ending December 25. In the week prior, US crude oil inventories rose 2.484 million barrels. Commercial crude oil inventories excluding the SPR have lost almost 38 million barrels over the last 37 weeks, but have gained nearly 12 million from start to finish this year, according to API data. For the week ending December 25, another 3.7 million barrels of crude oil left the SPR to aid commercial inventories, bringing…",
+     "summary_th": "API ประเมินว่าสต็อกน้ำมันดิบสหรัฐฯ เพิ่มขึ้น 8.5 ล้านบาร์เรลในสัปดาห์ที่สิ้นสุดวันที่ 25 ธ.ค. จากสัปดาห์ก่อนที่เพิ่ม 2.484 ล้านบาร์เรล",
+     "importance": 2,
+     "numbers": [
+      "8.5 million",
+      "2.484 million"
+     ],
+     "tags": [
+      "crude inventory",
+      "us oil",
+      "api"
+     ],
+     "entities": [
+      "American Petroleum Institute",
+      "US"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "f81a4112c6fb",
@@ -1361,7 +1506,21 @@
      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOVFySmpNSGx6Y0RfRnJyR093bFZ6aWU5a2V3aW1rRFpQWjI0WEQ4OHpnOUhNQjA5NGg3RFY1d0ZscmVIMG9IaUZEa1plZkRmQkxzc0N4VjJnejhhN1RkWWcwdDdVbGR6UjcyRm5zQ3lNR2VwVGF2T0NUOC1VVmtFczlONTZTb1R1YW1RTExlRUMweUtOMV9TTHJYMVVpTnJuMXpCOEZiX2pRRjNLUWlSN29KU2tNcW1hbXJYWF9QVzVTWGNOb29Ib2tENk9qT3k2WkV0N1NZc1pocmJqbjkwNVBNQm1LekxUSlE0T1VEOE9zVnVKam1HRVJyQlhvTzBvS09NblRGSEhTZ9IBkgJBVV95cUxOSEVtMGlKYmZwMG5LTXZpYlc3YlhvT3hwYy04NnRtcWlPLU1BcTF2Y0N6UDE2UGNBWUdRLUpzajg1YndndlZuUUtYbTQ5R2JXbWdCX1NoOGJGX2VkSU0zSGphWlJ3UEtsbUxPODF0X25oTnNKZTNobFU0YWJmc2RGaDBzRkFkdktyU205SE90QUtqSVE2a2lpY0ptenJTYzF2ZEstM1dhblBQT1NkVGktTU9hM3NPeTJvaGhtbEVQSUNOVEpDM1E2XzFOeGZUaXgzM2xadkxtbFVaVmVtanUxUjljeHlTbEtqWUtjVjFZeUpHYVFMaGJxcDRldFdWZ1hCOVRWMHFwQlpBeXRJNFRSWFN3?oc=5",
      "source": "NDTV Profit",
      "published": 1798590629,
-     "text": "Oil Prices Today: Brent Slips Below $90 As Hormuz Attacks And US Inventory Build Weigh On Market NDTV Profit"
+     "text": "Oil Prices Today: Brent Slips Below $90 As Hormuz Attacks And US Inventory Build Weigh On Market NDTV Profit",
+     "summary_th": "ราคาน้ำมันดิบ Brent ลดลงต่ำกว่า $90 เพราะการโจมตีในฮอร์มุซและสต็อกน้ำมันสหรัฐฯ ที่เพิ่มขึ้น",
+     "importance": 2,
+     "numbers": [
+      "$90"
+     ],
+     "tags": [
+      "brent",
+      "oil prices",
+      "hormuz"
+     ],
+     "entities": [
+      "Brent"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "08f0a7495bcd",
@@ -1369,7 +1528,21 @@
      "link": "https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html",
      "source": "OilPrice.com",
      "published": 1798581600,
-     "text": "The U.S. strikes on Cuba this Monday prompted a brief spike in oil prices due to the potential for escalation. According to President Trump himself, the strikes aimed at eliminating Cuban drone capabilities without presenting proof of those. According to U.S. Ambassador to the UN Mike Waltz, Cuba presented a threat to U.S. Gulf Coast refineries and export terminals. Energy analysts have doubts—and some see a motive in critical minerals. Shortly after the strikes, President Trump said that there would be no further strikes unless Cuba retaliated.…"
+     "text": "The U.S. strikes on Cuba this Monday prompted a brief spike in oil prices due to the potential for escalation. According to President Trump himself, the strikes aimed at eliminating Cuban drone capabilities without presenting proof of those. According to U.S. Ambassador to the UN Mike Waltz, Cuba presented a threat to U.S. Gulf Coast refineries and export terminals. Energy analysts have doubts—and some see a motive in critical minerals. Shortly after the strikes, President Trump said that there would be no further strikes unless Cuba retaliated.…",
+     "summary_th": "การโจมตีคิวบาของสหรัฐฯ ทำให้ราคาน้ำมันพุ่งขึ้นชั่วครู่ ทรัมป์อ้างว่าเป้าหมายคือขีดความสามารถด้านโดรนของคิวบาโดยไม่ได้แสดงหลักฐาน ส่วนทูตสหรัฐฯ ประจำ UN อ้างว่าคิวบาคุกคามโรงกลั่นชายฝั่งอ่าว",
+     "importance": 3,
+     "numbers": [],
+     "tags": [
+      "cuba",
+      "oil",
+      "lng"
+     ],
+     "entities": [
+      "Cuba",
+      "Trump",
+      "Mike Waltz"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "b0a694b6c1cb",
@@ -1377,7 +1550,18 @@
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uU1MyczlCdFVUR1V4cEpZbFhQMnFiQ2hxZWsyY21yNUR1MW14LTBqSlhPYURtamV0bjRNaGl6UzhNcWVPU2ZnUy05c0J1OHpOZDA2cw?oc=5",
      "source": "bloomingbit",
      "published": 1798590118,
-     "text": "Oil Steadies After Four-Day, 6% Drop as Middle East Tensions Collide With Rising US Crude Stockpiles bloomingbit"
+     "text": "Oil Steadies After Four-Day, 6% Drop as Middle East Tensions Collide With Rising US Crude Stockpiles bloomingbit",
+     "summary_th": "ราคาน้ำมันทรงตัวหลังร่วงติดต่อกัน 4 วันราว 6% ท่ามกลางความตึงเครียดในตะวันออกกลางและสต็อกน้ำมันดิบสหรัฐฯ ที่เพิ่มขึ้น",
+     "importance": 2,
+     "numbers": [
+      "6%"
+     ],
+     "tags": [
+      "oil prices",
+      "us crude"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "f01bdf513bf0",
@@ -1385,7 +1569,22 @@
      "link": "https://oilprice.com/Energy/Energy-General/Wars-Cost-Energy-Importers-680-Billion-in-Extra-Fuel-Costs.html",
      "source": "OilPrice.com",
      "published": 1798578000,
-     "text": "Energy importers have paid $680 billion more on buying crude oil, natural gas, and fuels this year as the Iran war and the crippled Russian refining capacity hiked benchmark oil and gas prices to 2022 highs and fuel prices to record highs in many countries. The energy price spike this year, triggered by the U.S-Israel attacks on Iran and the subsequent closure of the Strait of Hormuz, made energy imports much more expensive than they would have been if the Middle East conflict had not begun. The War Fuel Bill The additional $680 billion to the…"
+     "text": "Energy importers have paid $680 billion more on buying crude oil, natural gas, and fuels this year as the Iran war and the crippled Russian refining capacity hiked benchmark oil and gas prices to 2022 highs and fuel prices to record highs in many countries. The energy price spike this year, triggered by the U.S-Israel attacks on Iran and the subsequent closure of the Strait of Hormuz, made energy imports much more expensive than they would have been if the Middle East conflict had not begun. The War Fuel Bill The additional $680 billion to the…",
+     "summary_th": "ประเทศผู้นำเข้าพลังงานต้องจ่ายเงินซื้อน้ำมันดิบ ก๊าซ และเชื้อเพลิงเพิ่มขึ้นรวม $680 billion ในปีนี้ จากสงครามอิหร่านและการกลั่นของรัสเซียที่ลดลง ทำให้ราคาสูงสุดในรอบปี 2022",
+     "importance": 3,
+     "numbers": [
+      "$680 billion"
+     ],
+     "tags": [
+      "energy prices",
+      "iran war",
+      "russia refining"
+     ],
+     "entities": [
+      "Iran",
+      "Russia"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "20553ff0ea39",
@@ -1393,7 +1592,20 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oUlN5NlowYXI2dkw5ekxaS3R4ZHk2cjRaOWhaVGJmZlJyZjJOaGU2U1hZMmh6WXVKd3J0VlhMeUtESGFEUmJxQldzZEVhQmNxdDVyNmg2Tm96cVlPYnI0?oc=5",
      "source": "Nation Thailand",
      "published": 1798588740,
-     "text": "Brent ends below US$90 on Dec 29 despite Gulf tanker attacks Nation Thailand"
+     "text": "Brent ends below US$90 on Dec 29 despite Gulf tanker attacks Nation Thailand",
+     "summary_th": "ราคา Brent ปิดต่ำกว่า US$90 ในวันที่ 29 ธ.ค. แม้มีการโจมตีเรือบรรทุกน้ำมันในอ่าวเปอร์เซีย",
+     "importance": 2,
+     "numbers": [
+      "US$90"
+     ],
+     "tags": [
+      "brent",
+      "tanker attacks"
+     ],
+     "entities": [
+      "Brent"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "2ded9d4c2102",
@@ -1401,7 +1613,23 @@
      "link": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Saudi-Airstrike-Kills-at-Least-35-in-Red-Sea-Port-City.html",
      "source": "OilPrice.com",
      "published": 1798576740,
-     "text": "Yemen's Houthis announced Tuesday that Saudi coalition forces carried out a mass casualty strike on a key Red Sea port Monday evening. The casualty toll has soared throughout the day amid a large local emergency response. A Houthi spokesman said at least 35 people were killed, and another 12 wounded, when an airstrike hit Mocha. The death toll could rise given the level of destruction, and the fact that rescue teams have been continuously digging through rubble in the aftermath. via AFP \"The strikes in the city of Mokha killed at least 35 people…"
+     "text": "Yemen's Houthis announced Tuesday that Saudi coalition forces carried out a mass casualty strike on a key Red Sea port Monday evening. The casualty toll has soared throughout the day amid a large local emergency response. A Houthi spokesman said at least 35 people were killed, and another 12 wounded, when an airstrike hit Mocha. The death toll could rise given the level of destruction, and the fact that rescue teams have been continuously digging through rubble in the aftermath. via AFP \"The strikes in the city of Mokha killed at least 35 people…",
+     "summary_th": "กลุ่มฮูตีอ้างว่าการโจมตีทางอากาศของกองกำลังพันธมิตรซาอุฯ ที่เมืองท่าโมชาบนทะเลแดงทำให้มีผู้เสียชีวิตอย่างน้อย 35 คน และบาดเจ็บ 12 คน",
+     "importance": 2,
+     "numbers": [
+      "35",
+      "12"
+     ],
+     "tags": [
+      "houthi",
+      "yemen",
+      "airstrike"
+     ],
+     "entities": [
+      "Houthis",
+      "Saudi coalition"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "6b30757ce591",
@@ -1409,7 +1637,18 @@
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0pVYjlKd2kzSk5EZUwwbWxDNjNPRklWd3I0NEtJRk1ZbXJWcnZiQkxqSkZ6ZHRLSnVWOVk5cUpublljUl9KVG5yYW9DUTZiTk1yVWwzYnlrQkdkZnlERGtyNEcxX2s0M0kyR1BzQUpoYnZ0S3lYaDJYcHo0aUMyRC1tODM2NmtfcHJFcElSQWU1R0MzU1VzTVVxckxGWk1TUVJKaU9Oaw?oc=5",
      "source": "Magzter",
      "published": 1798586489,
-     "text": "RISING CRUDE, GLOBAL TENSIONS SINK INDICES | The Morning Standard - newspaper Magzter"
+     "text": "RISING CRUDE, GLOBAL TENSIONS SINK INDICES | The Morning Standard - newspaper Magzter",
+     "summary_th": "หัวข่าวของ Morning Standard ระบุว่าราคาน้ำมันดิบที่พุ่งขึ้นและความตึงเครียดระดับโลกกดดันดัชนีหุ้น",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "oil",
+      "markets"
+     ],
+     "entities": [
+      "The Morning Standard"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "a0f1e4968380",
@@ -1417,7 +1656,23 @@
      "link": "https://oilprice.com/Latest-Energy-News/World-News/Colombia-Turns-to-More-Imported-LNG-as-Domestic-Production-Falls.html",
      "source": "OilPrice.com",
      "published": 1798576200,
-     "text": "Frontera Energy and Excelerate Energy finalized agreements Tuesday to bring a floating LNG import vessel to Colombia's Puerto Bahía terminal, with commercial operations expected to begin in February 2027. Colombia is increasingly turning to imported natural gas as its own production declines, with another dry season threatening to push gas demand even higher. Colombia's marketed gas production averaged 673 million cubic feet per day (MMcfd) during the first eight months of 2026, down from 1,070 MMcfd in 2022, according to the U.S. Energy…"
+     "text": "Frontera Energy and Excelerate Energy finalized agreements Tuesday to bring a floating LNG import vessel to Colombia's Puerto Bahía terminal, with commercial operations expected to begin in February 2027. Colombia is increasingly turning to imported natural gas as its own production declines, with another dry season threatening to push gas demand even higher. Colombia's marketed gas production averaged 673 million cubic feet per day (MMcfd) during the first eight months of 2026, down from 1,070 MMcfd in 2022, according to the U.S. Energy…",
+     "summary_th": "Frontera Energy และ Excelerate Energy ทำข้อตกลงนำเรือรับก๊าซ LNG ลอยน้ำมาที่ท่า Puerto Bahía ของโคลอมเบีย คาดเริ่มดำเนินการในเดือนก.พ. 2027 เพราะการผลิตก๊าซในประเทศลดลง",
+     "importance": 2,
+     "numbers": [
+      "2027"
+     ],
+     "tags": [
+      "lng",
+      "colombia",
+      "gas imports"
+     ],
+     "entities": [
+      "Frontera Energy",
+      "Excelerate Energy",
+      "Colombia"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "c8d586d7f3c6",
@@ -1425,7 +1680,21 @@
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV29nUUlNME8wTndJRDYzV2lCUUdxQzVNeVRvOXc1dnJhdFdZY1RKM190dW9sZEhDSVF2LWtCZVhyT3RETWFnS2NBNW9wd210UDVEZHd6N2twSHdQaFdsbElPcjEwdTRQbTFrcnpBdV82RVZ4WC1GYmJXT3pITWM1TUY5MlZOZUpINEprVnphUlNIQQ?oc=5",
      "source": "PrimeXBT",
      "published": 1798585339,
-     "text": "API estimates US crude inventories jumped 8.5 million barrels PrimeXBT"
+     "text": "API estimates US crude inventories jumped 8.5 million barrels PrimeXBT",
+     "summary_th": "API ประเมินว่าสต็อกน้ำมันดิบสหรัฐฯ เพิ่มขึ้น 8.5 ล้านบาร์เรล",
+     "importance": 2,
+     "numbers": [
+      "8.5 million barrels"
+     ],
+     "tags": [
+      "crude inventory",
+      "api"
+     ],
+     "entities": [
+      "API",
+      "US"
+     ],
+     "model": "claude/routine"
     }
    ]
   },
@@ -1450,7 +1719,8 @@
      "entities": [
       "Pegadaian"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "557ab4bad52b",
@@ -1470,7 +1740,8 @@
       "Money Metals",
       "South Africa"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "e50ce75ef8de",
@@ -1492,7 +1763,8 @@
      "entities": [
       "SJC"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "5bf3e3dfbc18",
@@ -1511,7 +1783,8 @@
      "entities": [
       "Fed"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "30c0b7fa3f2a",
@@ -1529,7 +1802,8 @@
       "gold price"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "44b69acf5781",
@@ -1551,7 +1825,8 @@
      "entities": [
       "Fed"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "049aa58ac121",
@@ -1574,7 +1849,8 @@
       "Cuba",
       "U.S."
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "bb1cd75347cb",
@@ -1591,7 +1867,8 @@
       "silver price"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "0a0ecb6ab15c",
@@ -1612,7 +1889,8 @@
      "entities": [
       "Delhi-NCR"
      ],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "69bd09a3ee3b",
@@ -1629,7 +1907,8 @@
       "central banks"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "5350f3052cae",
@@ -1648,7 +1927,8 @@
       "jewelry"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "a6ed41153028",
@@ -1666,7 +1946,8 @@
       "gold price"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-latest"
+     "model": "gemini/gemini-flash-latest",
+     "checked_by": "claude/review"
     }
    ]
   },
@@ -1680,7 +1961,19 @@
      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
      "source": "TechCrunch",
      "published": 1798588946,
-     "text": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+     "text": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+     "summary_th": "หัวข่าวระบุว่า Meta ขายภาพ AI ในแง่บวกต่อสาธารณะ แต่หัวหน้าฝ่าย AI ของบริษัทกลับพูดอีกแบบในที่ส่วนตัว",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "meta",
+      "ai"
+     ],
+     "entities": [
+      "Meta",
+      "Alexandr Wang"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "f7fab74bd7a1",
@@ -1688,7 +1981,19 @@
      "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
      "source": "MIT Technology Review",
      "published": 1798538400,
-     "text": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a…"
+     "text": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a…",
+     "summary_th": "บทความอธิบายของ MIT Technology Review ถามว่าเราจะรู้ได้อย่างไรเมื่อพบสิ่งมีชีวิตนอกโลก โดยเริ่มจากหุ่นยนต์บนดาวอังคารที่เก็บตัวอย่างดินเมื่อ 50 ปีก่อน",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "astrobiology",
+      "mars"
+     ],
+     "entities": [
+      "MIT Technology Review",
+      "Mars"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "1fd12c35b2cf",
@@ -1696,7 +2001,19 @@
      "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
      "source": "Ars Technica",
      "published": 1798576900,
-     "text": "Reading people info on RFK Jr.'s statements makes an existing polarization worse."
+     "text": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+     "summary_th": "บทความเรื่องพรรคการเมืองกับยาต้านเศร้า ระบุว่าการอ่านข้อมูลเกี่ยวกับคำพูดของ RFK Jr. ทำให้ความแบ่งขั้วทางการเมืองที่มีอยู่แย่ลง",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "polarization",
+      "rfk jr",
+      "antidepressants"
+     ],
+     "entities": [
+      "RFK Jr."
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "5138f338ef81",
@@ -1704,7 +2021,21 @@
      "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
      "source": "The Verge",
      "published": 1798586685,
-     "text": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The […]"
+     "text": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The […]",
+     "summary_th": "การโจมตีฐานทหารคิวบาของรัฐบาลทรัมป์ในสัปดาห์นี้ ทำให้ความปลอดภัยของเส้นทางขนส่งน้ำมันและก๊าซสำคัญตกอยู่ในความเสี่ยง เพราะ LNG ของสหรัฐฯ เกือบทั้งหมดออกจากอ่าวเม็กซิโกและผ่านใกล้คิวบา",
+     "importance": 3,
+     "numbers": [],
+     "tags": [
+      "cuba",
+      "lng",
+      "shipping"
+     ],
+     "entities": [
+      "Trump administration",
+      "Cuba",
+      "US"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "40f93eed0498",
@@ -1712,7 +2043,22 @@
      "link": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
      "source": "CNBC Tech",
      "published": 1798583098,
-     "text": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said."
+     "text": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
+     "summary_th": "Anthropic หยุดการทดสอบเก็บข้อมูลอุปกรณ์จาก Claude Desktop ซึ่งเป็นการทดสอบเรื่อง fraud หลังถูกวิจารณ์เรื่องความเป็นส่วนตัว การทดสอบนี้เก็บข้อมูลจากผู้ใช้น้อยกว่า 10% ที่อยู่ในแพ็กเกจที่เข้าเกณฑ์",
+     "importance": 2,
+     "numbers": [
+      "10%"
+     ],
+     "tags": [
+      "anthropic",
+      "privacy",
+      "claude desktop"
+     ],
+     "entities": [
+      "Anthropic",
+      "Claude Desktop"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "8aff43deddca",
@@ -1720,7 +2066,21 @@
      "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
      "source": "Hacker News",
      "published": 1798574490,
-     "text": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 733 # Comments: 282"
+     "text": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 733 # Comments: 282",
+     "summary_th": "พบช่องโหว่ glibc ที่มีอายุ 26 ปี ทำให้ได้สิทธิ์ root โดยไม่ต้องใช้รหัสผ่าน (ยกระดับสิทธิ์ในเครื่อง) โพสต์บน Hacker News ได้คะแนนสูง",
+     "importance": 2,
+     "numbers": [
+      "26"
+     ],
+     "tags": [
+      "glibc",
+      "linux",
+      "privilege escalation"
+     ],
+     "entities": [
+      "glibc"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "1ac7cffe95ea",
@@ -1728,7 +2088,21 @@
      "link": "https://www.techmeme.com/261229/p26",
      "source": "Techmeme",
      "published": 1798593001,
-     "text": "Jason Farago / New York Times : How advances in computational imagery and AI diffusion models have triggered a foundational collapse of photography's credibility as a 200-year-old institution — Pictures produced by artificial intelligence may be stupid, trite, dubious. Do not treat them lightly: They are fueling …"
+     "text": "Jason Farago / New York Times : How advances in computational imagery and AI diffusion models have triggered a foundational collapse of photography's credibility as a 200-year-old institution — Pictures produced by artificial intelligence may be stupid, trite, dubious. Do not treat them lightly: They are fueling …",
+     "summary_th": "บทความของ Jason Farago ใน New York Times ระบุว่าภาพจาก AI และการประมวลผลภาพทำให้ความน่าเชื่อถือของการถ่ายภาพซึ่งเป็นสถาบันอายุ 200 ปีกำลังพังทลาย",
+     "importance": 1,
+     "numbers": [
+      "200"
+     ],
+     "tags": [
+      "ai images",
+      "photography"
+     ],
+     "entities": [
+      "New York Times",
+      "Jason Farago"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "d93ab8ba10c8",
@@ -1736,7 +2110,19 @@
      "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
      "source": "BleepingComputer",
      "published": 1798576605,
-     "text": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]"
+     "text": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+     "summary_th": "PaperCut ออกแพตช์ฉุกเฉินแก้ช่องโหว่ 7 จุดในซอฟต์แวร์จัดการการพิมพ์ NG และ MF บางจุดถูกใช้โจมตีแบบ zero-day กับเซิร์ฟเวอร์ที่เปิดสู่อินเทอร์เน็ตแล้ว",
+     "importance": 3,
+     "numbers": [],
+     "tags": [
+      "papercut",
+      "zero-day",
+      "patch"
+     ],
+     "entities": [
+      "PaperCut"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "c0b4b1e7cb11",
@@ -1744,7 +2130,19 @@
      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZEZOV1JEbmREanNCU0FvOEJFWk51OHQ1MXl5NS1YQWpZRFlKd3FRM2hMYVUyZmdkMW1STjJocWRsZkhZb3R5YzltWS1KdExuZlc1OV9TRDhzTTZyUzN5NERJUDZKdzN1c1pHQnl0OF9QUXVNbFU3Z0xIdmhMUFYzZXVwOWFQWWhKMERSak1nelplLUJLby1WZnFJVzVZRVNPNWZwR1hIQ1hVWGZGNHk1c3VWXzBXZHZZTGVsQXk3c1FIMjlxWlNBWTJxQ2k2aVdsRDFVV25PMThad9IB4AFBVV95cUxNVVFYd0NFSGwxNno0aENzbUhFSFJTRkFITUhJalhfOS1uX2tFVEVMbUtWUXNnbjdFQXFYU2xfamNkbUplLW9pVkZvOU1VU0JHVGF5YU5NU1dGUTBTVFdYM09mM0ZlVEx3T2JMMDRnNWp0M2hrVmJJaW9EMEN3U3RnZzFfT0V4Y0NfMUNTVXlMZ3k5RTYwN0J2MnNzT2F5M2IxZlVIQjhNOFdmR0Rlb3YxSW1QZTBweS15ajhERFhGUUtQdVJ6Q09PeERwZVhiQmtxUXBZdV8tS3FLNlFTbEVLNw?oc=5",
      "source": "The Indian Express",
      "published": 1798590609,
-     "text": "‘CCTV footage unclear’: To probe man’s assault in Delhi Metro, police turn to eyewitnesses The Indian Express"
+     "text": "‘CCTV footage unclear’: To probe man’s assault in Delhi Metro, police turn to eyewitnesses The Indian Express",
+     "summary_th": "ตำรวจในเดลีกำลังสอบสวนเหตุทำร้ายชายคนหนึ่งในเดลีเมโทร แต่ภาพ CCTV ไม่ชัด จึงหาพยานผู้เห็นเหตุการณ์",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "delhi metro",
+      "crime"
+     ],
+     "entities": [
+      "Delhi Metro",
+      "The Indian Express"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "64ebc72ed8fe",
@@ -1752,7 +2150,17 @@
      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
      "source": "TechCrunch",
      "published": 1798586636,
-     "text": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
+     "text": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+     "summary_th": "รวมข่าวเด่นปี 2026 ของผู้เขียนด้านความปลอดภัยไซเบอร์ AI รถยนต์ไฟฟ้า การลงทุน และเทคโนโลยีสภาพภูมิอากาศ",
+     "importance": 0,
+     "numbers": [
+      "2026"
+     ],
+     "tags": [
+      "year in review"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "4578982f5daa",
@@ -1760,7 +2168,21 @@
      "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
      "source": "MIT Technology Review",
      "published": 1798538400,
-     "text": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…"
+     "text": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…",
+     "summary_th": "บทความพูดถึงปี 2026 ที่มีเหตุระบบล่มและการโจมตีต่อเนื่อง รวมถึงการอัปเดตซอฟต์แวร์ที่ทำให้ Microsoft และ AWS ล่มในเดือน พ.ย. ก่อนนำเสนอแนวโน้มความปลอดภัยไซเบอร์ปี 2027",
+     "importance": 1,
+     "numbers": [
+      "2027"
+     ],
+     "tags": [
+      "cybersecurity",
+      "outage"
+     ],
+     "entities": [
+      "Microsoft",
+      "Amazon Web Services"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "23cc1782141a",
@@ -1768,7 +2190,18 @@
      "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
      "source": "Ars Technica",
      "published": 1798567801,
-     "text": "Five out of six times, the egg (including the yolk) was still intact after impact."
+     "text": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+     "summary_th": "ไข่รอดจากการตกจากที่สูง 13 เมตรได้ 5 ใน 6 ครั้ง เมื่อใช้ฟองน้ำที่ชุบไฮโดรเจลรองรับ",
+     "importance": 1,
+     "numbers": [
+      "13-meter"
+     ],
+     "tags": [
+      "hydrogel",
+      "materials"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "f8c877cc7fa4",
@@ -1776,7 +2209,23 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
      "source": "The Verge",
      "published": 1798584281,
-     "text": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]"
+     "text": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
+     "summary_th": "ตาม NYT อเล็กซานดร์ วัง หัวหน้า AI ของ Meta อายุ 29 ปี พูดในงานส่วนตัวกับผู้ก่อตั้งสตาร์ทอัพว่า AI ของบริษัทและบริษัทอื่นจะแซงความสามารถมนุษย์ในที่สุด และมีบันทึกเสียงที่เขาพูดดูถูกมนุษย์",
+     "importance": 2,
+     "numbers": [
+      "29-year-old"
+     ],
+     "tags": [
+      "meta",
+      "ai",
+      "alexandr wang"
+     ],
+     "entities": [
+      "Meta",
+      "Alexandr Wang",
+      "New York Times"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "68a58c31ea24",
@@ -1784,7 +2233,20 @@
      "link": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
      "source": "CNBC Tech",
      "published": 1798560960,
-     "text": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET."
+     "text": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+     "summary_th": "Investing Club รายงานว่าหุ้นกลุ่มไซเบอร์เพิ่มขึ้นหลังเหตุการณ์ AI ของ Alphabet และมีการพูดถึงแผนการลงทุนใน Anthropic และ SpaceX",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "cyber stocks",
+      "alphabet"
+     ],
+     "entities": [
+      "Alphabet",
+      "Anthropic",
+      "SpaceX"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "9d770bc14e48",
@@ -1792,7 +2254,16 @@
      "link": "https://380kv.eu/",
      "source": "Hacker News",
      "published": 1798563377,
-     "text": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 588 # Comments: 239"
+     "text": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 588 # Comments: 239",
+     "summary_th": "เว็บไซต์ 380kv.eu แสดงข้อมูลไฟฟ้าในยุโรปแบบสด และได้รับความสนใจบน Hacker News",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "electricity",
+      "europe"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "e73ea2951272",
@@ -1800,7 +2271,22 @@
      "link": "https://www.techmeme.com/261229/p25",
      "source": "Techmeme",
      "published": 1798590000,
-     "text": "The Information : Smugglers detail schemes to get Nvidia chips into China, including a seller's pitch to set fire to a South Korean data center and report the chips destroyed — Last year, two chip smugglers in China got an unusual pitch from an overseas seller. The seller claimed to have Nvidia servers …"
+     "text": "The Information : Smugglers detail schemes to get Nvidia chips into China, including a seller's pitch to set fire to a South Korean data center and report the chips destroyed — Last year, two chip smugglers in China got an unusual pitch from an overseas seller. The seller claimed to have Nvidia servers …",
+     "summary_th": "The Information รายงานวิธีการที่ผู้ลักลอบนำชิป Nvidia เข้าจีนใช้ รวมถึงข้อเสนอของผู้ขายที่ให้จุดไฟเผาศูนย์ข้อมูลในเกาหลีใต้แล้วรายงานว่าชิปถูกทำลาย",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "nvidia",
+      "export controls",
+      "china chips"
+     ],
+     "entities": [
+      "Nvidia",
+      "China",
+      "South Korea",
+      "The Information"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "26f6f61eeabc",
@@ -1808,7 +2294,22 @@
      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
      "source": "BleepingComputer",
      "published": 1798571852,
-     "text": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]"
+     "text": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+     "summary_th": "ช่องโหว่ RCE ระดับวิกฤต (CVE-2026-81735) ใน UI-TARS เอเจนต์ AI โอเพนซอร์สของ ByteDance กำลังถูกใช้โจมตีเพื่อรันคำสั่งโดยไม่ต้องยืนยันตัวตน",
+     "importance": 3,
+     "numbers": [
+      "CVE-2026-81735"
+     ],
+     "tags": [
+      "cve",
+      "rce",
+      "ai agent"
+     ],
+     "entities": [
+      "ByteDance",
+      "UI-TARS"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "c83b4f95283c",
@@ -1816,7 +2317,19 @@
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPakVuSE12TmdLMjk3V19RTUNDZ1hjdFZGR1VycFFTX3ktMnBYQ0IzVm1CRWdXdEUwVnNuYU1yNWN2TjBWanRiVlp5SE1iTGYtM1VmOGZRc1RZY3JPVEEybEdVN0ltV3J4eGpNNlZEWGQzTjZBODNYS1lqdUJNQUJTUndRNUtUTloyQ0d0YjFVWnVBaDRLV3ZfcXZwOFN4STlkN1RtMmJ2d2RoV214YXpIU3NB0gG3AUFVX3lxTE1FWWlQdzI1N1k4c1pMLXJLOEp3a0lVdG1BNGdkdGlWQk1VVF8yaEQ5dmRSSG5WZ2Q2Z2ZhVEc4alg3eXk1TEF0enFJZTdRSWtqV3M1a3prQ3NVYzcwRzJEVFRsQ1N0T2M2alF6NmkxNDdFMDNZWUpkS2NHN1Joc3dHMmw0NGl4ZV9fZ0tHUGxrdzFBQm1xYmZQZ29wYV9ZTFhYZkRvQUdUclJ2dzJ6dklwaUU2aUJzYw?oc=5",
      "source": "The Times of India",
      "published": 1798590540,
-     "text": "CCTV Blinded: GMCH Orders Ragging Probe The Times of India"
+     "text": "CCTV Blinded: GMCH Orders Ragging Probe The Times of India",
+     "summary_th": "หัวข่าวระบุว่า GMCH สั่งสอบสวนกรณีการแกล้งรุ่นน้อง (ragging) หลังกล้อง CCTV ถูกบดบัง",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "ragging",
+      "campus"
+     ],
+     "entities": [
+      "GMCH",
+      "The Times of India"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "9228559bb965",
@@ -1824,7 +2337,21 @@
      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
      "source": "TechCrunch",
      "published": 1798575300,
-     "text": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
+     "text": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+     "summary_th": "ซีอีโอ XPeng เชื่อว่าธุรกิจหุ่นยนต์ฮิวแมนอยด์อาจทำกำไรมากกว่าธุรกิจรถยนต์ภายในสามถึงสี่ปี",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "humanoid robots",
+      "xpeng",
+      "ev"
+     ],
+     "entities": [
+      "XPeng",
+      "He Xiaopeng",
+      "TechCrunch"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "5d6ba2c1d2ee",
@@ -1832,7 +2359,20 @@
      "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
      "source": "Ars Technica",
      "published": 1798549218,
-     "text": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda."
+     "text": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
+     "summary_th": "บทความมองหาข่าวสุขภาพที่ควรจับตาในปี 2027 หลังปีที่ยากลำบากกับนโยบายของ RFK Jr. ซึ่งมีวาระต่อต้านวัคซีน",
+     "importance": 1,
+     "numbers": [
+      "2027"
+     ],
+     "tags": [
+      "health policy",
+      "rfk jr"
+     ],
+     "entities": [
+      "RFK Jr."
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "82d1f36800bd",
@@ -1840,7 +2380,22 @@
      "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
      "source": "The Verge",
      "published": 1798561800,
-     "text": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169.99 ($80 off) at Best Buy. Other colors are also on sale for $10 […]"
+     "text": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169.99 ($80 off) at Best Buy. Other colors are also on sale for $10 […]",
+     "summary_th": "โฆษณาลดราคาหูฟัง Beats Powerbeats Pro 2 เหลือ $169.99 (ลด $80) ที่ Best Buy ถึงวันที่ 31 ธ.ค.",
+     "importance": 0,
+     "numbers": [
+      "$169.99",
+      "$80"
+     ],
+     "tags": [
+      "deal",
+      "headphones"
+     ],
+     "entities": [
+      "Beats",
+      "Best Buy"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "0837c78a6ec2",
@@ -1848,7 +2403,20 @@
      "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
      "source": "CNBC Tech",
      "published": 1798519362,
-     "text": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing."
+     "text": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
+     "summary_th": "ร่างกฎหมายควบคุมการส่งออกชิปที่เข้มงวดขึ้นของสหรัฐฯ ท้าทายข้อตกลงหยุดการค้าระหว่างวอชิงตันกับปักกิ่ง ซึ่งเพิ่งขยายออกไปอีกหกเดือน",
+     "importance": 3,
+     "numbers": [],
+     "tags": [
+      "chip export",
+      "us china",
+      "trade truce"
+     ],
+     "entities": [
+      "Washington",
+      "Beijing"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "ba1488b8e819",
@@ -1856,7 +2424,23 @@
      "link": "https://github.com/simeronAI/marlin",
      "source": "Hacker News",
      "published": 1798559109,
-     "text": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 449 # Comments: 115"
+     "text": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 449 # Comments: 115",
+     "summary_th": "หัวข้อบน Hacker News ระบุว่าโมเดล Marlin-4B ขนาด 2.6 GB ทำได้ดีกว่า Mistral 24B และ Gemma 12B ที่ความเร็ว 115T/s",
+     "importance": 1,
+     "numbers": [
+      "2.6 GB",
+      "115T/s"
+     ],
+     "tags": [
+      "open model",
+      "local llm"
+     ],
+     "entities": [
+      "Marlin-4B",
+      "Mistral",
+      "Gemma"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "8299bb60cd8a",
@@ -1864,7 +2448,22 @@
      "link": "https://www.techmeme.com/261229/p24",
      "source": "Techmeme",
      "published": 1798589100,
-     "text": "Laura Bratton / The Information : Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies — Anthropic is already under fire from some users over limits it introduced with its newest AI model."
+     "text": "Laura Bratton / The Information : Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies — Anthropic is already under fire from some users over limits it introduced with its newest AI model.",
+     "summary_th": "Anthropic เก็บข้อมูลการใช้ API ของ Opus 5.6 ไว้ 30 days โดยค่าเริ่มต้น หลังจากเคยเสนอการไม่เก็บข้อมูล (zero data retention) อย่างกว้างขวางสำหรับ Opus ทำให้บางบริษัทไม่พอใจ",
+     "importance": 2,
+     "numbers": [
+      "30 days"
+     ],
+     "tags": [
+      "anthropic",
+      "data retention",
+      "privacy"
+     ],
+     "entities": [
+      "Anthropic",
+      "The Information"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "739dd3f2351d",
@@ -1872,7 +2471,19 @@
      "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
      "source": "BleepingComputer",
      "published": 1798561963,
-     "text": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]"
+     "text": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+     "summary_th": "รัฐไวโอมิงประกาศภาวะฉุกเฉินหลังการโจมตีทางไซเบอร์หลายครั้ง โดยครั้งล่าสุดกระทบระบบของรัฐบาลในเดือนนี้",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "cyberattack",
+      "wyoming",
+      "government"
+     ],
+     "entities": [
+      "Wyoming"
+     ],
+     "model": "claude/routine"
     }
    ]
   },
@@ -1886,7 +2497,16 @@
      "link": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/",
      "source": "STAT News",
      "published": 1798536600,
-     "text": "Access to drug prevention education often depends on where a young person goes to school."
+     "text": "Access to drug prevention education often depends on where a young person goes to school.",
+     "summary_th": "บทความความเห็นระบุว่าสหรัฐฯ เคยทำให้คนเลิกบุหรี่ได้ และควรใช้วิธีเดียวกันกับยาเสพติด โดยการเข้าถึงการศึกษาป้องกันยาเสพติดขึ้นกับว่าเด็กเรียนที่ไหน",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "drug prevention",
+      "opinion"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "9e62306b92b2",
@@ -1894,7 +2514,20 @@
      "link": "https://medicalxpress.com/news/2026-12-rsv-vaccine-effectiveness-wanes-seasons.html",
      "source": "Medical Xpress",
      "published": 1798587601,
-     "text": "Despite waning effectiveness with longer time since vaccination, respiratory syncytial virus (RSV) vaccination provides protection against RSV-associated emergency department encounters, hospitalization and critical illness across two RSV seasons, according to a study published online in the Annals of Internal Medicine."
+     "text": "Despite waning effectiveness with longer time since vaccination, respiratory syncytial virus (RSV) vaccination provides protection against RSV-associated emergency department encounters, hospitalization and critical illness across two RSV seasons, according to a study published online in the Annals of Internal Medicine.",
+     "summary_th": "การศึกษาในวารสาร Annals of Internal Medicine พบว่าประสิทธิภาพวัคซีน RSV ลดลงตามเวลา แต่ยังช่วยป้องกันการเข้าแผนกฉุกเฉิน การนอนโรงพยาบาล และอาการวิกฤตได้ตลอด 2 ฤดูกาล",
+     "importance": 2,
+     "numbers": [
+      "2 seasons"
+     ],
+     "tags": [
+      "rsv",
+      "vaccine"
+     ],
+     "entities": [
+      "Annals of Internal Medicine"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "5d2d2fa053bc",
@@ -1902,7 +2535,18 @@
      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQT3JlUmR6cVp3bmN5THFmN28yblZBLVNFc0NsX1Backd2VUtVZjVlTzNLdG5vdWh4R19aU3NDSlZzbWxBRGVFWDJHd2pzaUF2WUwySGhTRm4wZ0M0Z1FiU2YwT084bWRpcm4tdy1BVEVoMWZOa0tuRVl5UWtuQUdMZ3RnUmFBb3BYa28yMkNoeEdKN1BtZkNXWkpkMW9CRGViUWZ0TUJTeFEtSW56Y3Z4LUUtcU9sZl9RV05uXzU1UHJ1VGI5bFphencyNVBpYjhpOU5pMXgwRHcxY3ZVZmxiQVZaYw?oc=5",
      "source": "Macau Business",
      "published": 1798595186,
-     "text": "Lynk Pharmaceuticals Announces First Patient Dosed in Phase II Clinical Trial of LNK01004 Ointment for Chronic Hand Eczema Macau Business"
+     "text": "Lynk Pharmaceuticals Announces First Patient Dosed in Phase II Clinical Trial of LNK01004 Ointment for Chronic Hand Eczema Macau Business",
+     "summary_th": "Lynk Pharmaceuticals ประกาศให้ผู้ป่วยรายแรกได้รับยาในการทดลองระยะที่ 2 ของยาขี้ผึ้ง LNK01004 สำหรับโรคผื่นคันมือเรื้อรัง",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "clinical trial",
+      "eczema"
+     ],
+     "entities": [
+      "Lynk Pharmaceuticals"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "14116f4bf111",
@@ -1910,7 +2554,20 @@
      "link": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/",
      "source": "STAT News",
      "published": 1798536600,
-     "text": "STAT asked experts about the most important research in clinical AI published in 2026. Here are the papers they nominated, and why."
+     "text": "STAT asked experts about the most important research in clinical AI published in 2026. Here are the papers they nominated, and why.",
+     "summary_th": "STAT ขอให้ผู้เชี่ยวชาญเลือกงานวิจัยด้าน AI ทางคลินิกที่สำคัญที่สุดที่ตีพิมพ์ในปี 2026 และอธิบายเหตุผลของการเลือก",
+     "importance": 1,
+     "numbers": [
+      "2026"
+     ],
+     "tags": [
+      "clinical ai",
+      "research"
+     ],
+     "entities": [
+      "STAT"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "439106d5bd12",
@@ -1918,7 +2575,17 @@
      "link": "https://medicalxpress.com/news/2026-12-hours.html",
      "source": "Medical Xpress",
      "published": 1798578001,
-     "text": "Your eyes close and your mind shuts down the second your head hits the pillow, but you wake up 10 hours later still feeling tired. Many people complain about sleeping too little, but some struggle with the opposite problem: oversleeping."
+     "text": "Your eyes close and your mind shuts down the second your head hits the pillow, but you wake up 10 hours later still feeling tired. Many people complain about sleeping too little, but some struggle with the opposite problem: oversleeping.",
+     "summary_th": "บทความอธิบายสาเหตุที่อาจทำให้ยังรู้สึกเหนื่อยแม้นอนถึง 10 ชั่วโมง รวมถึงภาวะนอนมากเกินไป",
+     "importance": 0,
+     "numbers": [
+      "10 hours"
+     ],
+     "tags": [
+      "sleep"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "2aabe152aea2",
@@ -1926,7 +2593,22 @@
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hM0RFd2JuN2F5cTNnaHRGVDJCcklLWk9BRFA5NVhDbV85eU96MXpvV1RmbS14bEZGeDBEWWdYQUJPeDlrR1NsaTZsUHdmbHlQOUMxaFAtQmk1RVhpQ090MzNwck5uTzVoX0ZMSDhiNTFEVnBWT0E?oc=5",
      "source": "BigGo Finance",
      "published": 1798594500,
-     "text": "Hotgen Biotech's Affiliate Yaojing Gene Licenses Heart-Targeted siRNA Drug Overseas, with $28.5 Million Upfront and Near-Term Milestones BigGo Finance"
+     "text": "Hotgen Biotech's Affiliate Yaojing Gene Licenses Heart-Targeted siRNA Drug Overseas, with $28.5 Million Upfront and Near-Term Milestones BigGo Finance",
+     "summary_th": "บริษัทในเครือ Hotgen Biotech คือ Yaojing Gene อนุญาตให้ต่างประเทศใช้ยา siRNA ที่มุ่งเป้าหัวใจ โดยได้รับเงินล่วงหน้า $28.5 Million พร้อมไมล์สโตนระยะใกล้",
+     "importance": 2,
+     "numbers": [
+      "$28.5 Million"
+     ],
+     "tags": [
+      "licensing",
+      "sirna",
+      "biotech"
+     ],
+     "entities": [
+      "Hotgen Biotech",
+      "Yaojing Gene"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "948f9c3c5cb5",
@@ -1934,7 +2616,16 @@
      "link": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/",
      "source": "STAT News",
      "published": 1798536600,
-     "text": "Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply."
+     "text": "Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply.",
+     "summary_th": "อัตราการเสียชีวิตจากโอเวอร์โดสกลับมาอยู่ระดับก่อนช่วงโควิด แต่ผู้เชี่ยวชาญกังวลเรื่องการตัดงบการรักษาและแนวโน้มใหม่ในห่วงโซ่อุปทานยาเสพติด",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "drug policy",
+      "overdose"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "feb5ee5a753b",
@@ -1942,7 +2633,20 @@
      "link": "https://medicalxpress.com/news/2026-12-women-small-men-people-sizes.html",
      "source": "Medical Xpress",
      "published": 1798573201,
-     "text": "Scientists often use \"reference bodies\" to estimate things like medication doses, nutritional requirements and safe levels of radiation exposure. The problem is, the reference person is a 70kg (154-pound) white man. And what began as a mathematical reference point gradually shaped assumptions about what counted as \"normal\" and then as \"healthy\" or \"ideal.\" So how did we get here, and what does this mean for everyone else?"
+     "text": "Scientists often use \"reference bodies\" to estimate things like medication doses, nutritional requirements and safe levels of radiation exposure. The problem is, the reference person is a 70kg (154-pound) white man. And what began as a mathematical reference point gradually shaped assumptions about what counted as \"normal\" and then as \"healthy\" or \"ideal.\" So how did we get here, and what does this mean for everyone else?",
+     "summary_th": "บทความชี้ว่าการใช้ 'ร่างอ้างอิง' ชายหนัก 70kg ในการคำนวณยาและปริมาณต่างๆ ทำให้เกิดมาตรฐาน 'ปกติ' ที่ไม่ครอบคลุมผู้หญิงและคนที่มีขนาดตัวต่างกัน",
+     "importance": 1,
+     "numbers": [
+      "70kg"
+     ],
+     "tags": [
+      "medical research",
+      "gender bias"
+     ],
+     "entities": [
+      "STAT"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "64d31184381d",
@@ -1950,7 +2654,19 @@
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUYmxiR2hxRkJpQnp5WWxfY2FpZnhPcWlxOEo4VThPTmpVc0JwZmVuak43SXFHbUEtaGU5emhPVTh6ckgtbm5pTEh0UXNsc00?oc=5",
      "source": "매일경제",
      "published": 1798592118,
-     "text": "South Korean Biotech Shares Rally Ahead of J.P. Morgan Healthcare Conference: VUNO Hits Limit 매일경제"
+     "text": "South Korean Biotech Shares Rally Ahead of J.P. Morgan Healthcare Conference: VUNO Hits Limit 매일경제",
+     "summary_th": "หุ้นไบโอเทครเกาหลีใต้ปรับขึ้นก่อนงาน J.P. Morgan Healthcare Conference โดยหุ้น VUNO ขึ้นถึงเพดานราคาที่กำหนด",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "korea biotech",
+      "stocks"
+     ],
+     "entities": [
+      "VUNO",
+      "J.P. Morgan"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "b0469b6f7bba",
@@ -1958,7 +2674,19 @@
      "link": "https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/",
      "source": "STAT News",
      "published": 1798522200,
-     "text": "“I think we’re getting closer to talking about dementia for what it is: a problem of the mind,” writes Jason Karlawish."
+     "text": "“I think we’re getting closer to talking about dementia for what it is: a problem of the mind,” writes Jason Karlawish.",
+     "summary_th": "บทความความเห็นของ Jason Karlawish ระบุว่าเรากำลังเข้าใกล้การพูดถึงภาวะสมองเสื่อมตามสภาพจริงมากขึ้น คือปัญหาของจิตใจ",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "dementia",
+      "opinion"
+     ],
+     "entities": [
+      "Jason Karlawish",
+      "STAT"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "980df73aaa37",
@@ -1966,7 +2694,21 @@
      "link": "https://medicalxpress.com/news/2026-12-brain-proteins-clues-alcohol-disorder.html",
      "source": "Medical Xpress",
      "published": 1798567201,
-     "text": "In people with alcohol use disorder, there are differences in how certain proteins are distributed within brain cells. This is shown by a study in which researchers at Karolinska Institutet, Lund University, and Columbia University mapped thousands of proteins in the brain."
+     "text": "In people with alcohol use disorder, there are differences in how certain proteins are distributed within brain cells. This is shown by a study in which researchers at Karolinska Institutet, Lund University, and Columbia University mapped thousands of proteins in the brain.",
+     "summary_th": "งานวิจัยจาก Karolinska Institutet, Lund University และ Columbia University พบความแตกต่างในการกระจายโปรตีนบางชนิดภายในเซลล์สมองของผู้มีภาวะ alcohol use disorder",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "alcohol use disorder",
+      "brain",
+      "proteomics"
+     ],
+     "entities": [
+      "Karolinska Institutet",
+      "Lund University",
+      "Columbia University"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "b4ebfb47f5c8",
@@ -1974,7 +2716,20 @@
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81YWVBX3lnNTJSS2w3Y3kzM0dJQTdGTlFQUVJRQXVuZDZXQ29abVM2bkJfT01zY0JISGdsekpaWWRnZ1pXV3lDUnlaUXlrY1FxdDB6WlMyb0s?oc=5",
      "source": "파이낸셜뉴스",
      "published": 1798588638,
-     "text": "Prestige Biopharma Files for U.S. FDA Approval of Avastin Biosimilar 파이낸셜뉴스"
+     "text": "Prestige Biopharma Files for U.S. FDA Approval of Avastin Biosimilar 파이낸셜뉴스",
+     "summary_th": "Prestige Biopharma ยื่นขออนุมัติ FDA สำหรับยาชีวสิมิลาร์ของ Avastin",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "biosimilar",
+      "fda",
+      "avastin"
+     ],
+     "entities": [
+      "Prestige Biopharma",
+      "FDA"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "036d8c960822",
@@ -1982,7 +2737,19 @@
      "link": "https://medicalxpress.com/news/2026-12-chemistry-shortcut-personalized-mrna-cancer.html",
      "source": "Medical Xpress",
      "published": 1798563601,
-     "text": "Nagoya University researchers have developed a way to produce and purify mRNA within one week without using DNA templates. An mRNA vaccine for colon cancer made using this technique slowed down tumor growth in mice. The findings have been published in the Journal of the American Chemical Society."
+     "text": "Nagoya University researchers have developed a way to produce and purify mRNA within one week without using DNA templates. An mRNA vaccine for colon cancer made using this technique slowed down tumor growth in mice. The findings have been published in the Journal of the American Chemical Society.",
+     "summary_th": "นักวิจัย Nagoya University พัฒนาวิธีผลิตและทำ mRNA ให้บริสุทธิ์ภายในหนึ่งสัปดาห์โดยไม่ใช้ DNA เป็นแม่แบบ วัคซีน mRNA มะเร็งลำไส้ที่ผลิตด้วยวิธีนี้ทำให้เนื้องอกโตช้าลงในหนู",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "mrna",
+      "cancer vaccine"
+     ],
+     "entities": [
+      "Nagoya University",
+      "Journal of the American Chemical Society"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "ecbdef4cafed",
@@ -1990,7 +2757,18 @@
      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGTl9qUmQwUkp4dXNLUnZiMEk2SHJvQkZEZlZPUElJR1NxQm51ZE5MbERVSGJtMDZmTlZlTmt1N2Flb1JKS1g1b1BPSmtkSWNjOFJFcTNsTlkzWWdMVndUaVlJZmZjZG10Ml9nVklrUTdNdUJYZVYtQQ?oc=5",
      "source": "더파마뉴스",
      "published": 1798585800,
-     "text": "Samsung Bioepis’ SB27 biosimilar enters FDA review 더파마뉴스"
+     "text": "Samsung Bioepis’ SB27 biosimilar enters FDA review 더파마뉴스",
+     "summary_th": "Samsung Bioepis ยื่นยาชีวสิมิลาร์ SB27 เข้าสู่กระบวนการพิจารณาของ FDA",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "biosimilar",
+      "fda"
+     ],
+     "entities": [
+      "Samsung Bioepis"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "464f5027e381",
@@ -1998,7 +2776,19 @@
      "link": "https://medicalxpress.com/news/2026-12-blood-stem-cell-discovery-insights.html",
      "source": "Medical Xpress",
      "published": 1798560008,
-     "text": "Some of the most devastating childhood blood diseases begin before a child is even born. Now, researchers at the University of California San Diego and Rady Children's Hospital San Diego have uncovered fundamental differences in the biology of developing blood stem cells that could help explain why these cells are particularly vulnerable to disease."
+     "text": "Some of the most devastating childhood blood diseases begin before a child is even born. Now, researchers at the University of California San Diego and Rady Children's Hospital San Diego have uncovered fundamental differences in the biology of developing blood stem cells that could help explain why these cells are particularly vulnerable to disease.",
+     "summary_th": "นักวิจัย UC San Diego และ Rady Children's Hospital พบความแตกต่างพื้นฐานในชีววิทยาของเซลล์ต้นกำเนิดเลือดที่กำลังพัฒนา ซึ่งอาจอธิบายว่าทำไมเซลล์เหล่านี้เปราะบางต่อโรคเลือดในเด็ก",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "stem cells",
+      "pediatric"
+     ],
+     "entities": [
+      "UC San Diego",
+      "Rady Children's Hospital"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "a4c916e128d2",
@@ -2006,7 +2796,19 @@
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVHp2NHVsUW5QVXd1dUR4T2tNbGVRRkRCS3hkUXN5NnZPRHdubHlFNUpCMWdPa2RqTTVGVEVVaUlPamhwYl9xeGhsc21sdHVZR1VycEstQ2sxdVV4XzlWTl9NWmx0S05CenA2Yjhfdi1waUttN2pJRWhhdFo2bzlLYm9aMHdCVXRHY3lDUjUzUjY3cW9KYVpZY0lHamQ4VkNy?oc=5",
      "source": "HCP Live",
      "published": 1798583766,
-     "text": "Prospera RM+ Spinal Cord Stimulator Gains FDA Approval for Chronic Pain HCP Live"
+     "text": "Prospera RM+ Spinal Cord Stimulator Gains FDA Approval for Chronic Pain HCP Live",
+     "summary_th": "Prospera RM+ เครื่องกระตุ้นไขสันหลังได้รับอนุมัติจาก FDA สำหรับอาการปวดเรื้อรัง",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "fda approval",
+      "neurostimulation"
+     ],
+     "entities": [
+      "Prospera RM+",
+      "FDA"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "8f383f396e20",
@@ -2014,7 +2816,21 @@
      "link": "https://medicalxpress.com/news/2026-12-age-macular-degeneration-linked-broader.html",
      "source": "Medical Xpress",
      "published": 1798560006,
-     "text": "Researchers at Trinity College Dublin have shown that age-related macular degeneration, or AMD, can be linked with broader processes of aging in the immune system. AMD is the most common cause of central vision loss in people over the age of 50."
+     "text": "Researchers at Trinity College Dublin have shown that age-related macular degeneration, or AMD, can be linked with broader processes of aging in the immune system. AMD is the most common cause of central vision loss in people over the age of 50.",
+     "summary_th": "นักวิจัย Trinity College Dublin พบว่าโรคจอประสาทตาเสื่อมตามวัย (AMD) เชื่อมโยงกับการเปลี่ยนแปลงของระบบภูมิคุ้มกันที่กว้างขึ้นจากวัยที่มากขึ้น",
+     "importance": 1,
+     "numbers": [
+      "50"
+     ],
+     "tags": [
+      "amd",
+      "immunity",
+      "aging"
+     ],
+     "entities": [
+      "Trinity College Dublin"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "a82e33d2d707",
@@ -2022,7 +2838,19 @@
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRFViRDM1TWhoNHNSVG54bUpjN056VWZPTHhSSWN5QmNqZzB1ekNmZS16RHJ0UDkydW9Pb2FnanJ4QnJGaVNWcmFpdnAxcXNYUkZsX3I5bUtlTlVsc0VuNnZUVnY1dlBuaUlJcVZfdHR4Q3lDc1pQM1JBUk8yalpOMzVnVTZ3Z0ZaSXpvVkloX1FMR0xOb0ZtNQ?oc=5",
      "source": "JD Supra",
      "published": 1798582455,
-     "text": "Videos - At the Intersection of Biotech and AI with Janice Vatland JD Supra"
+     "text": "Videos - At the Intersection of Biotech and AI with Janice Vatland JD Supra",
+     "summary_th": "หัวข้อวิดีโอของ JD Supra เรื่องจุดที่ไบโอเทคกับ AI มาบรรจบกัน โดยมี Janice Vatland เป็นผู้พูด",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "biotech",
+      "ai"
+     ],
+     "entities": [
+      "JD Supra",
+      "Janice Vatland"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "6a9d0245ca44",
@@ -2030,7 +2858,17 @@
      "link": "https://medicalxpress.com/news/2026-12-ai-link-brain-depression-classification.html",
      "source": "Medical Xpress",
      "published": 1798557601,
-     "text": "Depression is a complex mental health condition associated with differences in brain structure and communication between brain regions. These patterns vary considerably among individuals, making consistent brain-based patterns difficult to identify. While clinical assessments remain essential, AI and neuroimaging offer opportunities to investigate this biological diversity."
+     "text": "Depression is a complex mental health condition associated with differences in brain structure and communication between brain regions. These patterns vary considerably among individuals, making consistent brain-based patterns difficult to identify. While clinical assessments remain essential, AI and neuroimaging offer opportunities to investigate this biological diversity.",
+     "summary_th": "นักวิจัยใช้ AI เชื่อมโยงโครงสร้างและการทำงานของสมองเพื่อช่วยจำแนกภาวะซึมเศร้าให้ดีขึ้น",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "depression",
+      "ai",
+      "neuroimaging"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "5559833e5248",
@@ -2038,7 +2876,20 @@
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY1NKbl9oMTAyRFVmUFlRSUM0endmTm9vVlNicDRDUWQwb2Z3SjUwWVBybFNhRG1BeWQ1eXk0Q0IyRDBDMUJ4cUlmT3pGMFBBRWExOTVYN3dVRXBrUmk5WTRmRk9nNVNxRHp0bGhGNklsUlVWUS1iV3NmQ195MHU3Q2d5U1VBRGc4cnFEaXoteVQ3cG41VlFUYjZ5SlNFbDRHYUpmYW1jMzVRT1BjRWFCU3QyUkw?oc=5",
      "source": "TradingView",
      "published": 1798582318,
-     "text": "Kane Biotech secures additional $500K unsecured loan TradingView"
+     "text": "Kane Biotech secures additional $500K unsecured loan TradingView",
+     "summary_th": "Kane Biotech ได้รับเงินกู้ไม่มีหลักประกันเพิ่มเติม $500K",
+     "importance": 1,
+     "numbers": [
+      "$500K"
+     ],
+     "tags": [
+      "loan",
+      "biotech"
+     ],
+     "entities": [
+      "Kane Biotech"
+     ],
+     "model": "claude/routine"
     }
    ]
   }
