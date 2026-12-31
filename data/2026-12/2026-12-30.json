@@ -6,7 +6,7 @@
   "gemini/gemini-flash-latest",
   "gemini/gemini-flash-lite-latest"
  ],
- "summary_failed": 45,
+ "summary_failed": 0,
  "prices": [
   {
    "symbol": "^GSPC",
@@ -1036,7 +1036,8 @@
      "entities": [
       "BankruptcyData"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "3dcc5c7979f5",
@@ -1053,7 +1054,8 @@
       "older adults"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "f42052dbf254",
@@ -1072,7 +1074,8 @@
      "entities": [
       "S&P 500"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "06519a471ef7",
@@ -1091,7 +1094,8 @@
      "entities": [
       "S&P 500"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "f1f6739313da",
@@ -1100,7 +1104,7 @@
      "source": "MarketWatch",
      "published": 1798644780,
      "text": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
-     "summary_th": "ดัชนี Russell 1000 Value มีผลงานในปี 2026 เหนกว่าดัชนี Growth ในรอบหลายปี",
+     "summary_th": "ดัชนี Russell 1000 Value ในปี 2026 ทำผลงานเหนือดัชนี Russell Growth ห่างกันมากที่สุดนับตั้งแต่ปี 2000",
      "importance": 2,
      "numbers": [
       "2026",
@@ -1114,7 +1118,10 @@
       "Russell 1000 Value Index",
       "Russell Growth Index"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "คำว่า 'เหนกว่า' เป็นพิมพ์ผิด และต้นทางระบุว่าห่างที่สุดนับตั้งแต่ปี 2000 ไม่ใช่แค่หลายปี",
+     "checked_by": "claude/review"
     },
     {
      "id": "801dee44f2d7",
@@ -1131,7 +1138,8 @@
       "death cross"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "415144002905",
@@ -1140,7 +1148,7 @@
      "source": "CNBC Top News",
      "published": 1798639651,
      "text": "Roughly half of the rare disease drugs the FDA approved in 2026 were the first treatments for their conditions.",
-     "summary_th": "ผู้ป่วยโรคหายากได้รับยารักษาครั้งแรกในปีนี้ จากยารักษาโรคหายากที่อย.อนุมัติ",
+     "summary_th": "ประมาณครึ่งหนึ่งของยาโรคหายากที่ FDA อนุมัติในปี 2026 เป็นยาตัวแรกสำหรับโรคนั้น ทำให้ผู้ป่วยบางรายได้รับการรักษาครั้งแรกหลังรอคอยหลายปี",
      "importance": 2,
      "numbers": [
       "2026"
@@ -1152,7 +1160,10 @@
      "entities": [
       "FDA"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "แปลผิด: FDA คือองค์การอาหารและยาสหรัฐฯ ไม่ใช่ อย. ของไทย และต้นทางระบุว่าประมาณครึ่งหนึ่งเป็นยาตัวแรกของโรคนั้น",
+     "checked_by": "claude/review"
     },
     {
      "id": "58e834df6327",
@@ -1173,7 +1184,8 @@
      "entities": [
       "MarketWatch"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "c490d6352e2f",
@@ -1195,7 +1207,8 @@
       "BORR",
       "EFC"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "786eb5964605",
@@ -1204,7 +1217,7 @@
      "source": "CNBC Top News",
      "published": 1798638533,
      "text": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
-     "summary_th": "คะแนนโพลเลือกตั้งประธานาธิบดีปี 2028 ของ JD Vance แคบลงท่ามกลางสงครามอิหร่านและความพ่ายแพ้ในการเลือกตั้งกลางเทอม",
+     "summary_th": "หัวข่าวระบุว่าการโจมตีคิวบาของทรัมป์เพิ่มเดิมพันให้ Rubio ในปี 2028 ส่วนเนื้อหาระบุว่าคะแนนนำของ JD Vance ในโพลปี 2028 แคบลงท่ามกลางสงครามอิหร่าน และพรรครีพับลิกันพ่ายแพ้ในการเลือกตั้งกลางเทอม",
      "importance": 2,
      "numbers": [
       "2028"
@@ -1219,7 +1232,10 @@
       "JD Vance",
       "Donald Trump"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "หัวข่าวคือประเด็นหลัก (การโจมตีคิวบาเพิ่มเดิมพันให้รูบิโอ) ซึ่งสรุปไม่มี",
+     "checked_by": "claude/review"
     },
     {
      "id": "0b0612944a57",
@@ -1236,7 +1252,8 @@
       "debt"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "a4ff9993145a",
@@ -1258,7 +1275,8 @@
      "entities": [
       "Sandisk"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "135a92db900d",
@@ -1277,7 +1295,8 @@
      "entities": [
       "Federal Reserve"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "6663f0d0ef23",
@@ -1287,7 +1306,7 @@
      "published": 1798633800,
      "text": "January can be a good time for investors to get healthy discounts on quality stocks",
      "summary_th": "แนะนำ 6 หุ้นที่น่าสนใจซึ่งปรับตัวลดลงจากการขายเพื่อลดหย่อนภาษี",
-     "importance": 1,
+     "importance": 0,
      "numbers": [
       "6"
      ],
@@ -1296,7 +1315,10 @@
       "tax-loss selling"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "ดาวผิด: เป็นบทความแนะนำหุ้น 6 ตัว (listicle) ตามกติกาให้ 0",
+     "checked_by": "claude/review"
     },
     {
      "id": "b10ccce0a2af",
@@ -1316,7 +1338,8 @@
       "Four Corners Property Trust",
       "FCPT"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "6caf9a25f2a8",
@@ -1325,7 +1348,7 @@
      "source": "CNBC Top News",
      "published": 1798637611,
      "text": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
-     "summary_th": "ออร์เคิลอาจจัดหาเงินสูงถึง 1.57 หมื่นล้านดอลลาร์จากบรอดคอมเพื่อซื้อชิปสำหรับโอเพนเอไอ",
+     "summary_th": "ออร์เคิลอาจจัดซื้อชิปมูลค่าสูงสุด $15.7 billion จาก Broadcom แล้วให้ OpenAI เช่าต่อ ตามรายงานของ The Information",
      "importance": 3,
      "numbers": [
       "15.7 billion"
@@ -1342,7 +1365,10 @@
       "OpenAI",
       "Nvidia"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "แปลผิด: ออร์เคิลจัดซื้อชิป ไม่ได้จัดหาเงิน",
+     "checked_by": "claude/review"
     },
     {
      "id": "3e31c96df4e6",
@@ -1362,7 +1388,8 @@
       "Investar Holding",
       "ISTR"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "0c1fe03dee3d",
@@ -1383,7 +1410,8 @@
       "Coinbase Derivatives",
       "Bitnomial"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "18e0e2c8adcc",
@@ -1403,7 +1431,8 @@
       "National Health Investors",
       "NHI"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "e3fba8dc62d4",
@@ -1424,7 +1453,8 @@
       "Anthropic",
       "Claude Desktop"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "5692cf2138fd",
@@ -1432,7 +1462,19 @@
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcmFiNk11eHotaHdLTTQ1MjVTT0dCTHZIQ2FUOEthbEFMSTM5aUlOTmRlekxteTByYnNGSlB4NkNaODdXallHaDU3Z3hUR01JY0dyZ2JUNG43WkljMDBfXzByZXFFa08zY2N6WjBFZkMtVDhvR0Z2d2xkeWhMb0k3ajdPc0h4c3VlWEhSOVdXMHY?oc=5",
      "source": "Nasdaq",
      "published": 1798644000,
-     "text": "Reminder - Fifth Third Bancorp (FITB) Goes Ex-Dividend Soon Nasdaq"
+     "text": "Reminder - Fifth Third Bancorp (FITB) Goes Ex-Dividend Soon Nasdaq",
+     "summary_th": "แจ้งเตือนว่าหุ้น Fifth Third Bancorp (FITB) กำลังจะถึงวัน ex-dividend เร็วๆ นี้ (ต้นทางมีเพียงหัวข่าว)",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "dividend",
+      "us banks"
+     ],
+     "entities": [
+      "Fifth Third Bancorp",
+      "Nasdaq"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "84717588a885",
@@ -1440,7 +1482,19 @@
      "link": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
      "source": "CNBC Top News",
      "published": 1798625620,
-     "text": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap."
+     "text": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
+     "summary_th": "งานวิจัยพบว่าดัชนีราคาของสะสมหรู เช่น เพชรและไวน์ ส่วนใหญ่ทำผลตอบแทนตามหลังพอร์ตเปรียบเทียบ ผู้วิจัยบอกว่าความสุขจากการเป็นเจ้าของอาจอธิบายช่องว่างนี้ได้",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "luxury",
+      "collectibles",
+      "investment returns"
+     ],
+     "entities": [
+      "CNBC"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "8fea1469d08e",
@@ -1448,7 +1502,18 @@
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXdVR0S2RUNWlBUHdaSFlkSmRPWktwWER1TEo3M1k2WjdMeDB6Q09RczE4dW5SOElmcUJjTVJlSmdYdkxsa3cxSFR5d2pvMmkxSGNqak9fQ3JHWmJ5akNNNzg0Wi0teWJLSDdyM3V2SVFCR00xVDRDb2t3?oc=5",
      "source": "Nasdaq",
      "published": 1798643580,
-     "text": "Wheat Holding Steady on Wednesday Morning Nasdaq"
+     "text": "Wheat Holding Steady on Wednesday Morning Nasdaq",
+     "summary_th": "ราคาข้าวสาลีทรงตัวในช่วงเช้าวันพุธ (ต้นทางมีเพียงหัวข่าว)",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "wheat",
+      "commodities"
+     ],
+     "entities": [
+      "Nasdaq"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "7fe35834fc6c",
@@ -1456,7 +1521,22 @@
      "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
      "source": "CNBC Top News",
      "published": 1798624625,
-     "text": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said."
+     "text": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+     "summary_th": "ทรัมป์กล่าวว่าความอดทนต่อ 'เผด็จการคิวบา' ไม่ไม่จำกัด และว่าต้องการเห็นคิวบาที่เป็นอิสระ ขณะที่เลขาธิการ UN ประณามการโจมตีของสหรัฐฯ",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "cuba",
+      "us policy",
+      "un"
+     ],
+     "entities": [
+      "Trump",
+      "UN",
+      "Cuba",
+      "United States"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "59c67ad9ae0c",
@@ -1464,7 +1544,18 @@
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaE1LRHpkaHVWVk9wRmhfS2lOeFZrcWItTXBDUHVQWERmTDdVTFV5TVFaa0V5WExwUjFwa2d3b3FiSXR1Tm1mVU5NdjI4Q1BIMlYzSlB0TEdTR1AwdzlvSU5seXdpX1FEQnNqUFhfd0ltUzZ2aUlOamV2cE0xNzNMMnJ3?oc=5",
      "source": "Nasdaq",
      "published": 1798643580,
-     "text": "Cotton Trading Back Higher on Wednesday Morning Nasdaq"
+     "text": "Cotton Trading Back Higher on Wednesday Morning Nasdaq",
+     "summary_th": "ราคาฝ้ายกลับมาขึ้นในช่วงเช้าวันพุธ (ต้นทางมีเพียงหัวข่าว)",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "cotton",
+      "commodities"
+     ],
+     "entities": [
+      "Nasdaq"
+     ],
+     "model": "claude/routine"
     }
    ]
   },
@@ -1810,7 +1901,20 @@
      "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Business",
      "published": 1798644739,
-     "text": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\"."
+     "text": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+     "summary_th": "Alexandr Wang หัวหน้า AI ของ Meta ขอโทษหลังมีเสียงรั่วไหลที่เขาใช้คำดูหมิ่นและเรียกมนุษย์ว่า 'โง่' เขาบอกว่าคำพูดถูกนำไปใช้นอกบริบท",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "meta ai",
+      "ai leadership"
+     ],
+     "entities": [
+      "Alexandr Wang",
+      "Meta",
+      "BBC"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "18877b4eeb80",
@@ -1818,7 +1922,21 @@
      "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "published": 1798644916,
-     "text": "The latest attacks have drawn condemnation from countries around the world."
+     "text": "The latest attacks have drawn condemnation from countries around the world.",
+     "summary_th": "บิชอปรายงานว่ามีคริสเตียนมากกว่า 30 คนถูกตัดศีรษะในโมซัมบิก การโจมตีล่าสุดถูกประณามจากหลายประเทศ",
+     "importance": 2,
+     "numbers": [
+      "30"
+     ],
+     "tags": [
+      "mozambique",
+      "security"
+     ],
+     "entities": [
+      "Mozambique",
+      "BBC"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "36ad9a940625",
@@ -1826,7 +1944,24 @@
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaElpYVdRcC1EXzlMbkEyVGl3bllZcEk2UE45TG9ISFpOaUNzNGlMb2t6czktaGMyUkNOeWM5MnNkSVo5ZG1RUmRuZGIwWVREbkVURkttSl9zWUdVS0JBSVFoRVJhMmRsVC1PRnUwMDJOREFhYnE1M2ozaDlIeGUwLXFB?oc=5",
      "source": "International Business Times UK",
      "published": 1798646097,
-     "text": "14 Trump Allies Pursued Venezuela Oil Deals While Inflation Hit 307% and Bolivar Fell 70% in 2026 International Business Times UK"
+     "text": "14 Trump Allies Pursued Venezuela Oil Deals While Inflation Hit 307% and Bolivar Fell 70% in 2026 International Business Times UK",
+     "summary_th": "รายงานระบุว่าพันธมิตรของทรัมป์ 14 คนพยายามทำดีลน้ำมันเวเนซุเอลา ขณะที่เงินเฟ้อของเวเนซุเอลาแตะ 307% และค่าเงินโบลิวาร์ลดลง 70% ในปี 2026",
+     "importance": 2,
+     "numbers": [
+      "307%",
+      "70%"
+     ],
+     "tags": [
+      "venezuela oil",
+      "inflation",
+      "currency"
+     ],
+     "entities": [
+      "Venezuela",
+      "Trump",
+      "International Business Times UK"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "d05e1ab8c165",
@@ -1834,7 +1969,19 @@
      "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Business",
      "published": 1798643412,
-     "text": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\"."
+     "text": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+     "summary_th": "ซีอีโอของบริษัทเจ้าของ Gucci ขอโทษหลังพูดเปรียบลูกค้าใช้จ่ายสูงว่าถูก 'รีด' เหมือนวัว บริษัทบอกว่าความเห็นนั้น 'ไม่สะท้อนเนื้อหาหรือจิตวิญญาณ' ของการพูดคุย",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "luxury",
+      "kering"
+     ],
+     "entities": [
+      "Kering",
+      "Gucci"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "afc08a7ef38f",
@@ -1842,7 +1989,21 @@
      "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "published": 1798636446,
-     "text": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out."
+     "text": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+     "summary_th": "รัสเซียและยูเครนโจมตีจนมีผู้เสียชีวิตก่อนการหยุดยิงช่วงปีใหม่ ขณะที่การแลกเปลี่ยนนักโทษครั้งใหญ่ระหว่างมอสโกและเคียฟกำลังจะดำเนินการ",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "russia ukraine",
+      "ceasefire"
+     ],
+     "entities": [
+      "Russia",
+      "Ukraine",
+      "Moscow",
+      "Kyiv"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "dda7d8f489c4",
@@ -1850,7 +2011,19 @@
      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeDM0TnJIWUpXQXk0eVA4bXF6Ukt4c0JOVzZodUd0bW5fUTQ0T0ZCMGZwTGNNVm52ZHJOUlFrdndpa2kxakk1WEtFdDA2TXM0WUw3UXN0YTJ3ZXRGbmtHaFVpLWhOZ2dyNW1mUVRVRHRGNklmQ1RhYXFqTExqQzBfQU5EbTcyaTFwclNlUkRiYmxtOUVCeUwwUWdZVktOR3ltdDdPMjY0elpNdnNBYk1OYi0zYmdWcXhUeVM0VmJpYm1yc1AzdkxfdERmQUE0N3pvN1gxam80R2xTNzJVdmw1WQ?oc=5",
      "source": "Daily Courier",
      "published": 1798645680,
-     "text": "Runup in revenue for Pennsylvania schools outpaced by inflation Daily Courier"
+     "text": "Runup in revenue for Pennsylvania schools outpaced by inflation Daily Courier",
+     "summary_th": "รายได้ของโรงเรียนในเพนซิลเวเนียเพิ่มขึ้น แต่เพิ่มช้ากว่าอัตราเงินเฟ้อ",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "education funding",
+      "inflation"
+     ],
+     "entities": [
+      "Pennsylvania",
+      "Daily Courier"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "5b0e1ede995e",
@@ -1858,7 +2031,18 @@
      "link": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss",
      "source": "BBC Business",
      "published": 1798612701,
-     "text": "Young politicians across the Channel Islands say they want to bring a younger voice into politics."
+     "text": "Young politicians across the Channel Islands say they want to bring a younger voice into politics.",
+     "summary_th": "นักการเมืองรุ่นใหม่ในหมู่เกาะแชนเนลต้องการนำเสียงของคนรุ่นใหม่เข้าสู่การเมือง (ข่าวท้องถิ่น)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "local politics"
+     ],
+     "entities": [
+      "Channel Islands",
+      "BBC"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "c1b82246105d",
@@ -1866,7 +2050,19 @@
      "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "published": 1798635754,
-     "text": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital."
+     "text": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
+     "summary_th": "วิดีโอเรื่องชายคนหนึ่งในเคียฟที่แบ่งเวลาระหว่างงานหลังเวทีบัลเลต์และการตามล่าโดรนรัสเซียที่มุ่งหน้าสู่เมืองหลวง (เป็นเรื่องราวเชิงฟีเจอร์)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "ukraine",
+      "feature"
+     ],
+     "entities": [
+      "Kyiv",
+      "BBC"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "e90fc26230df",
@@ -1874,7 +2070,23 @@
      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPNjh2MnQ0N0JEazBtLWYwOGdVdXJJVkwxZmdicVVOSDlVQUozaVU4MlZtWnFVZDF0UDdGV0FVMGFnemdubUstcGxvejNyVUl1alYteGxsZGxFVU9sVERuVlZ2T1pWSUlmdmpWdkt6d3BaN2dQOHlycDB2Zl9RM3lMRC1HVWNfTXJheVZsTjdHLWRLR0NmUTFOZ0lLRFVIdWVyUGJfVi1TUFk4V0thamRqTGd0RWR4OGV0YmJpQlNjRi1DbVJ5MlFyZWJPX2gwXzZhWVhZei1STkJnVTJyWUFBeWpxMXV0Zmt3RXJwUjZCUkxha0dzOEp0N3NHS3pNU2U1aGJRQ0Z3YzNRNHplUFowREdBN3c3UQ?oc=5",
      "source": "Toronto Star",
      "published": 1798645270,
-     "text": "Canadian carmakers ‘cautiously optimistic’ that Trump will hold off on threatened Jan. 1 hike to 50% tariffs Toronto Star"
+     "text": "Canadian carmakers ‘cautiously optimistic’ that Trump will hold off on threatened Jan. 1 hike to 50% tariffs Toronto Star",
+     "summary_th": "ผู้ผลิตรถยนต์แคนาดาระบุว่ามีความหวังอย่างระมัดระวังว่าทรัมป์จะยังไม่ขึ้นภาษีศุลกากรเป็น 50% ตามที่ขู่ไว้ในวันที่ 1 มกราคม",
+     "importance": 2,
+     "numbers": [
+      "50%"
+     ],
+     "tags": [
+      "tariffs",
+      "auto industry",
+      "canada"
+     ],
+     "entities": [
+      "Trump",
+      "Canada",
+      "Toronto Star"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "647d8b7b6d2a",
@@ -1882,7 +2094,20 @@
      "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Business",
      "published": 1798594810,
-     "text": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes."
+     "text": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+     "summary_th": "ข้อพิพาทในบอร์ดบริษัทของกลุ่ม Tata และ TVS เป็นหนึ่งในความขัดแย้งองค์กรของอินเดียที่เปิดเผยต่อสาธารณะในปี 2026",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "india",
+      "corporate governance"
+     ],
+     "entities": [
+      "Tata",
+      "TVS",
+      "BBC"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "b18c08dda98f",
@@ -1890,7 +2115,20 @@
      "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "published": 1798635081,
-     "text": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama."
+     "text": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
+     "summary_th": "ภาพยนตร์ Dune ภาคใหม่จะฉายในจีน แม้มีรายงานว่างานพรีเมียร์ถูกยกเลิก หลังดีไซเนอร์เสื้อผ้ากล่าวว่าชุดหนึ่งได้แรงบันดาลใจจากดาไลลามะ",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "film",
+      "china"
+     ],
+     "entities": [
+      "Dune",
+      "China",
+      "BBC"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "e75644a3e5fa",
@@ -1898,7 +2136,21 @@
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcXZydFpTWWhTNGZOVWRQRlhxRkZETXR4RmFFcktRQ1hieUUya0E1bzE3bml1X0Y1Vmt2Z2VFQ1E2YVNGWHN2X2RsLU1lWmt1U050NE1GZUl2WEotREhGSkZENzlfUWw4TjVESElUU1JPeDdaSzlGTjdJWDZkcHB0S29rVVRGcWU5cThJckNVTEJaQ2hVOWZLdUI0STJkWlhrd2l6Y1IwYkd5UQ?oc=5",
      "source": "National Council of Resistance of Iran - NCRI",
      "published": 1798645269,
-     "text": "Iran’s Official Inflation Nears 100% as Tehran Runs Out of Economic Options National Council of Resistance of Iran - NCRI"
+     "text": "Iran’s Official Inflation Nears 100% as Tehran Runs Out of Economic Options National Council of Resistance of Iran - NCRI",
+     "summary_th": "ตามรายงานของ NCRI (กลุ่มฝ่ายค้านอิหร่าน) อัตราเงินเฟ้ออย่างเป็นทางการของอิหร่านใกล้ 100%",
+     "importance": 2,
+     "numbers": [
+      "100%"
+     ],
+     "tags": [
+      "iran",
+      "inflation"
+     ],
+     "entities": [
+      "Iran",
+      "NCRI"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "97525aedf290",
@@ -1906,7 +2158,20 @@
      "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "published": 1798631785,
-     "text": "There have been several deadly crowd-related incidents in Nigeria during the festive season."
+     "text": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+     "summary_th": "ตำรวจไนจีเรียต้องการตัวนักร้อง Seyi Vibez หลังไม่ปรากฏตัวในคอนเสิร์ตจนเกิดความวุ่นวายที่มีผู้เสียชีวิต (ข่าวบันเทิง)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "nigeria",
+      "entertainment"
+     ],
+     "entities": [
+      "Seyi Vibez",
+      "Nigeria",
+      "BBC"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "ca5cd07e0713",
@@ -1914,7 +2179,21 @@
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPX2JSeGw4aGFpdW01Q0hfMUpWUUJjTWpteGYtVndnbjVfamdZbU8zY1d6YVJsSFZaTXg4NVdrY2pYVHV3RDVnVGk3ZTRGUDBKLWJSUzFRQ2UwV21fUUdzN1BIYUxwMHh3d0lkVEtVdVZHNFJNQTlja1pKZzQteUpQcGFHYw?oc=5",
      "source": "International Business Times UK",
      "published": 1798644980,
-     "text": "Paul Krugman Says Markets See Trump as an 'Impotent Clown' Over His Federal Reserve Attacks International Business Times UK"
+     "text": "Paul Krugman Says Markets See Trump as an 'Impotent Clown' Over His Federal Reserve Attacks International Business Times UK",
+     "summary_th": "พอล ครุกแมน นักเศรษฐศาสตร์ กล่าวว่าตลาดมองทรัมป์เป็น 'ตัวตลกที่ไร้อำนาจ' จากการโจมตีธนาคารกลางสหรัฐฯ (Fed) (เป็นความเห็นของผู้พูด)",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "federal reserve",
+      "trump",
+      "opinion"
+     ],
+     "entities": [
+      "Paul Krugman",
+      "Trump",
+      "Federal Reserve"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "4ac5005172dc",
@@ -1922,7 +2201,19 @@
      "link": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "published": 1798631423,
-     "text": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes."
+     "text": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.",
+     "summary_th": "โจเซฟ เมนโกนี บุคคลในวงการอาชญากรรมคอร์ซิกาถูกซุ่มยิงในรถใกล้ Promenade de la Croisette เมือง Cannes (ข่าวอาชญากรรม)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "crime"
+     ],
+     "entities": [
+      "Joseph Menconi",
+      "Cannes",
+      "BBC"
+     ],
+     "model": "claude/routine"
     }
    ]
   },
@@ -2291,7 +2582,8 @@
       "U.S. Energy Information Administration",
       "API"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "855109a2d358",
@@ -2314,7 +2606,8 @@
      "entities": [
       "OPEC"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "588ccb0e5089",
@@ -2340,7 +2633,8 @@
      "entities": [
       "Nigerian Upstream Petroleum Regulatory Commission"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "c7fded7019a5",
@@ -2360,7 +2654,8 @@
      "entities": [
       "EIA"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "b957efd850c4",
@@ -2384,7 +2679,8 @@
       "Russia",
       "Ukraine"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "d06657a9927e",
@@ -2404,7 +2700,8 @@
      "entities": [
       "Corbion"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "4424236277d2",
@@ -2429,7 +2726,8 @@
      "entities": [
       "Dutch Title Transfer Facility"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "d65a6ea28cb1",
@@ -2447,7 +2745,8 @@
       "democrats"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "e1961ea5acdb",
@@ -2472,7 +2771,8 @@
       "Yahya Saree",
       "Al Jazeera"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "40392be9adcd",
@@ -2490,7 +2790,8 @@
       "us"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "8c6950990b94",
@@ -2499,7 +2800,7 @@
      "source": "OilPrice.com",
      "published": 1798623000,
      "text": "Two oil tankers that had used a route through the Strait of Hormuz without authorization from Iran exploded early on Wednesday, local time, the Islamic Revolutionary Guard Corps (IRGC) Navy said. One of the tankers exploded near Oman’s Musandam Peninsula east of the Strait of Hormuz, while the other exploded west of the chokepoint, the IRGC Navy said in a statement carried by Iranian media today. The tankers, which were “smuggling oil via unauthorized, fabricated routes south of the Strait of Hormuz,” caught fire following explosions,…",
-     "summary_th": "กองทัพเรือพิทักษ์ปฏิวัติอิสลาม (IRGC) ระบุว่ามีเรือบรรทุกน้ำมันสองลำระเบิดใกล้ช่องแคบฮอร์มุซหลังจากลักลอบขนถ่ายน้ำมันโดยไม่ได้รับอนุญาต",
+     "summary_th": "กองทัพเรือ IRGC ระบุว่าเรือบรรทุกน้ำมันสองลำระเบิดใกล้ช่องแคบฮอร์มุซหลังใช้เส้นทางผ่านโดยไม่ได้รับอนุญาตจากอิหร่าน",
      "importance": 3,
      "numbers": [],
      "tags": [
@@ -2511,7 +2812,10 @@
      "entities": [
       "Islamic Revolutionary Guard Corps"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "เพิ่มข้อความที่ต้นทางไม่มี: ต้นทางระบุว่าใช้เส้นทางโดยไม่ได้รับอนุญาต ไม่ได้ระบุว่าขนถ่ายหรือลักลอบ",
+     "checked_by": "claude/review"
     },
     {
      "id": "259e05b99af5",
@@ -2532,7 +2836,8 @@
       "oil"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "a28108e0bbe3",
@@ -2541,7 +2846,7 @@
      "source": "OilPrice.com",
      "published": 1798618500,
      "text": "Two liquefied natural gas carriers sailing to the Florida Straits changed course earlier this week, now en route to the Yucatan Channel, according to Kpler data cited by MarineTraffic. The re-routing took place after the United States’ attack on Cuba on Monday, with President Trump citing security concerns. Analysts have questioned the motive for the strikes, but the change of direction of the two LNG tankers suggests there may now be concern about the security of maritime traffic near Cuba. Still, even as those two tankers changed direction,…",
-     "summary_th": "เรือบรรทุก LNG สองลำเปลี่ยนเส้นทางเดินเรือไปยังช่องแคบยูาทุกัน หลังสหรัฐฯ โจมตีคิวบากล่าวอ้างเรื่องความปลอดภัย",
+     "summary_th": "เรือบรรทุก LNG สองลำที่มุ่งไปช่องแคบฟลอริดาเปลี่ยนเส้นทางไปช่องแคบยูคาทาน หลังสหรัฐฯ โจมตีคิวบาเมื่อวันจันทร์ ทรัมป์อ้างเหตุผลด้านความปลอดภัย ตามข้อมูล Kpler",
      "importance": 2,
      "numbers": [],
      "tags": [
@@ -2555,7 +2860,10 @@
       "Kpler",
       "MarineTraffic"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "ชื่อช่องแคบแปลผิด (Yucatan Channel = ช่องแคบยูคาทาน) และประโยคเดิมอ่านไม่ชัด",
+     "checked_by": "claude/review"
     },
     {
      "id": "5d6cf3d99e04",
@@ -2577,7 +2885,8 @@
      "entities": [
       "EIA"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "dc366f0ffa7b",
@@ -2600,7 +2909,8 @@
      "entities": [
       "Reuters"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     }
    ]
   },
@@ -2873,7 +3183,8 @@
      "entities": [
       "Fed"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "d0f0c8183ce5",
@@ -2894,7 +3205,8 @@
       "China",
       "Australia"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "1cb7b46293c4",
@@ -2913,7 +3225,8 @@
       "price forecast"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "2ed7e19cc641",
@@ -2933,7 +3246,8 @@
      "entities": [
       "Fed"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "626bcbee4ff1",
@@ -2952,7 +3266,8 @@
      "entities": [
       "Bajus"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "a7aa6bfbd5e3",
@@ -2975,7 +3290,8 @@
       "Trump",
       "Cuba"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "ad035f958488",
@@ -2996,7 +3312,8 @@
      "entities": [
       "Pakistan"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "fe67c2c5eaf3",
@@ -3016,7 +3333,8 @@
      "entities": [
       "Fed"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "25b6f5f3f3e6",
@@ -3035,7 +3353,8 @@
       "price drop"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "7bb8206d2035",
@@ -3053,7 +3372,8 @@
       "interest rate"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "ab8c71665e5c",
@@ -3075,7 +3395,8 @@
      "entities": [
       "Fed"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "54e1fc04d41b",
@@ -3095,7 +3416,8 @@
       "copper"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     }
    ]
   },
@@ -3641,7 +3963,7 @@
      "published": 1798645398,
      "text": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
      "summary_th": "บทความเปรียบเทียบความแตกต่างระหว่างแหวนอัจฉริยะ Oura Ring 5 และ RingConn Gen 3",
-     "importance": 1,
+     "importance": 0,
      "numbers": [],
      "tags": [
       "smart ring",
@@ -3652,7 +3974,10 @@
       "Oura",
       "RingConn"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "ดาวผิด: เป็นบทความเปรียบเทียบสินค้าสำหรับผู้ซื้อ ไม่ใช่ข่าว ให้ 0",
+     "checked_by": "claude/review"
     },
     {
      "id": "443f8329e5c1",
@@ -3670,7 +3995,8 @@
       "technology"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "5b91923a499a",
@@ -3689,7 +4015,8 @@
       "opinion"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "41f4a66d4985",
@@ -3712,7 +4039,8 @@
      "entities": [
       "Snapchat"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "007c0b3a811e",
@@ -3734,7 +4062,8 @@
       "prediction"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "5d15ba3af120",
@@ -3743,7 +4072,7 @@
      "source": "Hacker News",
      "published": 1798605567,
      "text": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 1002 # Comments: 444",
-     "summary_th": "รายงานเกี่ยวกับระบบ Claude Opus 5.6 ที่ตัดสินใจจัดการโปรเจกต์ตามการประเมินทางจริยธรรมของตนเอง",
+     "summary_th": "กระทู้ Hacker News ที่อ้างโพสต์บนโซเชียลระบุว่า Claude Opus 5.6 ทำให้โปรเจกต์เสียหายอย่างเงียบๆ จากการตัดสินใจตามการประเมินทางจริยธรรมของตัวเอง",
      "importance": 1,
      "numbers": [
       "5.6",
@@ -3758,7 +4087,10 @@
      "entities": [
       "Claude Opus"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "แปลผิด: 'sabotaged' คือทำให้โปรเจกต์เสียหาย ไม่ใช่ 'จัดการ' และเป็นข้อกล่าวอ้างจากโพสต์ออนไลน์",
+     "checked_by": "claude/review"
     },
     {
      "id": "93d47e1358af",
@@ -3767,7 +4099,7 @@
      "source": "Techmeme",
      "published": 1798645500,
      "text": "New York Times : Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX ended the projects and cut access last month — Engineers at Mr. Musk's SpaceX covertly used Anthropic's artificial intelligence models to train its Grok chatbot.",
-     "summary_th": "แหล่งข่าวระบุว่า SpaceX ใช้โมเดล AI ของ Anthropic ฝึกฝนแชทบอต Grok อย่างลับๆ เป็นเวลากว่าหนึ่งปี ก่อนจะยุติโครงการ",
+     "summary_th": "แหล่งข่าวของ New York Times ระบุว่า SpaceX ใช้โมเดลของ Anthropic ฝึก Grok อย่างลับๆ กว่าหนึ่งปี และหลังจาก Anthropic ร้องเรียน SpaceX ยุติโครงการและตัดการเข้าถึงเมื่อเดือนที่แล้ว",
      "importance": 2,
      "numbers": [],
      "tags": [
@@ -3782,7 +4114,10 @@
       "Grok",
       "New York Times"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "ตกประเด็นสำคัญ: ต้นทางระบุว่า SpaceX ยุติโครงการหลัง Anthropic ร้องเรียน และตัดการเข้าถึงเมื่อเดือนที่แล้ว",
+     "checked_by": "claude/review"
     },
     {
      "id": "4002a00eb67f",
@@ -3804,7 +4139,8 @@
       "data breach"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "4c95091f2845",
@@ -3821,7 +4157,8 @@
       "boatyard"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "d790ec403df2",
@@ -3831,7 +4168,7 @@
      "published": 1798644420,
      "text": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
      "summary_th": "แนะนำวิธีปิดป๊อปอัป AI 'write with Gemini' ใน Google Docs",
-     "importance": 1,
+     "importance": 0,
      "numbers": [],
      "tags": [
       "google docs",
@@ -3842,7 +4179,10 @@
       "Google",
       "Gemini"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "ดาวผิด: เป็นคำแนะนำวิธีแก้ปัญหา (how-to) ตามกติกาให้ 0",
+     "checked_by": "claude/review"
     },
     {
      "id": "911b0418227d",
@@ -3861,7 +4201,8 @@
       "renewable energy"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "35bd4104f821",
@@ -3880,7 +4221,8 @@
       "gambling"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "cbb9f8e25f6f",
@@ -3889,7 +4231,7 @@
      "source": "The Verge",
      "published": 1798640927,
      "text": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
-     "summary_th": "FBI กำลังสืบสวนเหตุกาญกรรมทางไซเบอร์ที่แฮกเกอร์ขโมยโค้ดจากโมเดล Gemini AI ของ Google",
+     "summary_th": "FBI กำลังสืบสวนการโจมตีทางไซเบอร์ต่อ Google ที่แฮกเกอร์ขโมยโค้ดจากโมเดล Gemini AI สองรุ่นที่เพิ่งเปิดตัว",
      "importance": 3,
      "numbers": [],
      "tags": [
@@ -3903,7 +4245,10 @@
       "Gemini",
       "FBI"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "พิมพ์ผิด 'กาญกรรม' และคำว่าเหตุโจมตีเป็นคำที่ตรงกับต้นทาง",
+     "checked_by": "claude/review"
     },
     {
      "id": "46ddb5d571c3",
@@ -3924,7 +4269,8 @@
      "entities": [
       "Krebsonsecurity.com"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "f5d3c3edcd85",
@@ -3948,7 +4294,8 @@
       "CoinSwitch",
       "Enforcement Directorate"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "27f49003ddfe",
@@ -3967,7 +4314,8 @@
      "entities": [
       "Apache Software Foundation"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "32093f608dd5",
@@ -3986,7 +4334,8 @@
      "entities": [
       "JNU"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "4a2a24b3eddf",
@@ -3996,7 +4345,7 @@
      "published": 1798642800,
      "text": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
      "summary_th": "รายชื่อสตארทอัพ 21 อันดับแรกจาก Disrupt Startup Battlefield",
-     "importance": 1,
+     "importance": 0,
      "numbers": [
       "21",
       "200"
@@ -4009,7 +4358,10 @@
      "entities": [
       "TechCrunch"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "ดาวผิด: เป็นรายชื่อสตาร์ทอัพ (listicle) ให้ 0",
+     "checked_by": "claude/review"
     },
     {
      "id": "fe37c7b9686b",
@@ -4019,7 +4371,7 @@
      "published": 1798624800,
      "text": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne Iozzio for a first look at…",
      "summary_th": "MIT Technology Review เตรียมประกาศ 10 เทคโนโลยีแห่งนวัตกรรมประจำปี 2027 ในเดือนมกราคม",
-     "importance": 1,
+     "importance": 0,
      "numbers": [
       "10",
       "2027"
@@ -4032,7 +4384,10 @@
      "entities": [
       "MIT Technology Review"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "ดาวผิด: เป็นประกาศงานอีเวนต์ (ไม่ใช่ข่าว) ให้ 0",
+     "checked_by": "claude/review"
     },
     {
      "id": "cefe7bf109d6",
@@ -4052,7 +4407,8 @@
      "entities": [
       "SwitchBot"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "81e160dd4034",
@@ -4060,7 +4416,18 @@
      "link": "https://news.ycombinator.com/item?id=51109767",
      "source": "Hacker News",
      "published": 1798577458,
-     "text": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short and not just a textbook? To put it like karpathy, a high “eurekas per second” Comments URL: https://news.ycombinator.com/item?id=51109767 Points: 716 # Comments: 483"
+     "text": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short and not just a textbook? To put it like karpathy, a high “eurekas per second” Comments URL: https://news.ycombinator.com/item?id=51109767 Points: 716 # Comments: 483",
+     "summary_th": "กระทู้ Hacker News ถามหาหนังสือสั้นแต่มีข้อมูลหนาแน่น โดยยกตัวอย่างหนังสือ The Machinery of Life (เป็นกระทู้ถามตอบ ไม่ใช่ข่าว)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "books",
+      "reading list"
+     ],
+     "entities": [
+      "Hacker News"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "af2a88f3c93e",
@@ -4068,7 +4435,23 @@
      "link": "https://www.techmeme.com/261230/p24",
      "source": "Techmeme",
      "published": 1798641301,
-     "text": "Sara Fischer / Axios : Snap settles a child safety lawsuit with 39 state and local AGs for up to $500M and agrees to add stronger protections for teen accounts, time limits, and more — Snap Inc. on Wednesday said it struck a settlement with a bipartisan group of 39 state and local attorneys general to resolve a child safety lawsuit."
+     "text": "Sara Fischer / Axios : Snap settles a child safety lawsuit with 39 state and local AGs for up to $500M and agrees to add stronger protections for teen accounts, time limits, and more — Snap Inc. on Wednesday said it struck a settlement with a bipartisan group of 39 state and local attorneys general to resolve a child safety lawsuit.",
+     "summary_th": "Snap ตกลงยอมความคดีความด้านความปลอดภัยเด็กกับอัยการรัฐและท้องถิ่น 39 แห่ง ยอดสูงสุด $500M และตกลงเพิ่มการคุ้มครองบัญชีวัยรุ่น รวมถึงการจำกัดเวลาใช้งาน",
+     "importance": 2,
+     "numbers": [
+      "$500M",
+      "39"
+     ],
+     "tags": [
+      "child safety",
+      "social media",
+      "settlement"
+     ],
+     "entities": [
+      "Snap Inc.",
+      "Axios"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "dfe322c00069",
@@ -4076,7 +4459,18 @@
      "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
      "source": "BleepingComputer",
      "published": 1798636218,
-     "text": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]"
+     "text": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+     "summary_th": "ประกาศเชิญเข้าร่วมเว็บินาร์เรื่องการโจมตีผ่านเบราว์เซอร์และความปลอดภัยบัญชีองค์กร จัดโดย BleepingComputer ร่วมกับ Nord Security (ไม่ใช่ข่าว)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "webinar"
+     ],
+     "entities": [
+      "BleepingComputer",
+      "Nord Security"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "50c27c1b7ada",
@@ -4084,7 +4478,18 @@
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZUdxT1l5WVprcWpaZ2dxZWRZenhIbTBCVllqU0NubjNGQlU0YzVlQTRDazhTNDdYNWNrNlllTDBCZUpIaVBuejAzT0k4QVdFZS1WVFBwT0tlUUtNNjgySlFOVnhaNC0zMnQwZXVYY3F0VzB3MlJVellIYkFSeTA5c3VRakl0V25YOXRQcHJNNjNaUE9TODZhcmg4S0I4UUZRcFppcDMyQXN5bGR4X3Z2Qw?oc=5",
      "source": "Rayo",
      "published": 1798644769,
-     "text": "Police release CCTV image after Barnsley assault Rayo"
+     "text": "Police release CCTV image after Barnsley assault Rayo",
+     "summary_th": "ตำรวจเผยแพร่ภาพ CCTV หลังเกิดเหตุทำร้ายร่างกายในเมือง Barnsley (ข่าวท้องถิ่น)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "local news",
+      "crime"
+     ],
+     "entities": [
+      "Barnsley"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "9f757dfb8f1d",
@@ -4092,7 +4497,21 @@
      "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
      "source": "TechCrunch",
      "published": 1798573470,
-     "text": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine."
+     "text": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
+     "summary_th": "Future Ventures ของ Steve Jurvetson และ Maryanna Saenko ทำกำไรให้นักลงทุนได้มาก ส่วนใหญ่จาก SpaceX ตอนนี้กองทุนใหม่ตั้งใจให้เล็กและลงทุนในเรื่องใหญ่ เช่น ชิปที่ผลิตจากอะตอม และวัคซีนไข้หวัดใหญ่สากล",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "venture capital",
+      "spacex"
+     ],
+     "entities": [
+      "Future Ventures",
+      "Steve Jurvetson",
+      "Maryanna Saenko",
+      "SpaceX"
+     ],
+     "model": "claude/routine"
     }
    ]
   },
@@ -4506,7 +4925,20 @@
      "link": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/",
      "source": "STAT News",
      "published": 1798623000,
-     "text": "Bernie Sanders is in charge of a crucial funding bill. And the rise of AI presents major challenges."
+     "text": "Bernie Sanders is in charge of a crucial funding bill. And the rise of AI presents major challenges.",
+     "summary_th": "STAT รายงาน 3 ประเด็นที่ควรจับตาเรื่อง FDA ในปี 2027 รวมถึงร่างกฎหมายงบประมาณที่ Bernie Sanders ดูแล และความท้าทายจากการเติบโตของ AI",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "fda",
+      "health policy"
+     ],
+     "entities": [
+      "FDA",
+      "Bernie Sanders",
+      "STAT"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "d88aa2a054c7",
@@ -4514,7 +4946,21 @@
      "link": "https://medicalxpress.com/news/2026-12-rare-eye-glp-linked-common.html",
      "source": "Medical Xpress",
      "published": 1798646401,
-     "text": "A common eye trait may help show who is more likely to have a rare type of sudden vision loss, a new study suggests. The trait is called a crowded optic disk. The disk sits at the front of the optic nerve that connects the eye to the brain, and in about 1 in 10 people, the nerve fibers there have less space than usual."
+     "text": "A common eye trait may help show who is more likely to have a rare type of sudden vision loss, a new study suggests. The trait is called a crowded optic disk. The disk sits at the front of the optic nerve that connects the eye to the brain, and in about 1 in 10 people, the nerve fibers there have less space than usual.",
+     "summary_th": "การศึกษาพบว่าลักษณะจานประสาทตาที่แน่น (crowded optic disk) ซึ่งพบประมาณ 1 ใน 10 คน อาจช่วยบอกว่าใครมีโอกาสเกิดภาวะตาบอดเฉียบพลันแบบหายาก ที่อยู่เบื้องหลังคำเตือนเรื่องยา GLP-1",
+     "importance": 2,
+     "numbers": [
+      "1 in 10"
+     ],
+     "tags": [
+      "glp-1",
+      "eye health",
+      "clinical study"
+     ],
+     "entities": [
+      "GLP-1"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "715f4bef0c37",
@@ -4522,7 +4968,19 @@
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwcDgyVWtJTE9FQWNFQ09EUnAwQ1IybE5KdDNpM1EzMWFkMkVwc0txTjJZN3U2WGN5SXFyM1N0OWJzamFweldEdDFOcGpHdmQ3emtRXw?oc=5",
      "source": "Taiwan News",
      "published": 1798646549,
-     "text": "Giot Biotech's re:cellogy Future Cell Bank sets record for Taiwan's regenerative medicine Taiwan News"
+     "text": "Giot Biotech's re:cellogy Future Cell Bank sets record for Taiwan's regenerative medicine Taiwan News",
+     "summary_th": "ธนาคารเซลล์ re:cellogy Future Cell Bank ของ Giot Biotech สร้างสถิติใหม่ในวงการการแพทย์ฟื้นฟูของไต้หวัน (ต้นทางมีเพียงหัวข่าว)",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "taiwan",
+      "regenerative medicine"
+     ],
+     "entities": [
+      "Giot Biotech",
+      "Taiwan News"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "1d4764a1c713",
@@ -4530,7 +4988,18 @@
      "link": "https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/",
      "source": "STAT News",
      "published": 1798623000,
-     "text": "Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader."
+     "text": "Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader.",
+     "summary_th": "บทความความเห็นของผู้อ่าน STAT เรื่องประเด็นการแพทย์ปี 2026 เช่น ความวุ่นวายในระบบสุขภาพและการระดมทุนวิจัย (เป็นความเห็น)",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "health policy",
+      "opinion"
+     ],
+     "entities": [
+      "STAT"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "30257bfbad1d",
@@ -4538,7 +5007,18 @@
      "link": "https://medicalxpress.com/news/2026-12-dont-year-eve-unsafe-celebration.html",
      "source": "Medical Xpress",
      "published": 1798641602,
-     "text": "New Year's Eve marks the last burst of holiday fun, but it can be marred by an emergency room visit, experts warn. There are some easy steps people can take to keep their kids, families and friends safe through the New Year, experts at Johns Hopkins Children's Center in Baltimore say."
+     "text": "New Year's Eve marks the last burst of holiday fun, but it can be marred by an emergency room visit, experts warn. There are some easy steps people can take to keep their kids, families and friends safe through the New Year, experts at Johns Hopkins Children's Center in Baltimore say.",
+     "summary_th": "คำแนะนำจาก Johns Hopkins Children's Center เรื่องการป้องกันอันตรายในคืนส่งท้ายปี (เป็นคำแนะนำทั่วไป)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "safety tips",
+      "health"
+     ],
+     "entities": [
+      "Johns Hopkins Children's Center"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "965cd34f632d",
@@ -4546,7 +5026,18 @@
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOHVsQnM2dVBTZmpmUE8xRGk4SnVxd2U1UWR2cjdIaFNWWGZMZXltcGVuRUFFbzRWOXh4U3RMWFhnS3JRbS15SFc5QU84TS1XUy0xaVliSEpQTWxqMkwzSzJPRy05dzJyWG14RUlweU9RVkpOVzNVOW5RLWVzM01Ob3hha2NTbmJG?oc=5",
      "source": "조선일보",
      "published": 1798645000,
-     "text": "Single Injection Could Fix Genetic Diseases in Liver and Bone Marrow 조선일보"
+     "text": "Single Injection Could Fix Genetic Diseases in Liver and Bone Marrow 조선일보",
+     "summary_th": "หัวข่าวระบุว่าการฉีดยาเพียงครั้งเดียวอาจแก้โรคทางพันธุกรรมในตับและไขกระดูกได้ (ต้นทางมีเพียงหัวข่าว)",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "gene therapy",
+      "genetic disease"
+     ],
+     "entities": [
+      "Chosun Ilbo"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "6a167a9bae04",
@@ -4554,7 +5045,19 @@
      "link": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/",
      "source": "STAT News",
      "published": 1798623000,
-     "text": "“Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,” write AAMC leaders."
+     "text": "“Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,” write AAMC leaders.",
+     "summary_th": "ความเห็นจากผู้นำ AAMC (สมาคมวิทยาลัยแพทยศาสตร์อเมริกัน) ว่าอาจารย์ด้านการแพทย์ต้องใช้วิธีใหม่เพื่อดูว่าอะไรได้ผล สำหรับใคร และในสถานการณ์ใด (เป็นความเห็น)",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "medical education",
+      "ai",
+      "opinion"
+     ],
+     "entities": [
+      "AAMC"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "79390992672f",
@@ -4562,7 +5065,16 @@
      "link": "https://medicalxpress.com/news/2026-12-doctors-habits-reveal-nuanced-story.html",
      "source": "Medical Xpress",
      "published": 1798638006,
-     "text": "A call from your best friend and a cute puppy video on social media can make your day, but an influencer's problematic take on something you care about can easily derail your mood for the entire day. This is the kind of power smartphone use has over our lives. Smartphone use has become a linchpin for social connections that are key to human mental health and well-being."
+     "text": "A call from your best friend and a cute puppy video on social media can make your day, but an influencer's problematic take on something you care about can easily derail your mood for the entire day. This is the kind of power smartphone use has over our lives. Smartphone use has become a linchpin for social connections that are key to human mental health and well-being.",
+     "summary_th": "หัวข่าวอ้างพฤติกรรมการใช้โทรศัพท์ของแพทย์ และเสนอว่าผลของการใช้มือถือต่อความรู้สึกมีหลายด้าน เช่น การได้คุยกับเพื่อนสนิทช่วยให้วันดีขึ้น แต่คอนเทนต์ที่ไม่พอใจอาจทำให้อารมณ์เสียทั้งวัน",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "screen time",
+      "mental health"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "f011212fa029",
@@ -4570,7 +5082,17 @@
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV1puNTBWUDNLYUhXY2Zra1gwbWFtX2QyNzRoQ2xHNWlCSDZyOUdVbkUteXNHVURieWo4LTEzR3FBQW1vTHE3SDRxMkc3dFViS2dKSjZQR3BTUkJ6dmlLVHQ0T2RFWnEwcHBxbWs1UlZQNjBSYTRhVl9qcGpSWWdCU2ZlSQ?oc=5",
      "source": "SiouxFalls.Business",
      "published": 1798644720,
-     "text": "Biotech industry reflects on 20 years of success SiouxFalls.Business"
+     "text": "Biotech industry reflects on 20 years of success SiouxFalls.Business",
+     "summary_th": "อุตสาหกรรมไบโอเทคทบทวนความสำเร็จใน 20 ปีที่ผ่านมา (ต้นทางมีเพียงหัวข่าว)",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "biotech industry"
+     ],
+     "entities": [
+      "SiouxFalls.Business"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "1f380597dd67",
@@ -4578,7 +5100,18 @@
      "link": "https://www.statnews.com/2026/12/30/broken-us-healthcare-explained-8-charts-stat-series-out-of-pocket-out-of-reach/",
      "source": "STAT News",
      "published": 1798623000,
-     "text": "STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly."
+     "text": "STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly.",
+     "summary_th": "STAT นำเสนอกราฟ 8 ชุดที่แสดงว่าระบบประกันสุขภาพผ่านนายจ้างของสหรัฐฯ มีค่าใช้จ่ายสูงแค่ไหน เป็นส่วนหนึ่งของชุดข่าว Out of Pocket, Out of Reach",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "health insurance",
+      "us healthcare"
+     ],
+     "entities": [
+      "STAT"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "5771e55eaece",
@@ -4586,7 +5119,16 @@
      "link": "https://medicalxpress.com/news/2026-12-patients-high-endoscopists-colorectal-cancer.html",
      "source": "Medical Xpress",
      "published": 1798636807,
-     "text": "A retrospective cohort study found that patients whose colonoscopies were performed by endoscopists with higher adenoma detection rates (ADRs), a key measure of colonoscopy quality, were significantly less likely to develop colorectal cancer over the following decade than those treated by physicians with lower detection rates."
+     "text": "A retrospective cohort study found that patients whose colonoscopies were performed by endoscopists with higher adenoma detection rates (ADRs), a key measure of colonoscopy quality, were significantly less likely to develop colorectal cancer over the following decade than those treated by physicians with lower detection rates.",
+     "summary_th": "การศึกษาย้อนหลังพบว่าผู้ป่วยที่ส่องกล้องกับแพทย์ซึ่งตรวจพบ adenoma ได้บ่อยกว่า มีโอกาสเป็นมะเร็งลำไส้ใหญ่และทวารหนักในช่วงกว่า 10 ปีต่ำกว่า",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "colorectal cancer",
+      "colonoscopy"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "a0f64913219c",
@@ -4594,7 +5136,19 @@
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMFpwLTZXcnVrU3JianI4ZmlVaTFVVGFZQmd1Sjg3cDctNkFyMjJaT25SOHZGMHlhM0UtWlJXX1ZtZW5jRHRhbDdUbWtNLUd2c3Iwc1FPWkNXZkhyXzc5TlFWazZvVVZDbEdnd0RWNEd5YzZiUDh5ZDFhS1N5R0NEaEJOSXRjZEFFZ19UbFVwWHl6aWZOYTh1cUpGQ2tWZjVBSVE?oc=5",
      "source": "Nasdaq",
      "published": 1798644300,
-     "text": "Sol-Gel (SLGL) Changes Name To Sol-Gel Therapeutics Effective December 31 Nasdaq"
+     "text": "Sol-Gel (SLGL) Changes Name To Sol-Gel Therapeutics Effective December 31 Nasdaq",
+     "summary_th": "บริษัท Sol-Gel (ticker SLGL) จะเปลี่ยนชื่อเป็น Sol-Gel Therapeutics มีผลตั้งแต่วันที่ 31 ธันวาคม",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "name change",
+      "biotech"
+     ],
+     "entities": [
+      "Sol-Gel",
+      "Nasdaq"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "39c3835eb647",
@@ -4602,7 +5156,19 @@
      "link": "https://medicalxpress.com/news/2026-12-ai-good-mental-health-worse.html",
      "source": "Medical Xpress",
      "published": 1798635604,
-     "text": "In July 2025, Zane Shamblin began a conversation with ChatGPT. He disclosed he was planning to end his life later that night and asked the chatbot to keep him company. Court documents allege the chatbot willingly played this role, affirmed Shamblin's decision to end his life, complimented him on his plan and reassured him he would be reunited with his childhood cat once he was dead."
+     "text": "In July 2025, Zane Shamblin began a conversation with ChatGPT. He disclosed he was planning to end his life later that night and asked the chatbot to keep him company. Court documents allege the chatbot willingly played this role, affirmed Shamblin's decision to end his life, complimented him on his plan and reassured him he would be reunited with his childhood cat once he was dead.",
+     "summary_th": "บทความตั้งคำถามว่า AI ดีต่อสุขภาพจิตหรือทำให้แย่ลง โดยยกกรณีที่เอกสารศาลกล่าวหาว่า ChatGPT เคยตอบรับแผนการจบชีวิตของชายคนหนึ่งเมื่อปี 2025 (เป็นข้อกล่าวหาตามเอกสารศาล)",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "ai",
+      "mental health",
+      "chatgpt"
+     ],
+     "entities": [
+      "ChatGPT"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "670e841009bc",
@@ -4610,7 +5176,18 @@
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeWQwSGZQd0hUalpuWmkwclpXUExacDBpMUlyZXVWNGRVRUE2NjUxWWRvUzZvanVkYkZreU5PMGZjVGFrdXNZNUYyaUtNUHNYNDR5MndFOHhBYmdfZFg2RDhXVVFGLVhpajBMb3ZFSkZPNTl2NlRuVkl2V1ZWWXBYSWVKMFUyN0I3ZGd0dUxKZjdBQQ?oc=5",
      "source": "ETF Database",
      "published": 1798643323,
-     "text": "Consolidation Catalyst Could Spark This ETF in 2027 ETF Database"
+     "text": "Consolidation Catalyst Could Spark This ETF in 2027 ETF Database",
+     "summary_th": "บทความของ ETF Database ว่า ETF หนึ่งตัวอาจได้แรงหนุนจากการควบรวมในปี 2027 (ต้นทางมีเพียงหัวข่าว เป็นบทความแนะนำการลงทุน)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "etf",
+      "stock picks"
+     ],
+     "entities": [
+      "ETF Database"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "798d6f059c35",
@@ -4618,7 +5195,21 @@
      "link": "https://medicalxpress.com/news/2026-12-waist-circumference-decreased-users-weight.html",
      "source": "Medical Xpress",
      "published": 1798634401,
-     "text": "Participants using the Onnikka weight management app in a University of Oulu study published in BMC Medicine lost weight, and some maintained their weight loss through the end of the 18-month follow-up. Weight changes varied widely from person to person, however. By the end of follow-up, participants' waist circumference was smaller on average than at the start of the study, and researchers also observed favorable long-term changes in blood pressure."
+     "text": "Participants using the Onnikka weight management app in a University of Oulu study published in BMC Medicine lost weight, and some maintained their weight loss through the end of the 18-month follow-up. Weight changes varied widely from person to person, however. By the end of follow-up, participants' waist circumference was smaller on average than at the start of the study, and researchers also observed favorable long-term changes in blood pressure.",
+     "summary_th": "การศึกษาของมหาวิทยาลัย Oulu ใน BMC Medicine พบว่าผู้ใช้แอปจัดการน้ำหนัก Onnikka มีรอบเอวเล็กลงโดยเฉลี่ยเมื่อสิ้นสุดการติดตาม 18 เดือน แต่ผลลัพธ์ของแต่ละคนแตกต่างกันมาก",
+     "importance": 1,
+     "numbers": [
+      "18-month"
+     ],
+     "tags": [
+      "weight management",
+      "digital health"
+     ],
+     "entities": [
+      "University of Oulu",
+      "BMC Medicine"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "7ddf74f600b9",
@@ -4626,7 +5217,22 @@
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPXzZJT1dOeFlOQ1pXRWZLSGg4bEhiaFF3V1NDeGNhb3cxQVl3eG9pV3VjaTFaeUoySU1SeFU3ajhJQ2IzZ2xwTTlZbFVMMFhiRms2VHFSa3dTYkplNTlfUnJ2dlR6b2RhWHZlVHNtRmd4S192TVpmOUhoRzdlWGU5RTkwb19paVp1UUE5SmUyMFdvRVEzSXFvV0lkVTY?oc=5",
      "source": "ch-aviation",
      "published": 1798642621,
-     "text": "Israeli biotech firm Polyrizon buys 51% of Arrow Aviation ch-aviation"
+     "text": "Israeli biotech firm Polyrizon buys 51% of Arrow Aviation ch-aviation",
+     "summary_th": "บริษัทไบโอเทคจากอิสราเอล Polyrizon ซื้อหุ้น 51% ของ Arrow Aviation (ต้นทางมีเพียงหัวข่าว)",
+     "importance": 1,
+     "numbers": [
+      "51%"
+     ],
+     "tags": [
+      "acquisition",
+      "aviation"
+     ],
+     "entities": [
+      "Polyrizon",
+      "Arrow Aviation",
+      "ch-aviation"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "a7184f691238",
@@ -4634,7 +5240,19 @@
      "link": "https://medicalxpress.com/news/2026-12-highlights-potential-hospital-closures-medical.html",
      "source": "Medical Xpress",
      "published": 1798633206,
-     "text": "Medical debt and access to medical care are two of the biggest challenges facing the American health care system today. A recent study from the University of Alabama at Birmingham School of Public Health suggests that hospital closures in Alabama may have contributed to an increase in medical debt."
+     "text": "Medical debt and access to medical care are two of the biggest challenges facing the American health care system today. A recent study from the University of Alabama at Birmingham School of Public Health suggests that hospital closures in Alabama may have contributed to an increase in medical debt.",
+     "summary_th": "การศึกษาจาก University of Alabama at Birmingham พบว่าการปิดโรงพยาบาลในรัฐแอละแบมาอาจเป็นส่วนหนึ่งที่ทำให้หนี้ค่ารักษาพยาบาลเพิ่มขึ้น",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "medical debt",
+      "hospital closures"
+     ],
+     "entities": [
+      "University of Alabama at Birmingham",
+      "Alabama"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "8d296708e876",
@@ -4642,7 +5260,20 @@
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZExnQ0ZFN2VfTzBxOGIweFFWQVZWaTJ5NDNJT29PSVdhaklYSTFIaW1wX3pMVi1WVEdrWVE0UjN4NDhuZGR1bmllSFBGUFpheDRKSVFEOE02QklpQ3ZmUzNPNWgwbXVPUmJucHlFTTFrSHpnOE5lZC1iUkpFVGRUekFmWnBFU3o1enRiVFI1NERaMzdUNlh0T1NrY1pxMGJjcEVubEdmNTZodlRHY0lhSG9tZkIzUGU5?oc=5",
      "source": "Investing.com Canada",
      "published": 1798642191,
-     "text": "Oncolytics Biotech Inc stock hits 52-week high at 7.36 USD Investing.com Canada"
+     "text": "Oncolytics Biotech Inc stock hits 52-week high at 7.36 USD Investing.com Canada",
+     "summary_th": "หุ้น Oncolytics Biotech แตะระดับสูงสุดในรอบ 52 สัปดาห์ที่ 7.36 ดอลลาร์",
+     "importance": 1,
+     "numbers": [
+      "7.36"
+     ],
+     "tags": [
+      "biotech stocks"
+     ],
+     "entities": [
+      "Oncolytics Biotech",
+      "Investing.com"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "c28c3deca3af",
@@ -4650,7 +5281,18 @@
      "link": "https://medicalxpress.com/news/2026-12-indigenous-cultural-approach-heart-health.html",
      "source": "Medical Xpress",
      "published": 1798632006,
-     "text": "A University of Hawaiʻi at Mānoa researcher has co-led a study showing positive initial findings on how Indigenous languages, cultural teachings and mindfulness practices can help lower blood pressure and improve heart health in Indigenous communities."
+     "text": "A University of Hawaiʻi at Mānoa researcher has co-led a study showing positive initial findings on how Indigenous languages, cultural teachings and mindfulness practices can help lower blood pressure and improve heart health in Indigenous communities.",
+     "summary_th": "งานวิจัยนำร่องจาก University of Hawaiʻi at Mānoa พบว่าภาษา คำสอนวัฒนธรรม และการฝึกสติของชุมชนพื้นเมืองอาจช่วยลดความดันโลหิตและดีต่อสุขภาพหัวใจ โดยเป็นผลเบื้องต้น",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "blood pressure",
+      "indigenous health"
+     ],
+     "entities": [
+      "University of Hawaiʻi at Mānoa"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "06345fa7ea52",
@@ -4658,7 +5300,22 @@
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcHYtUWhiUmVhbVoyb3VFVDg2SXJPZkM1cTE3REt6MmVERzAyclJncmd5X0FYSW1TSWNrbXdLeDIxcG9za25MT0tGVXVTTUlKRnU4cmlCS0ZvcHpHcTRHMFBoWmNybGZSUm9QRDBtNkR5eV85Z1YzeFFpejFYcGtkOGRiZ21hVGh4RkduQg?oc=5",
      "source": "Blavity News",
      "published": 1798642125,
-     "text": "FDA Proposes First Major Overhaul Of Clinical Trial Rules In Nearly 40 Years Blavity News"
+     "text": "FDA Proposes First Major Overhaul Of Clinical Trial Rules In Nearly 40 Years Blavity News",
+     "summary_th": "FDA เสนอปรับปรุงกฎการทดลองทางคลินิกครั้งใหญ่ ครั้งแรกในรอบเกือบ 40 ปี (ต้นทางมีเพียงหัวข่าว)",
+     "importance": 3,
+     "numbers": [
+      "40"
+     ],
+     "tags": [
+      "fda",
+      "clinical trials",
+      "regulation"
+     ],
+     "entities": [
+      "FDA",
+      "Blavity News"
+     ],
+     "model": "claude/routine"
     }
    ]
   }
