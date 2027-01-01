@@ -2,9 +2,10 @@
  "date": "2027-01-01",
  "collected_at": "2027-01-01T08:55:53+07:00",
  "models": [
+  "claude/routine",
   "gemini/gemini-flash-lite-latest"
  ],
- "summary_failed": 45,
+ "summary_failed": 0,
  "prices": [
   {
    "symbol": "^GSPC",
@@ -496,7 +497,8 @@
       "White House",
       "Canada"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "2b9fe6ab1c80",
@@ -516,7 +518,8 @@
       "portfolio"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "cb128ee7dfd1",
@@ -537,7 +540,8 @@
      "entities": [
       "JetBlue"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "87350b338230",
@@ -558,7 +562,8 @@
       "FAA",
       "Air Space Intelligence"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "d89bf1b65ddd",
@@ -568,7 +573,7 @@
      "published": 1798750740,
      "text": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
      "summary_th": "บทความยอดนิยมเกี่ยวกับเรื่องการเกษียณอายุภาษีและประกันสังคมในปี 2026",
-     "importance": 1,
+     "importance": 0,
      "numbers": [
       "2026"
      ],
@@ -580,7 +585,10 @@
      "entities": [
       "Dolly Parton"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "บทความรวมยอดนิยม (listicle) ไม่ใช่ข่าวเด่น",
+     "checked_by": "claude/review"
     },
     {
      "id": "f934f7f9ef03",
@@ -602,7 +610,8 @@
       "Nasdaq 100",
       "S&P500"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "e211b21a773f",
@@ -621,7 +630,8 @@
      "entities": [
       "Investing Club"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "b7dd7fcd62c6",
@@ -644,7 +654,8 @@
      "entities": [
       "Nvidia"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "fdfe6fb097df",
@@ -654,7 +665,7 @@
      "published": 1798766400,
      "text": "This Dirt Cheap $9 Space Stock Could Make You Filthy Rich Nasdaq",
      "summary_th": "บทความแนะนำหุ้นอวกาศราคา 9 ดอลลาร์",
-     "importance": 1,
+     "importance": 0,
      "numbers": [
       "$9"
      ],
@@ -663,7 +674,10 @@
       "stocks"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "บทความแนะนำหุ้นเชิงโปรโมต ไม่ใช่ข่าว",
+     "checked_by": "claude/review"
     },
     {
      "id": "8fbbe720eeff",
@@ -672,7 +686,7 @@
      "source": "CNBC Top News",
      "published": 1798739133,
      "text": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
-     "summary_th": "กองกำลังฮูตีวางทุ่นระเบิดในจุดยุทธศาสตร์น้ำมันบริเวณทะเลแดงตอนใต้",
+     "summary_th": "กองทัพซาอุฯ ระบุว่ากลุ่มฮูตีวางทุ่นระเบิดในจุดคอขวดน้ำมันทางตอนใต้ของทะเลแดง และกองกำลังพันธมิตรพบและเก็บกู้ทุ่นระเบิดทางเรือได้แล้ว 26 ลูก",
      "importance": 2,
      "numbers": [
       "26"
@@ -685,7 +699,10 @@
      "entities": [
       "Houthis"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "ต้นทางระบุว่ากองกำลังพันธมิตรพบและเก็บกู้ทุ่นระเบิดได้ 26 ลูก ส่วนการวางทุ่นเป็นข้อกล่าวอ้างของกองทัพซาอุฯ จึงต้องระบุเป็นการอ้าง",
+     "checked_by": "claude/review"
     },
     {
      "id": "0244569e8379",
@@ -705,7 +722,8 @@
       "housing market"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "d860997df223",
@@ -724,7 +742,8 @@
      "entities": [
       "Lucid"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "718fce58b79e",
@@ -745,7 +764,8 @@
       "NSA",
       "Hassett"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "cbef03b02cd0",
@@ -766,7 +786,8 @@
       "stocks"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "ba6cfef24ff7",
@@ -785,7 +806,8 @@
      "entities": [
       "Hycroft Mining"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "4ca95e7aca26",
@@ -806,7 +828,8 @@
       "nuclear"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "b0ab8ff6e560",
@@ -826,7 +849,8 @@
       "retirement"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "8b35a6a93497",
@@ -847,7 +871,8 @@
      "entities": [
       "Viasat"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "fabf3b4e4c5f",
@@ -868,7 +893,8 @@
      "entities": [
       "S&P 500"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "4d246bfbcc5e",
@@ -887,7 +913,8 @@
      "entities": [
       "FB Financial"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "b377f3e2fcc0",
@@ -914,7 +941,8 @@
       "Amazon",
       "Tesla"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "d2538820b9f9",
@@ -932,7 +960,8 @@
       "volatility"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "0e5b99b6375e",
@@ -949,7 +978,8 @@
       "commodities"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "c6f0ec8e6192",
@@ -968,7 +998,8 @@
       "commodities"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "c444596ff463",
@@ -988,7 +1019,8 @@
      "entities": [
       "Iran"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     }
    ]
   },
@@ -1013,7 +1045,8 @@
       "payments"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "e044c17659b4",
@@ -1032,7 +1065,8 @@
       "kashmir"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "29cd60d00946",
@@ -1056,7 +1090,8 @@
       "Trump",
       "Canada"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "72d697f95165",
@@ -1073,7 +1108,8 @@
       "household bills"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "5860664b91dc",
@@ -1093,7 +1129,8 @@
       "Kiefer Sutherland",
       "Uber"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "e54ebe23d069",
@@ -1115,7 +1152,8 @@
       "U.S.",
       "Iran"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "6bcf637391ba",
@@ -1132,7 +1170,8 @@
       "business"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "755a75d505bf",
@@ -1152,7 +1191,8 @@
      "entities": [
       "South Africa"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "90a0929c4edd",
@@ -1173,7 +1213,8 @@
       "Carney",
       "US"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "ade397af5f39",
@@ -1195,7 +1236,8 @@
       "payments"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "f98e7f950aef",
@@ -1218,7 +1260,8 @@
       "Canada",
       "China"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "464e214252ce",
@@ -1243,7 +1286,8 @@
       "Canada",
       "Carney"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "3a5b7fcc3677",
@@ -1262,7 +1306,8 @@
       "celebrations"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "f377b6e42eea",
@@ -1286,7 +1331,8 @@
       "White House",
       "Canada"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "3ccf670547e9",
@@ -1308,7 +1354,8 @@
       "US",
       "Israel"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     }
    ]
   },
@@ -1337,7 +1384,8 @@
       "National Oil Corporation",
       "Sirte Basin"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "4cf64ba82d07",
@@ -1360,7 +1408,8 @@
       "Donald Trump",
       "Tehran"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "a2ca902f0323",
@@ -1383,7 +1432,8 @@
       "Donald Trump",
       "White House"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "329986aec5a5",
@@ -1406,7 +1456,8 @@
      "entities": [
       "Energy Ministry"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "21cd7b462f90",
@@ -1430,7 +1481,8 @@
       "Marco Rubio",
       "Vladimir Putin"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "7ac8a3a744eb",
@@ -1452,7 +1504,8 @@
      "entities": [
       "Donald Trump"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "7a4a23063dbd",
@@ -1481,7 +1534,8 @@
       "Brent",
       "Houthis"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "9b452a47eaae",
@@ -1501,7 +1555,8 @@
       "treasury yields"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "c220edf32523",
@@ -1527,7 +1582,8 @@
       "European Union",
       "Vladimir Putin"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "13d84fd79daa",
@@ -1543,7 +1599,8 @@
       "oil prices"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "e30490ab8ea0",
@@ -1576,7 +1633,8 @@
      "entities": [
       "Baker Hughes"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "bf66ad04119b",
@@ -1594,7 +1652,8 @@
       "market rally"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "7bbf02505af5",
@@ -1628,7 +1687,8 @@
       "West Texas Intermediate",
       "The New York Times"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "59175dfba717",
@@ -1648,7 +1708,8 @@
      "entities": [
       "EIA"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "e139e95ec2b1",
@@ -1657,7 +1718,7 @@
      "source": "TradingView",
      "published": 1798757222,
      "text": "Soybeans rise with crude, extending annual gain; corn, wheat sag TradingView",
-     "summary_th": "ราคากากถั่วเหลืองปรับตัวสูงขึ้นตามราคาน้ำมันดิบ ขยายช่วงกำไรรายปี ขณะที่ข้าวโพดและข้าวสาลีปรับตัวลดลง",
+     "summary_th": "ราคาถั่วเหลืองปรับตัวสูงขึ้นตามราคาน้ำมันดิบ ขยายช่วงกำไรรายปี ขณะที่ข้าวโพดและข้าวสาลีปรับตัวลดลง",
      "importance": 1,
      "numbers": [],
      "tags": [
@@ -1666,7 +1727,10 @@
       "commodities"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "คำแปลผิด: Soybeans คือถั่วเหลือง ไม่ใช่กากถั่วเหลือง",
+     "checked_by": "claude/review"
     }
    ]
   },
@@ -1693,7 +1757,8 @@
      "entities": [
       "South Korea"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "ab0ff7404306",
@@ -1714,7 +1779,8 @@
       "Surat",
       "Rajkot"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "f3ffc7b91c42",
@@ -1736,7 +1802,8 @@
       "Pune",
       "Nagpur"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "384187596c55",
@@ -1745,7 +1812,7 @@
      "source": "StockMarket.et",
      "published": 1798748477,
      "text": "Gold Cost Ethiopia’s Central Bank ETB 149 Billion, Dwarfing Its Reported Loss StockMarket.et",
-     "summary_th": "ทองคำทำให้ธนาคารกลางเอธิโอเปียมีต้นทุน 1.49 แสนล้าน ETB ซึ่งสูงกว่าผลขาดทุนที่รายงานไว้",
+     "summary_th": "ทองคำทำให้ธนาคารกลางเอธิโอเปียมีต้นทุน ETB 149 Billion ซึ่งสูงกว่าผลขาดทุนที่รายงานไว้",
      "importance": 1,
      "numbers": [
       "149"
@@ -1758,7 +1825,10 @@
      "entities": [
       "Ethiopia"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "ตัวเลขถูกแปลงเป็นหน่วยไทย ต้องคงตามต้นทาง",
+     "checked_by": "claude/review"
     },
     {
      "id": "58768d0d9ac2",
@@ -1782,7 +1852,8 @@
       "Kalyan Jewellers",
       "UBS"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "7e9c38d0f931",
@@ -1801,7 +1872,8 @@
      "entities": [
       "Reuters"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "4ac92829bb4c",
@@ -1824,7 +1896,8 @@
       "Mumbai",
       "Kochi"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "4793f78fb6f4",
@@ -1844,7 +1917,8 @@
      "entities": [
       "IMF"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "4ca3b2665d53",
@@ -1861,7 +1935,8 @@
       "usd"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "110ababfb4cd",
@@ -1883,7 +1958,8 @@
      "entities": [
       "Fed"
      ],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "60a989bb03fb",
@@ -1903,7 +1979,8 @@
       "outlook"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "checked_by": "claude/review"
     },
     {
      "id": "3a4f67da872e",
@@ -1912,7 +1989,7 @@
      "source": "GoldSilver",
      "published": 1798737765,
      "text": "Silver Jumps 3.8% as Gold Rises. Can Both Keep Climbing in 2027? GoldSilver",
-     "summary_th": "ราคากำลังเงินปรับตัวพุ่งขึ้น 3.8% พร้อมกับราคาทองคำที่ปรับตัวสูงขึ้น",
+     "summary_th": "ราคาเงินพุ่งขึ้น 3.8% พร้อมกับราคาทองคำที่ปรับตัวสูงขึ้น",
      "importance": 1,
      "numbers": [
       "3.8%"
@@ -1922,7 +1999,10 @@
       "gold"
      ],
      "entities": [],
-     "model": "gemini/gemini-flash-lite-latest"
+     "model": "gemini/gemini-flash-lite-latest",
+     "fixed_by": "claude/review",
+     "fix_reason": "คำแปลผิด: silver คือเงิน ไม่ใช่กำลังเงิน",
+     "checked_by": "claude/review"
     }
    ]
   },
@@ -1936,7 +2016,20 @@
      "link": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
      "source": "TechCrunch",
      "published": 1798763233,
-     "text": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too."
+     "text": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+     "summary_th": "หน่วยงาน FAA จ่ายเงินให้ startup AI รายหนึ่งช่วยจัดการการจราจรทางอากาศอยู่แล้ว ตอนนี้บริษัทนี้อาจให้รัฐถือหุ้นได้สูงสุด 10%",
+     "importance": 2,
+     "numbers": [
+      "10%"
+     ],
+     "tags": [
+      "faa",
+      "ai startups"
+     ],
+     "entities": [
+      "FAA"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "0cb1bc3a7bb9",
@@ -1944,7 +2037,18 @@
      "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
      "source": "The Verge",
      "published": 1798745094,
-     "text": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since […]"
+     "text": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since […]",
+     "summary_th": "พายุฝนถล่มแคลิฟอร์เนียต่อเนื่องถึงวันขึ้นปีใหม่ ทางการเลื่อนขบวนพาเหรด Rose Parade ที่ปกติจัดทุก 1 มกราคมที่ Pasadena",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "weather"
+     ],
+     "entities": [
+      "Rose Parade",
+      "Pasadena"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "a3bec5a284f5",
@@ -1952,7 +2056,16 @@
      "link": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html",
      "source": "CNBC Tech",
      "published": 1798736401,
-     "text": "Personal AI agents are making consumers' and workers' lives easier — even as AI experts raise red flags over privacy, errors and accountability."
+     "text": "Personal AI agents are making consumers' and workers' lives easier — even as AI experts raise red flags over privacy, errors and accountability.",
+     "summary_th": "CNBC รายงานว่า AI agent ส่วนตัวช่วยให้ชีวิตคนทั่วไปและพนักงานง่ายขึ้น แต่ผู้เชี่ยวชาญ AI ยังเป็นห่วงเรื่องความเป็นส่วนตัว ความผิดพลาด และความรับผิดชอบ",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "ai agents",
+      "privacy"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "bf63ea3e0bc6",
@@ -1960,7 +2073,22 @@
      "link": "https://spacexsi.com/news/grok-5",
      "source": "Hacker News",
      "published": 1798749819,
-     "text": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 683 # Comments: 486"
+     "text": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 683 # Comments: 486",
+     "summary_th": "ข่าว 'Grok 5' ถูกโพสต์ใน Hacker News มียอดโหวต 683 และคอมเมนต์ 486 ข้อมูลที่มีมีแค่หัวข้อและลิงก์ ไม่มีเนื้อหาข่าว",
+     "importance": 2,
+     "numbers": [
+      "683",
+      "486"
+     ],
+     "tags": [
+      "grok",
+      "ai models"
+     ],
+     "entities": [
+      "Grok 5",
+      "Hacker News"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "13a3a75db74b",
@@ -1968,7 +2096,21 @@
      "link": "https://www.techmeme.com/261231/p25",
      "source": "Techmeme",
      "published": 1798767301,
-     "text": "Ashley Gold / Semafor : DNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI safety — OpenAI, Anthropic, Meta, and other major tech companies have tapped independent firms to monitor their AI safety as part …"
+     "text": "Ashley Gold / Semafor : DNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI safety — OpenAI, Anthropic, Meta, and other major tech companies have tapped independent firms to monitor their AI safety as part …",
+     "summary_th": "DNI Jay Clayton กล่าวว่า บริษัทที่ลงนามในข้อตกลง AI ของทำเนียบขาว รวม OpenAI, Anthropic และ Meta ได้จ้างบริษัทอิสระและตั้งทีมตรวจสอบภายในเพื่อดูแลความปลอดภัยของ AI",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "ai safety",
+      "white house"
+     ],
+     "entities": [
+      "Jay Clayton",
+      "OpenAI",
+      "Anthropic",
+      "Meta"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "11193879d502",
@@ -1976,7 +2118,19 @@
      "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
      "source": "BleepingComputer",
      "published": 1798750614,
-     "text": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]"
+     "text": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+     "summary_th": "ผู้ว่าการรัฐเวอร์จิเนีย Abigail Spanberger ประกาศภาวะฉุกเฉินในวันพฤหัสบดี เพื่อรับมือการโจมตีไซเบอร์ที่เพิ่มขึ้นต่อหน่วยงานรัฐ ข่าวระบุว่ามี AI เป็นตัวเร่ง",
+     "importance": 3,
+     "numbers": [],
+     "tags": [
+      "cyberattack",
+      "ai security"
+     ],
+     "entities": [
+      "Virginia",
+      "Abigail Spanberger"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "7c8ec67df528",
@@ -1984,7 +2138,17 @@
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMjV6MHJKWi1QSHFmbHVNcEZLamY5QVpMaDhBdXdGNmVCREtneHFST1VsTTRBSmFiQ1BMYlhyQ0FfNzMxWHFPMFFyejZzcHlkOGM1eXZydHBzLUlvdElsZjJGUUtQV2tnZjRZRnVOR2JYc3o5TFc2QWpmWEZCZ0tDMGVVOWVfUGd6X29nbGhrNVZBT1ZPOU1CNUlhYWxmMmRoQW1FaFFDYzA?oc=5",
      "source": "Exmouth Journal",
      "published": 1798763400,
-     "text": "Yellow signs offer a lifeline as Exeter steps up safety measures after dark Exmouth Journal"
+     "text": "Yellow signs offer a lifeline as Exeter steps up safety measures after dark Exmouth Journal",
+     "summary_th": "หัวข่าวบอกว่า Exeter เพิ่มมาตรการความปลอดภัยยามค่ำคืนด้วยป้ายสีเหลือง (ข้อมูลมีเพียงหัวข่าว)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "safety"
+     ],
+     "entities": [
+      "Exeter"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "a1e8725328a2",
@@ -1992,7 +2156,16 @@
      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
      "source": "TechCrunch",
      "published": 1798745278,
-     "text": "AI may be coming up with ideas of its own now, including a strange new kind of math."
+     "text": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+     "summary_th": "TechCrunch รายงานว่า AI อาจเริ่มคิดไอเดียของตัวเอง รวมถึงคณิตศาสตร์แนวใหม่ที่ผู้เชี่ยวชาญยังรู้สึกแปลก",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "ai math",
+      "research"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "90f724a692a3",
@@ -2000,7 +2173,23 @@
      "link": "https://river.ai/river-1-base",
      "source": "Hacker News",
      "published": 1798742142,
-     "text": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 567 # Comments: 138"
+     "text": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 567 # Comments: 138",
+     "summary_th": "มีโพสต์ใน Hacker News เรื่องโมเดล River-1-Base ซึ่งเป็นโมเดล open-weight ขนาด 2.66T พารามิเตอร์ ได้ 567 คะแนนและ 138 คอมเมนต์ (ข้อมูลมีแค่หัวข้อและลิงก์)",
+     "importance": 2,
+     "numbers": [
+      "2.66T",
+      "567",
+      "138"
+     ],
+     "tags": [
+      "open weights",
+      "llm"
+     ],
+     "entities": [
+      "River-1-Base",
+      "Hacker News"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "3938c676506d",
@@ -2008,7 +2197,21 @@
      "link": "https://www.techmeme.com/261231/p24",
      "source": "Techmeme",
      "published": 1798761001,
-     "text": "Bloomberg : How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit — Simon Tokumine, a senior product executive at Google, used to send himself emails late at night with reminders and rambling thoughts."
+     "text": "Bloomberg : How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit — Simon Tokumine, a senior product executive at Google, used to send himself emails late at night with reminders and rambling thoughts.",
+     "summary_th": "Bloomberg รายงานว่า Google Labs หน่วยทดลองเบื้องหลัง Gemini Notebook, Flow และ AI agent ชื่อ CC ใช้ทีมเล็กและการเปลี่ยนทิศทางอย่างรวดเร็วเพื่อหาผลงาน AI ชิ้นต่อไป",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "google",
+      "ai products"
+     ],
+     "entities": [
+      "Google Labs",
+      "Gemini Notebook",
+      "Flow",
+      "Simon Tokumine"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "50362fea8e84",
@@ -2016,7 +2219,21 @@
      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRUtrLUc1TkNBaEF3ZXh6T1VvNGlTQl85dWp4SHpaQ2dheWE3VEF3NVJ6LVpEdEdXQWhNVElOeWN4bVctdEZ2X3hfR2Z1OW82a3dxZWNIMmVGZXVnTEdFYmY4YnJHdmpuQWpmSUpJdlhXdmVWbk52REY2VTI3WEdLR0xJZnJad1lDYzV1cnR4Zm5JMWlHOVpQUEE3RTlZODZrRW1xajJuN190M2hUQlZMdTVfbFFMaDRReUZ3TFRvbkNkUnl2TWNJVFZhQzR3SEYzZl9nLS11TQ?oc=5",
      "source": "Facebook",
      "published": 1798756756,
-     "text": "CCTV image released after train arson attack between Winchester and Southampton airport station British Transport Police (BTP) have released a CCTV image of a man they want to speak to following an arson incident on board a train in Hampshire. The incident happened at around 10.30pm on 30 December, when a male boarded a train at Winchester railway station. During the short journey, the man reportedly moved around the carriage before placing a can of metal polish into a bin and setting it alight. He then watched as a member of railway staff rushed to extinguish the fire before leaving the train at Southampton Airport Parkway station. There were no reported injuries. Detectives investigating t"
+     "text": "CCTV image released after train arson attack between Winchester and Southampton airport station British Transport Police (BTP) have released a CCTV image of a man they want to speak to following an arson incident on board a train in Hampshire. The incident happened at around 10.30pm on 30 December, when a male boarded a train at Winchester railway station. During the short journey, the man reportedly moved around the carriage before placing a can of metal polish into a bin and setting it alight. He then watched as a member of railway staff rushed to extinguish the fire before leaving the train at Southampton Airport Parkway station. There were no reported injuries. Detectives investigating t",
+     "summary_th": "ตำรวจขนส่งอังกฤษ (BTP) เผยภาพ CCTV ชายที่ต้องการตัวสอบปากคำ หลังเหตุวางเพลิงในรถไฟระหว่าง Winchester และสนามบิน Southampton เมื่อวันที่ 30 ธันวาคม ราว 10.30pm",
+     "importance": 0,
+     "numbers": [
+      "10.30pm"
+     ],
+     "tags": [
+      "crime"
+     ],
+     "entities": [
+      "British Transport Police",
+      "Winchester",
+      "Southampton"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "787488f77b6e",
@@ -2024,7 +2241,21 @@
      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
      "source": "TechCrunch",
      "published": 1798741800,
-     "text": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+     "text": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+     "summary_th": "TechCrunch รวบรวมรายชื่อโปรเจกต์และสตาร์ทอัป AI ที่ปิดตัวหรือไม่ได้ตามที่คาดไว้ เช่น Siri ของ Apple ที่ล่าช้าหลายครั้ง และการเปิดตัว 'super app' ของ OpenAI ที่ไม่ราบรื่น",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "ai",
+      "apple",
+      "openai"
+     ],
+     "entities": [
+      "Apple",
+      "Siri",
+      "OpenAI"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "3359edddece3",
@@ -2032,7 +2263,21 @@
      "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
      "source": "Hacker News",
      "published": 1798719339,
-     "text": "Article URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html Comments URL: https://news.ycombinator.com/item?id=51131787 Points: 309 # Comments: 55"
+     "text": "Article URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html Comments URL: https://news.ycombinator.com/item?id=51131787 Points: 309 # Comments: 55",
+     "summary_th": "บทความ 'Performance Prompts' จากบล็อก brendangregg.com ได้ 309 คะแนนและ 55 คอมเมนต์ใน Hacker News (ข้อมูลมีแค่หัวข้อและลิงก์)",
+     "importance": 1,
+     "numbers": [
+      "309",
+      "55"
+     ],
+     "tags": [
+      "performance",
+      "prompts"
+     ],
+     "entities": [
+      "Hacker News"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "fd26e31dee8d",
@@ -2040,7 +2285,20 @@
      "link": "https://www.techmeme.com/261231/p23",
      "source": "Techmeme",
      "published": 1798758045,
-     "text": "John Koetsier / Forbes : Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation — Tesla finally showed the world Optimus Gen 3 today, and the first thing its new humanoid robot did was play soccer. — Against another Optimus."
+     "text": "John Koetsier / Forbes : Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation — Tesla finally showed the world Optimus Gen 3 today, and the first thing its new humanoid robot did was play soccer. — Against another Optimus.",
+     "summary_th": "Tesla เผยวิดีโอหุ่นยนต์ Optimus Gen 3 เล่นฟุตบอล ยกโซฟา และคัดแยกของชำ และบอกว่าหุ่นทำงานเองได้โดยไม่มีการควบคุมจากระยะไกล",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "tesla",
+      "humanoid robots"
+     ],
+     "entities": [
+      "Tesla",
+      "Optimus Gen 3",
+      "Forbes"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "74f6d28cb2d8",
@@ -2048,7 +2306,18 @@
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU3loRDNsM29VLWRmc0Y0M01XdTVyMzA4bVBNWlBkcnUyaXZlZlRjMTl2aEZucVVpYUNTQUR5b0hab1dJbWY1QnZMTjBESnBGVG0zNDdJMnN2T3dHWXdFMTdJQ2VraU5JQ1U5b05zdUc2T1kyQVhQd1ZhUEdlZk84d1IyaXJjdFU?oc=5",
      "source": "The Irish Sun",
      "published": 1798749916,
-     "text": "Garda who led Parnell Square attack probe on 'mind-blowing' bravery of public The Irish Sun"
+     "text": "Garda who led Parnell Square attack probe on 'mind-blowing' bravery of public The Irish Sun",
+     "summary_th": "หัวหน้าการ์ดา (ตำรวจไอร์แลนด์) ที่นำการสืบสวนเหตุที่ Parnell Square ชื่นชมความกล้าหาญของประชาชนว่า 'น่าทึ่งมาก'",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "crime"
+     ],
+     "entities": [
+      "Garda",
+      "Parnell Square"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "5f9823284ac3",
@@ -2056,7 +2325,17 @@
      "link": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
      "source": "TechCrunch",
      "published": 1798740803,
-     "text": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one."
+     "text": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+     "summary_th": "Elizabeth Holmes ต้องการขอให้พิจารณาคดีของตนใหม่ แต่ต้องรอถึงปีใหม่จึงจะรู้ว่าจะได้หรือไม่",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "legal"
+     ],
+     "entities": [
+      "Elizabeth Holmes"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "d59c9f7202b7",
@@ -2064,7 +2343,25 @@
      "link": "https://www.techmeme.com/261231/p22",
      "source": "Techmeme",
      "published": 1798753201,
-     "text": "Artificial Analysis : Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon — Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning"
+     "text": "Artificial Analysis : Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon — Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning",
+     "summary_th": "Artificial Analysis จัดอันดับ Grok 5 เป็นอันดับ 4 ใน Intelligence Index รองจาก Claude Opus 5.6, Fable 5.2 และ GPT-6.3 Astra และอยู่เหนือ Gemini 4 Neon เล็กน้อย โดย Grok 5 ขยับขึ้น 25 คะแนนจาก Grok 4.7",
+     "importance": 2,
+     "numbers": [
+      "25"
+     ],
+     "tags": [
+      "benchmark",
+      "ai models"
+     ],
+     "entities": [
+      "Artificial Analysis",
+      "Grok 5",
+      "Claude Opus 5.6",
+      "Fable 5.2",
+      "GPT-6.3 Astra",
+      "Gemini 4 Neon"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "88175d6a9a2b",
@@ -2072,7 +2369,15 @@
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSDBYVE5RY0wyT3ZFQkZ0b0tWbHRwaUtaUExlWEwySU5tSU1FbUQ3OTNxbHlVN05NTEVLZC1VYnJHQWk4OXpsRDVMV2JmRlF4WklhS2QzYkVIOE9lYmluUm5mMHUweU5hVXNjdjVILUF6cmJBWHh1TUg5NE9GWE4tYjFYbTAtckFiLW9qQTRPNA?oc=5",
      "source": "Yahoo",
      "published": 1798747247,
-     "text": "CCTV Reveals the Sweet Surprise New York Mom Never Saw Coming Yahoo"
+     "text": "CCTV Reveals the Sweet Surprise New York Mom Never Saw Coming Yahoo",
+     "summary_th": "หัวข่าวจาก Yahoo เล่าเรื่องภาพ CCTV ที่เผยเซอร์ไพรส์ให้คุณแม่ในนิวยอร์ก (ข้อมูลมีเพียงหัวข่าว)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "cctv"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "a2624634793a",
@@ -2080,7 +2385,27 @@
      "link": "https://www.techmeme.com/261231/p21",
      "source": "Techmeme",
      "published": 1798752001,
-     "text": "Zac Hall / 9to5Mac : Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta — SpaceX has launched the Grok 5 beta for Ultra subscribers and invited testers. The company says its new AI model delivers the first reply in Grok Bot about 60% faster."
+     "text": "Zac Hall / 9to5Mac : Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta — SpaceX has launched the Grok 5 beta for Ultra subscribers and invited testers. The company says its new AI model delivers the first reply in Grok Bot about 60% faster.",
+     "summary_th": "SpaceX เปิดให้ใช้ Grok 5 เวอร์ชันเบต้าแก่สมาชิก Ultra และผู้ทดสอบที่ได้รับเชิญ คิดราคา $2 ต่อ 1M input token และ $6 ต่อ 1M output token ลด 50% ระหว่างเบต้า บริษัทบอกว่าคำตอบแรกใน Grok Bot เร็วขึ้นราว 60%",
+     "importance": 2,
+     "numbers": [
+      "$2",
+      "1M",
+      "$6",
+      "50%",
+      "60%"
+     ],
+     "tags": [
+      "grok",
+      "ai pricing"
+     ],
+     "entities": [
+      "SpaceX",
+      "Grok 5",
+      "Grok Bot",
+      "9to5Mac"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "aba9f65d1a3b",
@@ -2088,7 +2413,18 @@
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYnRoaEtNb1NDYnlXY21RV3M0RktYcS1GcWtSNlkxaWY2MVNwWklEMk8yeGdDc3ZLazBoT3hqdG5kRmk5ZHB1dk1hSkdsQlpmQVd1MGo3MEpXSlROR3dYRHd3MEk5TGlSc3l3TjVnbkQxTDBqVkp5SXE3QWpWd3pqSVRBNnJQbzJULVJicHFJT1QwQk3SAZgBQVVfeXFMUE1pcmVESFdsNloxTFNIUU1RN2I1N2Q2bG01SHNKamRReWVtWUpvUmNaSW5HV1FnUlBHT0JVdFV2WWg4a1haYlk0NmNSYmMyQjFrRGtsS3hUN2M0YU9VcmJ0c2N1bEN5eGdQcUF6QzBoWExqdE84Y0ttU2pyOURXcU9Qa3VLazVSSlVFQmt4aFo4TklRZ3Q4dVg?oc=5",
      "source": "Il Mattino",
      "published": 1798741281,
-     "text": "Enhanced Video Surveillance in Avellino Province Il Mattino"
+     "text": "Enhanced Video Surveillance in Avellino Province Il Mattino",
+     "summary_th": "หัวข่าวจาก Il Mattino รายงานการเพิ่มระบบกล้องวงจรปิดในจังหวัด Avellino ประเทศอิตาลี (ข้อมูลมีเพียงหัวข่าว)",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "cctv",
+      "surveillance"
+     ],
+     "entities": [
+      "Avellino"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "9f11e8cbb99d",
@@ -2096,7 +2432,21 @@
      "link": "https://www.techmeme.com/261231/p20",
      "source": "Techmeme",
      "published": 1798750963,
-     "text": "SpaceX Super Intelligence : SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks — We're launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work."
+     "text": "SpaceX Super Intelligence : SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks — We're launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work.",
+     "summary_th": "SpaceXSI เปิดตัว Grok 5 เวอร์ชันเบต้าสำหรับงานเขียนโค้ด วิศวกรรม และงานความรู้ อ้างว่าทำคะแนนเหนือโมเดลสาธารณะในการทดสอบบางชุดด้านวิศวกรรมของ Tesla และ SpaceX",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "grok",
+      "ai benchmarks"
+     ],
+     "entities": [
+      "SpaceXSI",
+      "Grok 5",
+      "Tesla",
+      "SpaceX"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "a4753795109f",
@@ -2104,7 +2454,18 @@
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObjVBRGM0VzU0TllfWXVNVWdIVkxfLVY4Nkx5VmRRcVZNeEpWQ3pvMTJ1dmp2R01TVXNnXzRyRGQ5UTNMUWd6UXNJaUFYQ3ItTFRzV1oxWWgxbG0zdG5DLWw5MU95eUc1azY1UkxjTzM0bkRtZ24tRmtSZFJubXZjdFJFU1dUQnp2Yl9vbkNqR2xiYlBBbDdPNGRfTC1YYlBJeWZ6Y3dYT0JjcHRwazkzUDBKVnRVbF95NFZ2UG9JV1lrdXRwLWc?oc=5",
      "source": "Security Info Watch",
      "published": 1798740750,
-     "text": "Revisiting 2026 Coverage of Video Surveillance and Beyond Security Info Watch"
+     "text": "Revisiting 2026 Coverage of Video Surveillance and Beyond Security Info Watch",
+     "summary_th": "Security Info Watch ทบทวนข่าวเรื่องกล้องวงจรปิดและการเฝ้าระวังในปี 2026 (ข้อมูลมีเพียงหัวข่าว)",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "cctv",
+      "surveillance"
+     ],
+     "entities": [
+      "Security Info Watch"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "aac5c6db0a5d",
@@ -2112,7 +2473,24 @@
      "link": "https://www.techmeme.com/261231/p19",
      "source": "Techmeme",
      "published": 1798747801,
-     "text": "Summer Maxwell / Bloomberg : The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November — The US Federal Communications Commission issued its second approval for an orbital data center network, authorizing a plan …"
+     "text": "Summer Maxwell / Bloomberg : The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November — The US Federal Communications Commission issued its second approval for an orbital data center network, authorizing a plan …",
+     "summary_th": "FCC ของสหรัฐฯ อนุมัติให้ Starcloud ที่ Nvidia หนุนหลัง นำดาวเทียมได้สูงสุด 88K ดวงเพื่อสร้างศูนย์ข้อมูลในอวกาศ เป็นการอนุมัติครั้งที่ 2 หลังอนุมัติให้ SpaceX สูงสุด 1M ดวงเมื่อเดือนพฤศจิกายน",
+     "importance": 2,
+     "numbers": [
+      "88K",
+      "1M"
+     ],
+     "tags": [
+      "orbital data centers",
+      "satellites"
+     ],
+     "entities": [
+      "FCC",
+      "Starcloud",
+      "Nvidia",
+      "SpaceX"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "a6e4e9b04ca8",
@@ -2120,7 +2498,18 @@
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0NtbXRyQ0NoaGlXVGZpSFJ6Qjh2MFRvd3psWEJPS05IS282bXhLR1FRaFczU0VUczVpZ2lZSzR0VXZ5VWZJcnZNdkNCY0N2b1lGank3M1VwNTVzaTdZX0FvNk1taXhiTFFrWFc0WWI0LUR0RW4wU0RXQ3N1X0FaNXJHeUhGQTJvWmEtN0RjVVJMMXc2WmVTdXEya0VDZXNQUHZPRVoxVzhBSWRKUnRkTFlvMmHSAboBQVVfeXFMTUZDUmpwSVVfU1VYY1FDUTFkZ1drSjRUTGR5QTczQ3hPcE9vdm5pNkxiQzRRcUtfbnVCQXJndWJKY0xISFZKR0VFVWdZVVV5Z0V1RkN0N2U5Z25VM0xjblNudGhZUW9rWE9BcTlEOVo2dXlNNlBfOEFGU0Zjd0hzVW53SW9uU0tTdGRYYl9NcWxVd3Jta21FYUhNTy1IcDdJTlBZWl9VN24tcHhNQndoTkRLT285TDk3aTBB?oc=5",
      "source": "The Times of Israel",
      "published": 1798740600,
-     "text": "Iran-linked hackers publish CCTV footage, falsely claim it was filmed inside airbase The Times of Israel"
+     "text": "Iran-linked hackers publish CCTV footage, falsely claim it was filmed inside airbase The Times of Israel",
+     "summary_th": "แฮกเกอร์ที่เชื่อมโยงกับอิหร่านเผยแพร่ภาพ CCTV และอ้างว่าถ่ายจากภายในฐานทัพอากาศ แต่ข่าวระบุว่าข้อกล่าวอ้างนี้ไม่เป็นความจริง",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "hackers",
+      "iran"
+     ],
+     "entities": [
+      "Iran-linked hackers"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "f295d91e7e0c",
@@ -2128,7 +2517,20 @@
      "link": "https://www.techmeme.com/261231/p18",
      "source": "Techmeme",
      "published": 1798746301,
-     "text": "Jyoti Mann / The Information : Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are “stupid or replaceable” and he will be “more thoughtful” in the future — Meta Platforms' Chief AI Officer Alexandr Wang told employees that he doesn't believe humans are …"
+     "text": "Jyoti Mann / The Information : Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are “stupid or replaceable” and he will be “more thoughtful” in the future — Meta Platforms' Chief AI Officer Alexandr Wang told employees that he doesn't believe humans are …",
+     "summary_th": "แหล่งข่าวบอก The Information ว่า Alexandr Wang หัวหน้าฝ่าย AI ของ Meta ขอโทษพนักงาน โดยบอกว่าเขาไม่เชื่อว่ามนุษย์ 'โง่หรือแทนที่ได้' และจะ 'รอบคอบกว่านี้' ในอนาคต",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "meta",
+      "ai talent"
+     ],
+     "entities": [
+      "Alexandr Wang",
+      "Meta",
+      "The Information"
+     ],
+     "model": "claude/routine"
     }
    ]
   },
@@ -2142,7 +2544,19 @@
      "link": "https://medicalxpress.com/news/2026-12-south-africa-zika-virus-vietnam.html",
      "source": "Medical Xpress",
      "published": 1798737601,
-     "text": "South Africa has said a traveler returning from Vietnam was confirmed as having the Zika virus, but there was no evidence of local transmission."
+     "text": "South Africa has said a traveler returning from Vietnam was confirmed as having the Zika virus, but there was no evidence of local transmission.",
+     "summary_th": "แอฟริกาใต้ยืนยันพบไวรัสซิกาในนักเดินทางที่กลับจากเวียดนาม แต่ยังไม่พบหลักฐานการแพร่เชื้อในประเทศ",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "zika",
+      "outbreak"
+     ],
+     "entities": [
+      "South Africa",
+      "Vietnam"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "5f6a0e179013",
@@ -2150,7 +2564,19 @@
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSWJBbE11WG0zbUpHY0RuUkFBQi0ybzFGSU01SGtDQnktaVF4N2gzY0ZoWmJfQTFuc3dUbnpNRm41VmN4N200aUxJaGJPSjVtQWJxSmN6WFU4RUdHOVJ3Y3Jad1E5VVZDZnFnQ1JRdUtoYWtlaXcyR0VOWUdCbFhJa0cySm9nQQ?oc=5",
      "source": "Yahoo Finance Singapore",
      "published": 1798762260,
-     "text": "Legend Biotech (LEGN) Stock Sees Fair Value Cut As Analysts Split On Carvykti Yahoo Finance Singapore"
+     "text": "Legend Biotech (LEGN) Stock Sees Fair Value Cut As Analysts Split On Carvykti Yahoo Finance Singapore",
+     "summary_th": "หุ้น Legend Biotech (LEGN) ถูกปรับลดมูลค่าเหมาะสม (fair value) ขณะที่นักวิเคราะห์เห็นต่างกันเรื่องยา Carvykti",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "legend biotech",
+      "carvykti"
+     ],
+     "entities": [
+      "Legend Biotech",
+      "Carvykti"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "131fd2b34e6b",
@@ -2158,7 +2584,20 @@
      "link": "https://medicalxpress.com/news/2026-12-reveals-key-genes-human-spine.html",
      "source": "Medical Xpress",
      "published": 1798736402,
-     "text": "HOX genes are a family of 39 genes that help cells determine where they belong along the developing body, such as the neck, chest or lower back. They are among the most well-known genes in biology. Their discovery, which contributed to the 1995 Nobel Prize in Physiology or Medicine, revolutionized our understanding of how the body takes shape during early development."
+     "text": "HOX genes are a family of 39 genes that help cells determine where they belong along the developing body, such as the neck, chest or lower back. They are among the most well-known genes in biology. Their discovery, which contributed to the 1995 Nobel Prize in Physiology or Medicine, revolutionized our understanding of how the body takes shape during early development.",
+     "summary_th": "งานวิจัยใหม่ศึกษาว่ายีนสำคัญช่วยหล่อหลอมกระดูกสันหลังของมนุษย์ระหว่างพัฒนาการอย่างไร ยีน HOX มี 39 ตัว ช่วยให้เซลล์รู้ว่าตัวเองอยู่ตรงส่วนไหนของร่างกาย",
+     "importance": 1,
+     "numbers": [
+      "39"
+     ],
+     "tags": [
+      "genetics",
+      "spine"
+     ],
+     "entities": [
+      "HOX genes"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "20b4bc834d7e",
@@ -2166,7 +2605,17 @@
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc2F5TmY3b2dmRWtsV2c5UldsTTllN0ZsUGwzTVhSOVhSYUNfYnNvS0RCbi1xYlpRYldpaGVNbjJDMEhReVB3Tl9JM1FBdEM0SXNrNkQ1aWozbXRxN29nUGUxR1FmaFhfeTJBUjg3R1RRc05iWWhVN2dreUh4d3FPX0Ywa1I5N3VBa1ZvTmgwN3JfRm9xVkx5ZmJLWFV0NXZONnAtY3VjcUhwT3BRcDdyY2tVVDNqUmc?oc=5",
      "source": "Investing.com UK",
      "published": 1798758120,
-     "text": "Form 4 State Street® SPDR® S&P® Biotech ETF For: 31 December Investing.com UK"
+     "text": "Form 4 State Street® SPDR® S&P® Biotech ETF For: 31 December Investing.com UK",
+     "summary_th": "หัวข่าวเป็นเอกสาร Form 4 ของ State Street SPDR S&P Biotech ETF สำหรับวันที่ 31 ธันวาคม (ข้อมูลมีเพียงหัวข่าว ไม่ใช่ข่าวทั่วไป)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "etf filing"
+     ],
+     "entities": [
+      "State Street SPDR S&P Biotech ETF"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "39281584e36e",
@@ -2174,7 +2623,22 @@
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pV1ZzTXdWcEp0eXVpR1lYd29zM1JFX2lQRlJWLWVaVWppSDdyb2xiU29CbFVnMHVEMmVfNThGNWVHRVk2ZG85bUNzVWhVVnp3MEdiNE9n?oc=5",
      "source": "뉴스1",
      "published": 1798754690,
-     "text": "$12B Invested in Northern Seoul's Golden Age: Biotech in Chang-dong, Media Hub in Sangam 뉴스1"
+     "text": "$12B Invested in Northern Seoul's Golden Age: Biotech in Chang-dong, Media Hub in Sangam 뉴스1",
+     "summary_th": "หัวข่าวจาก 뉴스1 รายงานการลงทุน $12B ในโซลตอนเหนือ โดยเป็นฐานไบโอเทคที่ Chang-dong และศูนย์สื่อที่ Sangam",
+     "importance": 1,
+     "numbers": [
+      "$12B"
+     ],
+     "tags": [
+      "seoul",
+      "biotech"
+     ],
+     "entities": [
+      "Seoul",
+      "Chang-dong",
+      "Sangam"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "aa4d0ae18092",
@@ -2182,7 +2646,20 @@
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ0NfUGJWMkVMYVZGSTVnU0xuY3V5YjNDdlUwMmVkV25leDdHT3JMQS1fRXg0dVZrX05UVzRDUVQzbGtOVUpfZzBBc2NhUFdsSmRCYkxPQ08xUlJZLW5kMVM0eFlqb3BfQjdmcXVVVU5lSWY5Yk9LY2FhdFhFaS1JRHV0RWlxQllYU1RxSm12LTFXSHV3WDBOMEg1bndsMDhs?oc=5",
      "source": "StockTitan",
      "published": 1798754451,
-     "text": "Evolus Gains FDA Approval for Evolysse Sculpt StockTitan"
+     "text": "Evolus Gains FDA Approval for Evolysse Sculpt StockTitan",
+     "summary_th": "Evolus ได้รับอนุมัติจาก FDA สำหรับผลิตภัณฑ์ Evolysse Sculpt (ข้อมูลมีเพียงหัวข่าว)",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "fda",
+      "approval"
+     ],
+     "entities": [
+      "Evolus",
+      "Evolysse Sculpt",
+      "FDA"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "3d508fe13266",
@@ -2190,7 +2667,20 @@
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ3NTdFRCX0JwS3ZCVnNLWUZGenNSLUVaR3E0am5FTDAyWnJUd2pWaTA0dGtiRWZSTy11bUFlZkxXSjdhanF3aG5JdFJWM1dxamRrQ21VU191ZzlGR1R3M0MxWlV6RmxMODlJaVJrY283cFUzTnFZVDlkTVlvQXJ5VFAzU3ROa2h6ZE1ocndtUTZmcHhtSllBWFB3?oc=5",
      "source": "kalkine.com",
      "published": 1798754420,
-     "text": "Chad Robins Plans to Sell 42,835 Adaptive Biotech Shares kalkine.com"
+     "text": "Chad Robins Plans to Sell 42,835 Adaptive Biotech Shares kalkine.com",
+     "summary_th": "Chad Robins มีแผนขาย 42,835 หุ้นของ Adaptive Biotech (ข้อมูลมีเพียงหัวข่าว)",
+     "importance": 1,
+     "numbers": [
+      "42,835"
+     ],
+     "tags": [
+      "insider selling"
+     ],
+     "entities": [
+      "Chad Robins",
+      "Adaptive Biotech"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "09d5925035cc",
@@ -2198,7 +2688,22 @@
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOXZpeE1ncTFlSkpCNHk2SHNPM2NKQmdyNVFOc3FCdVJpSHpPOFJDVHpIcjQ4aWp0Y3FhTmtuMlU5d0pLazBRTW5NUW1kTnNBMU5XeHpSVEVzNWk0MVpaTi1uX3MtOEZlMXRCVFdWaWtoSGlxQXFROUd2VTkyQTVoU01vY2NveURvS1dhZUlQMUVMNHJ4SDd6bGt0bVlBbXkzTjdBMk1VVEF3Ukp3Z2N1R2R4aTZ2YlF5QU1ZejRIN08?oc=5",
      "source": "GeneOnline",
      "published": 1798752628,
-     "text": "Ipsen Licenses Corellia ADC and Veraxa Biotech Partners with Johnson & Johnson on T-Cell Engagers GeneOnline"
+     "text": "Ipsen Licenses Corellia ADC and Veraxa Biotech Partners with Johnson & Johnson on T-Cell Engagers GeneOnline",
+     "summary_th": "Ipsen ได้ license ADC จาก Corellia และ Veraxa Biotech ร่วมมือกับ Johnson & Johnson พัฒนา T-cell engager",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "licensing",
+      "adc",
+      "t-cell engager"
+     ],
+     "entities": [
+      "Ipsen",
+      "Corellia",
+      "Veraxa Biotech",
+      "Johnson & Johnson"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "3bca4a954a10",
@@ -2206,7 +2711,19 @@
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZE1MMDdKdmhxWmU3aWRfTUJ6OHVGMWVBcll3SEpvLUJ4LVpyNTdNN2RBM2IxaXBvdzNWZEdrRVBleXBhV1N3Z0JIaXN5RWZxR0tjaElhYTdERHRPam9IMnMyZzd4RE85ZExnQW1fVzBzelJKMjhQVDZZZWQ1WC11bDlwSFZfQXd1QjhmZUtYQ1VsNU9VT0RoSkFqRk5yNUlmN1pnXzJfNlVZQ1hYNjQwSU8zdHdWY0t6anBDXw?oc=5",
      "source": "StockTitan",
      "published": 1798751209,
-     "text": "Veraxa Biotech Seeks to Register Up to 109.3M Resale Shares StockTitan"
+     "text": "Veraxa Biotech Seeks to Register Up to 109.3M Resale Shares StockTitan",
+     "summary_th": "Veraxa Biotech ยื่นขอจดทะเบียนหุ้นเพื่อการขายต่อได้สูงสุด 109.3M หุ้น",
+     "importance": 1,
+     "numbers": [
+      "109.3M"
+     ],
+     "tags": [
+      "share registration"
+     ],
+     "entities": [
+      "Veraxa Biotech"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "a3805f7d3b36",
@@ -2214,7 +2731,18 @@
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWlQ2WjNQTE0zRG84M0NrOHEwV1E3NG83ZEJVWHpKWFZWeEJ2dks2dmY3OUwySzlVY3g0LUxGU1lDSUo3UXBVd3cxeDYtZUxfaW4zdEx3Zm5od2kzX2dYTXFPc01PczkwNVYzVmhTUFI5ZWFHMGdPelZCcHlSb3lIR9IBlAFBVV95cUxPaG5lbUt4UlU0U2tpYU5Zc3Z2OFBTVXpmdTE1X0wtV1BzM0pvM09lb1VOZ284NkhfYTQ1bVNwc0Qwc01BeUN0bFkzbzgzNnMxWGEtXzlYa09kUDhoQVpOS1IwRldXOFg0c01TUUR4Vjlldi1zRVEwN2p5bFJMR1UyZTBROUtaWTFRZUk3bzJLNlFvMGIw?oc=5",
      "source": "Chosunbiz",
      "published": 1798750800,
-     "text": "Korean biotech firms to pitch strategies and seek deals at JPMorgan conference Chosunbiz"
+     "text": "Korean biotech firms to pitch strategies and seek deals at JPMorgan conference Chosunbiz",
+     "summary_th": "บริษัทไบโอเทคเกาหลีจะนำเสนอกลยุทธ์และหาดีลในงานประชุม JPMorgan (ข้อมูลมีเพียงหัวข่าว)",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "biotech",
+      "conference"
+     ],
+     "entities": [
+      "JPMorgan"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "d3f548ec0a60",
@@ -2222,7 +2750,16 @@
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOHRncjA5MDlHdzJ1emJmc05FNGlPczdaaGd6bUJTcUNFTEFZclBlNVBFMkI3d2RPejNJWWstRU13UzR3bHBWY1dUb0lDUnljbURfdWt6Wm9BUHRZUFdzalhsb1FaZWhTUzF5bDdSZHhrRDlRdEhrUW5CYXkyUnhBdktVZ1Q3RGI5WVhEOFlVbzRfckQ5N3c?oc=5",
      "source": "The Tech Buzz",
      "published": 1798750658,
-     "text": "Edible noodle battery powers medical implants in pigs' guts The Tech Buzz"
+     "text": "Edible noodle battery powers medical implants in pigs' guts The Tech Buzz",
+     "summary_th": "หัวข่าวรายงานแบตเตอรี่เส้นก๋วยเตี๋ยวกินได้ที่จ่ายไฟให้อุปกรณ์การแพทย์ที่ฝังในลำไส้หมู (ข้อมูลมีเพียงหัวข่าว)",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "medical devices",
+      "battery"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "13ad3f4604fc",
@@ -2230,7 +2767,17 @@
      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9IR0E5bFlMYkpYRTdsZE9aMkswNEFsRHpUREtyV0IydWFNUkRJYVlZLVYwQ2VnRkxwM2FOV2tEak0?oc=5",
      "source": "yespress.io",
      "published": 1798750469,
-     "text": "LifeSci Partners - Biotech advisory and finance yespress.io"
+     "text": "LifeSci Partners - Biotech advisory and finance yespress.io",
+     "summary_th": "หน้าเว็บของ LifeSci Partners ให้บริการที่ปรึกษาและการเงินด้านไบโอเทค (เป็นเว็บโปรโมตบริการ ไม่ใช่ข่าว)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "advertisement"
+     ],
+     "entities": [
+      "LifeSci Partners"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "e49112c269ba",
@@ -2238,7 +2785,17 @@
      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Vb3ZiX1lnXzhlVDVXV1IxRnVkQVdMY2dUYXNHekJITzFReUVlM1dieTducjBreTl6dUhF?oc=5",
      "source": "yespress.io",
      "published": 1798750467,
-     "text": "JTC - Investor relations and communications yespress.io"
+     "text": "JTC - Investor relations and communications yespress.io",
+     "summary_th": "หน้าเว็บของ JTC ให้บริการนักลงทุนสัมพันธ์และการสื่อสาร (เป็นเว็บโปรโมตบริการ ไม่ใช่ข่าว)",
+     "importance": 0,
+     "numbers": [],
+     "tags": [
+      "advertisement"
+     ],
+     "entities": [
+      "JTC"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "cc41faa1fa7d",
@@ -2246,7 +2803,16 @@
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiZV9LRy0xZl9lTUJLSi1Qb0I2V3dkZXRsUTU2QzQ4U2dwNmdXTGlEUkdMQ0FWeGZJaE5CRWI1RHA0Z00tUU1na2huMW1NVF9FUHJRREZaUl9zUnM?oc=5",
      "source": "Fox Business",
      "published": 1798749140,
-     "text": "Biotech hits record highs as investors recognize innovation Fox Business"
+     "text": "Biotech hits record highs as investors recognize innovation Fox Business",
+     "summary_th": "หัวข่าวของ Fox Business รายงานว่าหุ้นไบโอเทคทำสถิติสูงสุด เพราะนักลงทุนเริ่มเห็นคุณค่าของนวัตกรรม (ข้อมูลมีเพียงหัวข่าว)",
+     "importance": 2,
+     "numbers": [],
+     "tags": [
+      "biotech stocks",
+      "market"
+     ],
+     "entities": [],
+     "model": "claude/routine"
     },
     {
      "id": "c814a6e898c7",
@@ -2254,7 +2820,18 @@
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcXlFZzFCTE8zT3Y1MDFXak1SUnZxWTZoZnc4UmVpdUI1TWp2RVhaQUhNaHgzc1ZXQ2c0Q2RrelJveW1nRVlsel9jLURHSkxNNWJYazRjN3NXbjd2eS16bUtEemZ5NXZILUo2MGJWSWdrdWRRTmtEMHU2LU1vTXZhdEJhcngtNmwzYUxtTXlUTVN0RWR3bk0zdzBkWUxPWnhORjFVcnBCazRUOW5ZUUhVYlZ5OXdDdw?oc=5",
      "source": "Kalkine Media",
      "published": 1798746420,
-     "text": "Iovance Biotherapeutics (NASDAQ:IOVA) Stays Weak As Low-Priced Biotech Slides Kalkine Media"
+     "text": "Iovance Biotherapeutics (NASDAQ:IOVA) Stays Weak As Low-Priced Biotech Slides Kalkine Media",
+     "summary_th": "หุ้น Iovance Biotherapeutics (NASDAQ: IOVA) ยังอ่อนตัว ขณะที่หุ้นไบโอเทคราคาต่ำปรับตัวลง",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "iovance",
+      "biotech stocks"
+     ],
+     "entities": [
+      "Iovance Biotherapeutics"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "e08e078a6829",
@@ -2262,7 +2839,18 @@
      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPaWRveHlyVWZKd0NwT3M0WU9JZElJZ25JRlBXY3JuQW5CUVk0d2l0WFlsdDVGYW9peDhEcEE1Uy1odFkxaDR3ZHNwb0hjVmwwNllPcUF4NENJVFh1eXpRT0N0U3ZmZk5VQmljMnhZc0VsRWU1U0dGTm1oSFU4QW1hQjhiRWVRWUJPWjNOVGZFNzdVaHd3NjFVN2dWdVZ1d1VjQV92VXZqckJ2UHRZWEQ2ZkdaZUR0SDVONEpGVUphZFgwbUJBS29XZE5URFc3TGVYMkJRQ1lCdmMtUzY5T21qN3dESG53S1p4dzE5Mlk2bzNMdUnSAfgBQVVfeXFMTW1LSnIwZjQ3dkVHWkNCQ1NHVjFXT0xfMHFsa0NXYTdORm9lXzNsTnpLZnJVUVlpN0hoS3lCWWU4VlFBVnJPN1BRVGg4YmxROHdvVGJJeHdkY2RtNlVMdDVWV2xhOC15ejF2M3daem1nemNfSTFhUnc1SmtJd3QyQVg4a1dKM0JZM2oxWDN2S2xoMjhydk51Nll1V05heWVLV0hJZ0xKWjhlMjBLM1BRVFl4RXVkVzhNN0hYenNTZzZXRi1ncDNZYzhseWlwT3EtUGRIamttbVluSWtZY0hrZWJpTU9lNjgxYW1XWkpySi1DTXYwaVRVYzQ?oc=5",
      "source": "Asianet Newsable",
      "published": 1798745407,
-     "text": "Ark Invest Launches New Biotech ETF As Sector Hits ‘Inflection Point’: Here Are The Fund’s Biggest Bets Asianet Newsable"
+     "text": "Ark Invest Launches New Biotech ETF As Sector Hits ‘Inflection Point’: Here Are The Fund’s Biggest Bets Asianet Newsable",
+     "summary_th": "Ark Invest เปิดตัว ETF ไบโอเทคใหม่ ขณะที่บทความระบุว่าภาคส่วนนี้ถึง 'จุดเปลี่ยน (inflection point)' และอธิบายการลงทุนหลักของกองทุน",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "etf",
+      "biotech"
+     ],
+     "entities": [
+      "Ark Invest"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "261a9ff93275",
@@ -2270,7 +2858,17 @@
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdXh2cS1QdUhjVFV2amlTV0lXeWc1YWlkejl0YzNqVnZIOUt1MWk4eEpLNUtGQ25CQjhoa3NXdmlqMkR1WDIzSnVHSTNrc2lOdGhocWlUb2VjUGZvbWdaSnE4bVlKNl9RVTFaeF9mS0RDbjRUWTV1cEZLMm1yREhJVEZnLVZaSGlV?oc=5",
      "source": "WFIR News",
      "published": 1798745085,
-     "text": "The region seeks to become a clinical trial destination WFIR News"
+     "text": "The region seeks to become a clinical trial destination WFIR News",
+     "summary_th": "WFIR News รายงานว่าภูมิภาคหนึ่งต้องการเป็นจุดหมายของการทดลองทางคลินิก (ข้อมูลมีเพียงหัวข่าว)",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "clinical trials"
+     ],
+     "entities": [
+      "WFIR News"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "0f702feac437",
@@ -2278,7 +2876,18 @@
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOFhFamE4b0Y1RXZCNklrUmxJb3dEdzcwdHlENjdEZnZHaTNUU2NkcFR6TmQxdDVhMjBWa1RZU2dFUGZab205VEhDQWQzX2lFNXo1eXpmcmNlbGJXZ050TlVnazN5VFNVWHVlTHFueWo5UVZjR3VSbGQyWC1xbTdDbFpmRW0zZmlqQkRsUW9VdWJwQmwzOWg2dTlCTi1OUWRpY0dyQjBn?oc=5",
      "source": "GeneOnline",
      "published": 1798743321,
-     "text": "Healthcare IPOs in 2026: A Global Window Reopened, but Only for the Strongest GeneOnline"
+     "text": "Healthcare IPOs in 2026: A Global Window Reopened, but Only for the Strongest GeneOnline",
+     "summary_th": "GeneOnline ทบทวนการ IPO ด้านสุขภาพในปี 2026 ว่าหน้าต่างการระดมทุนเปิดอีกครั้งทั่วโลก แต่เปิดให้เฉพาะบริษัทที่แข็งแรงที่สุด",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "ipo",
+      "healthcare"
+     ],
+     "entities": [
+      "GeneOnline"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "dd63ee03feae",
@@ -2286,7 +2895,18 @@
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSjZhZ0tuVmN4Nk9IU19WUE9IS3BXNzN2MEdlcEV1QTRocHhHN3RiOFo4cGE2Y0dCaEMyS1NvYVJvM3A2ZnlEcUYzZUFPeTg5eFpJeWE0VXZjYVRXWS1RQ2hudDA0NkZNQXBRYnhlb3BFZDdreU9BS0NIakVkTG5QTmNOMA?oc=5",
      "source": "Contract Pharma",
      "published": 1798741074,
-     "text": "Pharma and Biotech Layoffs 2027: Which Drugmakers Are Cutting Jobs, and When? Contract Pharma"
+     "text": "Pharma and Biotech Layoffs 2027: Which Drugmakers Are Cutting Jobs, and When? Contract Pharma",
+     "summary_th": "Contract Pharma รายงานว่าบริษัทยาและไบโอเทครายใดจะปลดพนักงานในปี 2027 และเมื่อไหร่ (ข้อมูลมีเพียงหัวข่าว)",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "layoffs",
+      "pharma"
+     ],
+     "entities": [
+      "Contract Pharma"
+     ],
+     "model": "claude/routine"
     },
     {
      "id": "2beb3a1084b1",
@@ -2294,7 +2914,18 @@
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbHJYcjJIMUVmMjlpYlNFeFZ5dWFiVWdlUjA4VjdGcGZyWXY1c2w5MHFndkdwdG56OS1XUW1qYUluVW9QMDJmN2JycDlLbGJjV1dxbHF4bm52a3pvenQ5ZkJzWkZoMzZVOVlfVzVsVzVyV2xjNnF4eWxFZFlScTh1UlZoUnVzOHM3NEVxNjRaNXdIbzduYmtjcWxfWUxMeEFRd3VMQ0thMG9SMzdka2prWjhYblRuUjVwNGc?oc=5",
      "source": "Kalkine Media",
      "published": 1798741020,
-     "text": "Neurocrine Biosciences (NASDAQ:NBIX) Drifts Lower As Biotech Stocks Retreat Kalkine Media"
+     "text": "Neurocrine Biosciences (NASDAQ:NBIX) Drifts Lower As Biotech Stocks Retreat Kalkine Media",
+     "summary_th": "หุ้น Neurocrine Biosciences (NASDAQ: NBIX) ปรับตัวลง ขณะที่หุ้นไบโอเทคถอยลง",
+     "importance": 1,
+     "numbers": [],
+     "tags": [
+      "neurocrine",
+      "biotech stocks"
+     ],
+     "entities": [
+      "Neurocrine Biosciences"
+     ],
+     "model": "claude/routine"
     }
    ]
   }
